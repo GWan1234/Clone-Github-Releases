@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-02 21:28
+commit-tracking: 2026-12-02 21:29
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -2079,7 +2079,7 @@ obsproject/obs-bot: BRANCHES:[master:ba3100ea4ff1679218255d80fa6abb7f5ddf136c;se
 obsproject/obs-browser: BRANCHES:[master:08a0ada1d77b7003735823ff07cf1be1fb427ac1;2.23.x:c710222ec9d7ef9aa5d7099e9019d636e2c89f00;2.22.x:a3ae78b5c6ce6d4ddb29d49b29f2f60014d554e1;hack-and-a-half:66eac00eee075505964218d132a4d1f581ea83cb;on-accelerated-paint2:ae3e703fb42166f5bc6eeeb27c46fdad71dfac04;test:962cdf008ea7bce4008d01e508b28d1dd300c7aa;qt-message-pump:f9f47a99c7c0d205a7e26dd9bbe2d600f14cff01;panel-update-final:5c882868f153f4754ddc68f48da320ad4c70a410;panel-update:94c2b882468aa087ffce1a481e9be82e9fb1886b;audio_support:84f5850f060ac91e3397b5329fca0a03f6a33b0c]|RELEASE:[1.31|fd4f9d5a08597cd8e5607cfe8d536f7b0a916d4a]
 obsproject/obs-crowdin-sync: BRANCHES:[main:8110ce1d8e8640da5f9eef484808f603ab46ca0b]|RELEASE:[none|none]
 obsproject/obs-deps: BRANCHES:[master:cbf0a3d8a0a34c07e822bda22a5f8214f91801d7]|RELEASE:[2026-10-23|cbf0a3d8a0a34c07e822bda22a5f8214f91801d7]
-obsproject/obs-deps-buildstream: BRANCHES:[master:602653e345270cb2c388dbc8cc5bb50935e1b1b1]|RELEASE:[2026-09-24|be986fef73f1f29a852b87193ba07ab847aa313b]
+obsproject/obs-deps-buildstream: BRANCHES:[master:2d0ca28df901d23a7f5bcc7915846a644249c92b]|RELEASE:[2026-09-24|be986fef73f1f29a852b87193ba07ab847aa313b]
 obsproject/obs-oauth-cf: BRANCHES:[master:039c64c4e9a097a7e536a714b2e92477e98723be]|RELEASE:[none|none]
 obsproject/obs-plugintemplate: BRANCHES:[master:3e7d7ac3b5342cd7d9b88890b9c70b472d1520fc]|RELEASE:[none|none]
 obsproject/obs-studio: BRANCHES:[automated/clean-services:f05a07e669c33ece0ef7e1339537ebec80ced15b;master:6b658101861d406e6e5c0e2d3c99fa094a0bfde4;release/33.0:f2aa9ce69caa7239ef26660b5889de4f53d9880e;release/33.1:24f396a57f317b893b8308ba7482bd2cebfee2c7;release/32.2:ba2f32bdf791005443988a4955e963663e16b1ed;release/32.1:fb4d98bf88fae5fc85cb11fc57f7c5e309282194;release/32.0:dcdbd2e9048ae66237fdab32dbba72b745b1b9c5;release/oauth-panel-fix:2663ed55ea9aca5ad15172e28059b389c796a9f6;release/31.0:614fb6ae0902c695bf2a6f7670c09b76605e904a;release/30.2:ca51d330eafd36f84f159e524aa87d11ac39197f]|RELEASE:[33.0.3|f2aa9ce69caa7239ef26660b5889de4f53d9880e]
