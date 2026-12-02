@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-02 22:37
+commit-tracking: 2026-12-02 22:39
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -2007,7 +2007,7 @@ mritd/kmtv: BRANCHES:[main:666666660b37a73b7c528f3ec16dfc6c5d12f62a;fix/apple-me
 mvbekkum/reflexion-sparql: BRANCHES:[master:c2dacc9ee0e3ba2b724223ca6a3462fa3e12ff5d]|RELEASE:[none|none]
 naoki66/8311-was-110-firmware-builder: BRANCHES:[master:7d89440c7d9e1f209140910bb039f5d5a24dfbed;pon_status:11c6347220566a466d2ed9db8cdaaf32add8b526]|RELEASE:[none|none]
 naoki66/ACL4SSR: BRANCHES:[master:c461e84746a178bcb792d03b089964dee10bcc01]|RELEASE:[none|none]
-naoki66/Actions-OpenWrt: BRANCHES:[main:b48d82a323e5fff34f8c837d0e132c08a1ca2377;codex/workflow-optimizations:f17fcbf1579d3dcacb2fff7069d5a26689478b6e]|RELEASE:[imagebuilder25.12.0-x64-20261102-0919|b48d82a323e5fff34f8c837d0e132c08a1ca2377]
+naoki66/Actions-OpenWrt: BRANCHES:[main:b48d82a323e5fff34f8c837d0e132c08a1ca2377;codex/workflow-optimizations:f17fcbf1579d3dcacb2fff7069d5a26689478b6e]|RELEASE:[imagebuilder25.12.0-x64-20261203-0123|b48d82a323e5fff34f8c837d0e132c08a1ca2377]
 naoki66/CF-Workers-docker.io: BRANCHES:[main:059ff30b89e564ca07b56a2958821f02e6371391]|RELEASE:[none|none]
 naoki66/CookLikeHOC: BRANCHES:[main:044fcb7b231ae9acbf87ec3b01a32b7f2212e658;vitepress:928c53d3996b4c85278832d9eeda5833cdba7967]|RELEASE:[none|none]
 naoki66/Custom_OpenClash_Rules: BRANCHES:[main:7a76eea88c302a3b3fd63a61cacd19ffb9aaffb2]|RELEASE:[none|none]
@@ -2061,7 +2061,7 @@ naoki66/rr-addons: BRANCHES:[main:46748f785c920a63485a9c80c1c1f54e2d1bd3cd]|RELE
 naoki66/rr-modules: BRANCHES:[main:3ea9e3c4953fb87eb2582a2f8825b8767980d566]|RELEASE:[none|none]
 naoki66/sub-web-modify: BRANCHES:[master:7e00b7e8467ad65549d144ddf412521ffbf480fe]|RELEASE:[none|none]
 naoki66/syno-acme: BRANCHES:[main:5712f81dd85da9c2a953609a0c72df8fdece4dc8;master:186137f21ce82cc2fea9b4e06c3767044910c62c]|RELEASE:[none|none]
-naoki66/tariff: BRANCHES:[main:fc4e97390716f1255b82ce444e92e8213af88857]|RELEASE:[none|none]
+naoki66/tariff: BRANCHES:[main:c5f870a7e1c5c1cf2a371fd78647cdcc67c129a4]|RELEASE:[none|none]
 naoki66/u-boot-for-brightspeed-gemtek: BRANCHES:[agent/mtd0-prefix-must-be-vendor:1c1f1bbe18a6b1d09c82109914e0749910122ed9;agent/atf-mbedtls-restore-sha256:10f3057d0ca8ea69f3649be1ac17cfd9bbbe36ef;agent/atf-cert-hash-alg-sha512:28d97fae0c8cabdaec1497d36f18de0b3eb53d08;main:b94a9d4e46b2b258caf7ec914b39982f5499edaa;test:dfd3389d17a49b90c660b48b25b3d90f6395bf03]|RELEASE:[none|none]
 naoki66/uboot-an758x: BRANCHES:[main:a4bdf508863eaeb39cfee9b8e2273a03170de409]|RELEASE:[v2026.10.23|a4bdf508863eaeb39cfee9b8e2273a03170de409]
 naoki66/vohive: BRANCHES:[main:f240894e763cf7f0cf74c88562bb9b55f0d573b1]|RELEASE:[none|none]
