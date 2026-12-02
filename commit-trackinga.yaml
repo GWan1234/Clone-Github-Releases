@@ -1547,7 +1547,7 @@ home-assistant/app-mosquitto: BRANCHES:[main:21f1656f490f4db743845de8d3179371d58
 home-assistant/app-nginx-proxy: BRANCHES:[main:b9c458d4ea2e991af69ec772296f53d0ee490ac3;pin-alpine-packages:3b94cade5e41506cba1802b25a7d038bb8361056]|RELEASE:[4.5.3|6a42b8fe7f205fed05f4322289e0c101665768f2]
 home-assistant/app-openthread-border-router: BRANCHES:[main:36508dcce306f5e43517336bfbc9ecc38436d3d9]|RELEASE:[3.4.0|c2defa9a76b0a71807798ba93bef94b119d46923]
 home-assistant/app-openwakeword: BRANCHES:[main:34de0a7d3c6fbadbc9bc994298a3dba6299c3145]|RELEASE:[none|none]
-home-assistant/app-piper: BRANCHES:[main:953f8dcef8d8adc49405cac523a364013d0b4321]|RELEASE:[2.5.4|f4c626e7d8a804e3e7770edebf98e0f499d7768e]
+home-assistant/app-piper: BRANCHES:[main:a9d23928020768216a8c962fba5395ffcf497d38]|RELEASE:[2.5.4|f4c626e7d8a804e3e7770edebf98e0f499d7768e]
 home-assistant/app-rpc-shutdown: BRANCHES:[main:327024b2584c877bb6d12ed19c7a1811ab967e9e]|RELEASE:[3.1.0|d98dc483519aaccbf8345af29402b6a64e5df642]
 home-assistant/app-samba: BRANCHES:[main:cd8d95857bc8be6c4b823103edf327c3b6b5f4df]|RELEASE:[12.11.0|aedcc750ee69c1a7c72ff830676204a3131381e8]
 home-assistant/app-silabs-flasher: BRANCHES:[main:2c0ae3651a27f2419e12cbb735a5ae504ab4f001;modernize-flasher-v1:8fe726beb81c7b9b5fa26bf822f60d0b96ecb0eb]|RELEASE:[1.0.0|2c0ae3651a27f2419e12cbb735a5ae504ab4f001]
