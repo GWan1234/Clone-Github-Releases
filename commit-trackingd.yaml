@@ -2499,7 +2499,7 @@ sparkfun/OpenLog_Artemis_GNSS_Logger: BRANCHES:[release_candidate:eb07a285443c74
 sparkfun/OpenLog_Artemis_Geophone_Logger: BRANCHES:[main:fa40b55ad9ce827080d69aeda756608871f63468;release_candidate:6abe09780edff52375faf5c52c61b88758e6712a]|RELEASE:[v2.0|fa40b55ad9ce827080d69aeda756608871f63468]
 sparkfun/OpenLog_Artemis_Serial_Logger: BRANCHES:[release_candidate:b5ad699c859dd6d0d3eb646475907e5a7cd9fef0;main:b5ad699c859dd6d0d3eb646475907e5a7cd9fef0]|RELEASE:[v1.0|bd08d824f433de2afb7ad4343d18fa2dc72e70d9]
 sparkfun/OpenPIR: BRANCHES:[new_pir_detector_controller:7faca446284af6e25256222ac8e5930142ca3314;master:41862c355b6d1bd3bc0f65fd0f7e4933e05276d7]|RELEASE:[none|none]
-sparkfun/OpenScale: BRANCHES:[master:7c0e0191c6e8b0ee30401e1cb1873247501802fb]|RELEASE:[none|none]
+sparkfun/OpenScale: BRANCHES:[master:3e7648088d51f642ca33a9a62c97af3dfc2d6d04]|RELEASE:[none|none]
 sparkfun/OpenSegment: BRANCHES:[master:ad36ec250b4b8f2ed147187e00e6092aab4048ca;QC-REV:d4529cc4fb4bf141d9ee47adcac8f184c66e1329]|RELEASE:[none|none]
 sparkfun/Opto_Isolator_Breakout: BRANCHES:[master:fcf3b555d61089760e7e3c924f89e31108b939b3]|RELEASE:[none|none]
 sparkfun/P8X32A_Breakout: BRANCHES:[master:a3602444ee2935ca3be44557122a7fb7a705106d;readme_cleanup:6354c73419b01cb24270c1ca3941c6c2bf8175b3]|RELEASE:[none|none]
