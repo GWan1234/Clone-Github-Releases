@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-03 04:42
+commit-tracking: 2026-12-03 04:43
 0-Mqix/airplay-esp32: BRANCHES:[main:98ea475951e2b48739daaa709436757077c88b8e]|RELEASE:[none|none]
 DFRobot/18650-Battery-Safety-Guidance: BRANCHES:[master:0a345b55b28ac764484fe3e38f2de9da1dc30bbd]|RELEASE:[none|none]
 DFRobot/3D-designs: BRANCHES:[master:e33ed1d834818f48b48420ce7615e588c6efcd75]|RELEASE:[none|none]
@@ -3611,6 +3611,7 @@ waveshareteam/ESP32-C3-Zero-Basic-Kit: BRANCHES:[main:4db4202faa251964321f79b39e
 waveshareteam/ESP32-C5-LCD-2.73: BRANCHES:[main:418de818f4f40c5a04c4292dbe293bfaa1351068]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-MINI-KIT: BRANCHES:[main:9eb18f4282e2e464b34b911ed6ba63cf28f22c9f]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-Pico: BRANCHES:[main:cd413f3b76723516c8c264034f462381fe0ac0ac]|RELEASE:[none|none]
+waveshareteam/ESP32-C5-RS485-CAN-FD-U: BRANCHES:[main:16b250cad13839d017cd8940d9e3e01f5c792646]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-Relay-1CH-U: BRANCHES:[main:659c12a1a5161bed71b16a1ad9882c054e3ac6c7]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-Touch-LCD-1.69: BRANCHES:[main:136f2a8c68b3808ce4a9dbea218e9c3a4928212f;firmware/esp32-c5-touch-lcd-1.69-factory-20260626:f1e63c8f9031fbe89366695672951dfc4163e3d3]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-Touch-LCD-2.73: BRANCHES:[]|RELEASE:[none|none]
