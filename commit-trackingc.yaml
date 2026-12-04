@@ -2485,6 +2485,7 @@ waveshareteam/ESP32-C3-Zero-Basic-Kit: BRANCHES:[main:4db4202faa251964321f79b39e
 waveshareteam/ESP32-C5-LCD-2.73: BRANCHES:[main:418de818f4f40c5a04c4292dbe293bfaa1351068]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-MINI-KIT: BRANCHES:[main:9eb18f4282e2e464b34b911ed6ba63cf28f22c9f]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-Pico: BRANCHES:[main:cd413f3b76723516c8c264034f462381fe0ac0ac]|RELEASE:[none|none]
+waveshareteam/ESP32-C5-RS485-CAN-FD-U: BRANCHES:[main:ec08dc491efb31dc9cff42f8bb352e94e0f5b7e8]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-Relay-1CH-U: BRANCHES:[main:0c083c4c89df85f8d27e4883119f6c8c60f54391;publish-c5-relay-examples:ac3c046b44511047bb24b91e23e386c0ecb53862]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-Touch-LCD-1.69: BRANCHES:[main:136f2a8c68b3808ce4a9dbea218e9c3a4928212f;firmware/esp32-c5-touch-lcd-1.69-factory-20260626:f1e63c8f9031fbe89366695672951dfc4163e3d3]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-Touch-LCD-2.73: BRANCHES:[]|RELEASE:[none|none]
