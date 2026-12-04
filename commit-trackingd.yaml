@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-04 19:37
+commit-tracking: 2026-12-04 19:38
 0-Mqix/airplay-esp32: BRANCHES:[main:98ea475951e2b48739daaa709436757077c88b8e]|RELEASE:[none|none]
 DFRobot/18650-Battery-Safety-Guidance: BRANCHES:[master:0a345b55b28ac764484fe3e38f2de9da1dc30bbd]|RELEASE:[none|none]
 DFRobot/3D-designs: BRANCHES:[master:e33ed1d834818f48b48420ce7615e588c6efcd75]|RELEASE:[none|none]
@@ -3730,7 +3730,7 @@ waveshareteam/ESP32-S3-Touch-LCD-7C: BRANCHES:[main:1efd704e940eeb8453387f273e54
 waveshareteam/ESP32-S3-Touch-RLCD-4.2B: BRANCHES:[main:9b5eeb07e01e7a0f5d3eb8fa43369ba4697fa347;update-ESP32-S3-Touch-RLCD-4.2B-Touch-Driver:55b00350d18a7ad3868b13d6c638b5dec32e85c5;docs/clarify-cst836u-touch-driver:00954cc4f58ccd0881c801cd3c2d5d5c9e042102;docs/4.2b-product-page:d44fe71088f6ebf56f37d6a6da8e2c3a17660e58;update-ESP32-S3-Touch-RLCD-4.2B-Firmware:81bbb849c54296fb6ffbfb83a214c4794f389c28;feat/initial-examples:5617929c4d17d0de1b5e30cc627395ca2cf9d9ae]|RELEASE:[none|none]
 waveshareteam/ESP32-S3-Touch-RLCD-4.2C: BRANCHES:[main:3ed69c4769c864ab9e930f4604e3acb9d109435d;fix/mechanical-file-names:5fb31bc6c77838f3f8c1063e9470a4ee8ee66db3;feat/initial-examples:00f3149e9f20e0077ed33a1d2ba77edd801d9ac4]|RELEASE:[none|none]
 waveshareteam/ESP32-S3-Zero-Basic-Kit: BRANCHES:[main:17304b9271a7ae91e5d8f37de09c18796f6f4b91]|RELEASE:[none|none]
-waveshareteam/ESP32-S3-ePaper-1.54: BRANCHES:[main:2f287c01d763e44b4307c48af95044acee5c891e;fix/factory-firmware-dates:eb2cc24bdfb2522943b216391d492e1e618609ce;fix/factory-firmware-filenames:2498eb598ba2d535d22b2ade81aca717819bdf23;add-factory-firmware-20260416:0127d32df4ed8bbedecea3cceaa40e5c4196487d]|RELEASE:[none|none]
+waveshareteam/ESP32-S3-ePaper-1.54: BRANCHES:[main:16ab0e8d8caece4b5e2dbc108aa8b9512952d422;firmware/shared-epaper-154:322f6987bf6e7ef39ac8dfccff6d60ed4b6d001b;fix/factory-firmware-dates:eb2cc24bdfb2522943b216391d492e1e618609ce;fix/factory-firmware-filenames:2498eb598ba2d535d22b2ade81aca717819bdf23;add-factory-firmware-20260416:0127d32df4ed8bbedecea3cceaa40e5c4196487d]|RELEASE:[none|none]
 waveshareteam/ESP32-S3-ePaper-1.54G: BRANCHES:[main:55eb1278f482c0cfd1e0cba5611a4132022eea48]|RELEASE:[v1.0.0|55eb1278f482c0cfd1e0cba5611a4132022eea48]
 waveshareteam/ESP32-S3-ePaper-13.3E6: BRANCHES:[main:f8e9456bd1ca520f638786142fc17a74154f4e05]|RELEASE:[none|none]
 waveshareteam/ESP32-S3-ePaper-3.97: BRANCHES:[main:b7275c245e490c8534782af95d8943ebc240c7c2;chore/adopt-repo-template:5dc1bde915cb4a04a2c1c17212220723d4a14722;fix/firmware-filename:c86707f417ca6053dcac272bd544a8cad21a7431;fix/normalize-firmware-dir:ec506c39eb09589b7900fc8c809b93da34b42479;firmware/organize-20260314:3357051c0adcce4c83b732b5ce3a2cd3dd217c7a]|RELEASE:[none|none]
