@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-04 14:46
+commit-tracking: 2026-12-04 14:47
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -656,6 +656,7 @@ Kasazaki4090/Network-Reinstall-System-Modify: BRANCHES:[master:8dab62094cd470367
 Kasazaki4090/NoPink: BRANCHES:[main:1d4e19f52d9141764d3188db97739040a7feaa3d]|RELEASE:[none|none]
 Kasazaki4090/R4MT76: BRANCHES:[main:42d5b1b88beb1b950aa414891ed943613e8375e7]|RELEASE:[none|none]
 Kasazaki4090/Scream: BRANCHES:[master:abd6756b91c0e2ab30b2a311027af26b8149518c]|RELEASE:[v1.7.0|abd6756b91c0e2ab30b2a311027af26b8149518c]
+Kasazaki4090/TanukiSMS: BRANCHES:[master:f9eac5747c1c46bc90a7040b5b71a4da3f664506]|RELEASE:[none|none]
 Kasazaki4090/bl-mt798x: BRANCHES:[master:4f2056a794dd3d359e057efde5f05686d77326d6]|RELEASE:[bpi-r3/mini_uboot/20240608|49cdfd4e094e3d95b2d3b88bb8d4132ff08fc01c]
 Kasazaki4090/device_oneplus_sm8250-common: BRANCHES:[snow:8b12b66f657a8894357db117727735c359cec2b1;tiramisu:aaba14c0621c9e6674ed87f39e6cdb0194d53e56;snow-test:e03541a27c9f2a2cf7bacc740ec89bc8ea731c91;snow-old:fc8f456684332e91798ddc49fdce15dd228b2c77]|RELEASE:[none|none]
 Kasazaki4090/immortalwrt-mt798x: BRANCHES:[openwrt-21.02:2b36a030e83ba40023567aa4e3f240bdd7825d21;21.02-Stable:118cdfb9f5511be0d83d8433418f009100f59044]|RELEASE:[none|none]
