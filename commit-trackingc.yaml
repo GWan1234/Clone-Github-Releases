@@ -453,7 +453,7 @@ Seeed-Studio/frigate-on-jetson: BRANCHES:[main:25920f4b2188e92d2c54c1b76dc150f9b
 Seeed-Studio/fritzing_parts: BRANCHES:[master:aec4c5d84a93a3ecac34c1e2fb5de92975d1ddcc]|RELEASE:[none|none]
 Seeed-Studio/grove-linux-driver: BRANCHES:[master:4277564188ca965beb0c2e4b51c352fae77e3dd0;dev:9bae4c9c15cf44035ef43968e15d8141d20571dc]|RELEASE:[none|none]
 Seeed-Studio/grove-zero-scratch-helperAPP: BRANCHES:[master:35f4c85006ce58000e7726a599cd3d6b43f6b110]|RELEASE:[none|none]
-Seeed-Studio/grove.py: BRANCHES:[master:15505cb15014a19c30a02ddbef239eaa0a784ee3;gh-pages:700aa41e61cca23001e1b9c3fcc4d5c7061e3916;delete-mraa:3de678678b06031b5d4aa25df1d207625c71f38b;beta:f4a1d6c9803a6d1b05b68a6bc376583c6a69a6cf;grove.py-compatibility-feature:a338e06bfec476e057894d9b8dbee8a0bdcb5bc8]|RELEASE:[none|none]
+Seeed-Studio/grove.py: BRANCHES:[master:100399999797ed769c507163a1f89499f033043d;fix/pi-repo-bookworm-trixie:6067cc43bca115012627383312ef69767f635490;gh-pages:700aa41e61cca23001e1b9c3fcc4d5c7061e3916;delete-mraa:3de678678b06031b5d4aa25df1d207625c71f38b;beta:f4a1d6c9803a6d1b05b68a6bc376583c6a69a6cf;grove.py-compatibility-feature:a338e06bfec476e057894d9b8dbee8a0bdcb5bc8]|RELEASE:[none|none]
 Seeed-Studio/grove_stm32f030: BRANCHES:[master:3f363b15ef93782e3ee0c80698753e6d931d91bd]|RELEASE:[v1.0.5|3f363b15ef93782e3ee0c80698753e6d931d91bd]
 Seeed-Studio/how-to-vend-almost-anything: BRANCHES:[site/fab-vending-pages:5e27fc06bf13dab5e9e851ca5ac5868ddd0a76ef;main:d8aaeb0949e07e5b7e78b2d1ae7aa08c8f0b4a3f]|RELEASE:[none|none]
 Seeed-Studio/image-builder: BRANCHES:[master:81ea4a0114c52546aea612df91c25b9c5ce1459a;develop:6d5a133d3f880f5182237e599379749b88525a45]|RELEASE:[none|none]
