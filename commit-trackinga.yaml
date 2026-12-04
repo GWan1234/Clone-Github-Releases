@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-04 13:55
+commit-tracking: 2026-12-04 13:56
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -1919,8 +1919,8 @@ ioBroker/youtube-lounge: BRANCHES:[main:aea6ffbb7c464c12e48913b725a268cc7113622d
 kukudemajia/esp_framework: BRANCHES:[esp32:b097f01b9f80f7fff70eb2be341a1aa4de0768a9;master:10c56b4f94c1ec79a65c4d8eb890e2ac4e9b11bc;2023.03.02.1000:4b4f1bd2649f3b540ca20945f461287d4f987a01]|RELEASE:[v2023.03.02.1000|0f4071a61b4ba8a7119d3405e760929089545f9e]
 lambilly/ESP-ASR-Speaker: BRANCHES:[main:2ec13f2062271bc6c94c8814f0a16f170c775d89]|RELEASE:[none|none]
 lambilly/ESP32-Squeezelite-Speaker: BRANCHES:[main:2c2d3ac364abe09c7d4d5daf05c3ddb1800975f8]|RELEASE:[none|none]
-lambilly/HA-Home-Portal: BRANCHES:[main:c0b8d597a71d5da0b464578466ac9bda88c55b54]|RELEASE:[none|none]
-lambilly/HA-Smart-Remote: BRANCHES:[main:102d5848c24f37a68c4d164326b8036a82b55375]|RELEASE:[none|none]
+lambilly/HA-Home-Portal: BRANCHES:[main:56530b358288f841bf92f3515ea90e98e4a67dee]|RELEASE:[none|none]
+lambilly/HA-Smart-Remote: BRANCHES:[main:c6d90464de8ee850bec567bf2e974670813646dd]|RELEASE:[none|none]
 lambilly/MQTT-Bridge: BRANCHES:[main:9575cdc6f340de3175ed74bc1b19ca8f3db7bb84]|RELEASE:[none|none]
 lambilly/TPLink-Guard: BRANCHES:[main:06fabef7064a346f14457a581ef7380ac074573c]|RELEASE:[none|none]
 lambilly/brands: BRANCHES:[add-daily_fund-icons:4147861d2b79678a7127be187cbe22282652c393;add-hengda_property-icons:6922720ce1e185b1d986a5d2218305479103443d;add-tian_api_icons:d5512e6810fd7ee33163c1d8ef90809395e67fba;master:e9578a138435328dcb49d2909b1c98719ea85d99]|RELEASE:[none|none]
@@ -1931,7 +1931,7 @@ lambilly/ha_tuqiang_traccar: BRANCHES:[main:05e06fb41c4aed664996342d36e7df307b09
 lambilly/hacs: BRANCHES:[master:a92aa8263131fe1aaef2b4ec3a904c9a9722cd3c]|RELEASE:[none|none]
 lambilly/hass_byd_mqtt: BRANCHES:[main:7b10748d9b6d602818291f3f5341411c9487bdab]|RELEASE:[v1.0.2|7b10748d9b6d602818291f3f5341411c9487bdab]
 lambilly/hass_daily_fund: BRANCHES:[main:7f01fb74a7f05982bfee363ab2d1e4af2e87e8b1]|RELEASE:[v2.1.1|7f01fb74a7f05982bfee363ab2d1e4af2e87e8b1]
-lambilly/hass_daily_news: BRANCHES:[main:22e9b65a8d3ec8ca9e30068f9b109fc2dbe04dc4]|RELEASE:[v1.2.2|22e9b65a8d3ec8ca9e30068f9b109fc2dbe04dc4]
+lambilly/hass_daily_news: BRANCHES:[main:f2f8d9cf4579fbb67fbdce8e3d44c3e26bbb6850]|RELEASE:[v1.2.2|22e9b65a8d3ec8ca9e30068f9b109fc2dbe04dc4]
 lambilly/hass_dao_ji_shi: BRANCHES:[main:65212b87a0cfe2d19486857e6b637a097b4007ac]|RELEASE:[v1.0.0|92c2efbb3587e996d76534cc953e1857cfb6afbf]
 lambilly/hass_hengda_property: BRANCHES:[main:f0f9257db11ccd72b78429613854a2c1831c8873]|RELEASE:[v1.0.2|f0f9257db11ccd72b78429613854a2c1831c8873]
 lambilly/hass_kuangyuan_gas: BRANCHES:[main:ecf24ff0c3c94abb1b828c5b26eacca55c759ef1]|RELEASE:[v1.0.2|ecf24ff0c3c94abb1b828c5b26eacca55c759ef1]
