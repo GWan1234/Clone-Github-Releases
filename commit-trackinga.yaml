@@ -1553,7 +1553,7 @@ home-assistant/app-rpc-shutdown: BRANCHES:[main:327024b2584c877bb6d12ed19c7a1811
 home-assistant/app-samba: BRANCHES:[main:cd8d95857bc8be6c4b823103edf327c3b6b5f4df]|RELEASE:[12.11.0|aedcc750ee69c1a7c72ff830676204a3131381e8]
 home-assistant/app-silabs-flasher: BRANCHES:[main:2c0ae3651a27f2419e12cbb735a5ae504ab4f001;modernize-flasher-v1:8fe726beb81c7b9b5fa26bf822f60d0b96ecb0eb]|RELEASE:[1.0.0|2c0ae3651a27f2419e12cbb735a5ae504ab4f001]
 home-assistant/app-speech-to-phrase: BRANCHES:[renovate/pysilero-vad-3.x:4974cb0d61877524b932021506e0a2f132341315;main:40a3a2672b6e182d2328889add7d8a954574f18e]|RELEASE:[none|none]
-home-assistant/app-ssh: BRANCHES:[main:37968903ba609b90e0e21a77236378bb0bd0b8bd]|RELEASE:[10.6.0|d9513b4bfeed96c4af8c210836ad3a679f0a1636]
+home-assistant/app-ssh: BRANCHES:[main:53dbc640cce568ebcdd182d7113455a62808c684]|RELEASE:[10.6.0|d9513b4bfeed96c4af8c210836ad3a679f0a1636]
 home-assistant/app-vlc: BRANCHES:[main:8496bc9c18a183469b50058188a6cc138037f721]|RELEASE:[1.2.0|66c30e0fdda497ac3d7a877b1c291ce106e1b8c8]
 home-assistant/app-whisper: BRANCHES:[main:39e20eddb039f682f3125dea2ea1a2eaf472024f;renovate/sherpa-onnx-2.x:ce2d40a83deb721ebf2c25d8666541e3a1e6e20a]|RELEASE:[3.6.1|fe37c4fb52f6b654252077cbc23f16e3e99462b2]
 home-assistant/app-zwave-js: BRANCHES:[main:fcb6d1f9891ac80049cea693e5a88e98bc8fd0fb]|RELEASE:[1.11.0|e9510b7e3e30d585f6f19938950c768f15fa525c]
