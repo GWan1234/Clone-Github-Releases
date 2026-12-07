@@ -1539,7 +1539,7 @@ home-assistant/android: BRANCHES:[feature/improve_connectivity_checks_meaning:55
 home-assistant/app-cec-scan: BRANCHES:[renovate/home-assistant-workflows-0.x:b0d8d795d1e586a64f23b811dee2328b1d0822e7;main:d6614b59464ab113aff4b7eea6e132dba2e1cd3f]|RELEASE:[4.1.0|eb7d8ea654a450adead857b6706ec30d161f3743]
 home-assistant/app-configurator: BRANCHES:[renovate/home-assistant-workflows-0.x:cc8ba6a29756cb72c5a1fe9cb3e5641de6e5bdfa;main:8491d448d1bb25fd65d5a2211ee7da68bb9f17f4]|RELEASE:[6.3.1|c4e65fcb0b2c7e21dcd5c730092bdb6a50991b37]
 home-assistant/app-deconz: BRANCHES:[main:c86a46b3aed9f8f5af302fb4a59d31cacc76c7e1]|RELEASE:[8.8.1|12d2ffdc1931c2f9540193f157f2e5072c96e840]
-home-assistant/app-dnsmasq: BRANCHES:[main:fa1701fd897fae073c59fe5920eaa04082147590]|RELEASE:[2.2.0|b0d232cc5b6f9c0de8a7baf5935be043b8da89b2]
+home-assistant/app-dnsmasq: BRANCHES:[renovate/home-assistant-workflows-0.x:8d4038d6668757801311f9e6ccbb522f8f381f3f;main:fa1701fd897fae073c59fe5920eaa04082147590]|RELEASE:[2.2.0|b0d232cc5b6f9c0de8a7baf5935be043b8da89b2]
 home-assistant/app-duckdns: BRANCHES:[main:5d5395bfa36d11b7d35042aa0a5b4eeef7b48357;add-renovate:f65154239e4e2c6385f691b34af59874e690cb5d]|RELEASE:[2.1.0|5d5395bfa36d11b7d35042aa0a5b4eeef7b48357]
 home-assistant/app-git-pull: BRANCHES:[main:b926631f399ec989371d5b6f700ec9f229d0409a]|RELEASE:[9.1.1|b15f6163d2e514f521bbe3676b28ef00045a7b24]
 home-assistant/app-letsencrypt: BRANCHES:[renovate/cryptography-51.x:b6b8f5e0af584403e5f4ea7837812c123ad727da;main:a6246cce4e2e4ea7e8b1fe71e8582ccf92423c52;renovate/major-certbot:4e1bd5c17a365ce796c308aba43b39e3144e53c0]|RELEASE:[none|none]
