@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-07 09:35
+commit-tracking: 2026-12-07 09:38
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -1073,7 +1073,7 @@ Sirherobrine23/Wireguard-tools.js: BRANCHES:[main:ed092166b8a14d47d5a97341688de9
 Sirherobrine23/XStreaming-desktop: BRANCHES:[main:e5efa9ad3c436da1b99bc722124963f36ac0938b]|RELEASE:[none|none]
 Sirherobrine23/action-release: BRANCHES:[master:46a2badc652e9b302a1b0e73e0dcf049fe0646b4]|RELEASE:[none|none]
 Sirherobrine23/airoha_atf-reconstructed: BRANCHES:[claude/new-session-hkbluu:b4ef08a35b3408687a20b770f77450640e5e2a6c;main:5ab25b4f2ab1e1fe7128543ac64cdf7a60924bff]|RELEASE:[none|none]
-Sirherobrine23/airoha_builds: BRANCHES:[main:47e04f143d1ea252a61c34744d1daca51a05c469]|RELEASE:[v46885969084_en751221|47e04f143d1ea252a61c34744d1daca51a05c469]
+Sirherobrine23/airoha_builds: BRANCHES:[main:47e04f143d1ea252a61c34744d1daca51a05c469]|RELEASE:[v47437422330_en7523|47e04f143d1ea252a61c34744d1daca51a05c469]
 Sirherobrine23/airoha_kernel: BRANCHES:[airoha_all:84176eb1bcf378a30dc5d4e4f940f262413b0ec8;custom_veip_port:cda7a2fc6f4889863345ab9a6018dc641de6e325;upstream-airoha-pcs:89c4984948b52c7b110f3ffa545e1c5cfc6db6ad;upstream-airoha-econet-net:74dabb0c4d8040060e83f0a94e00c2cca1ab820a;mediatek-master:5a1e05117c032d47cd74e0afe74a6b555688216c;upstream-airoha-net:3e0c33932e0b4b358d71e6c36b168590726054ba;netdev-main:650538502df764b5870a0d6db6c66d21adc06f98]|RELEASE:[none|none]
 Sirherobrine23/airoha_mips_dramc: BRANCHES:[main:51833f6af1f1b95c330998e526bc2a165c6e9e01;update_codes:58281a43f00046cca114e54534ade2d3c161e765]|RELEASE:[none|none]
 Sirherobrine23/airoha_sdk_wireless: BRANCHES:[main:828414b3db0af4ada1ddf086c9a13e3b57ce626d]|RELEASE:[none|none]
