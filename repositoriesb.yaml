@@ -31,7 +31,6 @@ allrepositories:
   - LeoooChen
   - VoidedKN0X
   - crysister
-  - lyq1996
 
   - emqx
   #   250
@@ -51,6 +50,7 @@ exclude:
   - armbian/cache
   - armbian/community
   - unifreq/statistic
+  - lyq1996/ChinaTextbook
 
 
 repositories:

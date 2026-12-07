@@ -89,7 +89,7 @@ jobs:
           TRACKING = Path("commit-trackingd.yaml")
 
           # Keep uploaded assets below GitHub's per-file limit.
-          MAX_ASSET_SIZE = 1900 * 1024 * 1024
+          MAX_ASSET_SIZE = 2 * 1024 * 1024 * 1024 - 1
 
           class ApiError(RuntimeError):
               pass
