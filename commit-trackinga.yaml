@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-07 08:06
+commit-tracking: 2026-12-07 08:07
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -1922,9 +1922,9 @@ kukudemajia/esp_framework: BRANCHES:[esp32:b097f01b9f80f7fff70eb2be341a1aa4de076
 lambilly/ESP-ASR-Speaker: BRANCHES:[main:2ec13f2062271bc6c94c8814f0a16f170c775d89]|RELEASE:[none|none]
 lambilly/ESP32-Squeezelite-Speaker: BRANCHES:[main:2c2d3ac364abe09c7d4d5daf05c3ddb1800975f8]|RELEASE:[none|none]
 lambilly/HA-Home-Portal: BRANCHES:[main:56530b358288f841bf92f3515ea90e98e4a67dee]|RELEASE:[none|none]
-lambilly/HA-Smart-Remote: BRANCHES:[main:c6d90464de8ee850bec567bf2e974670813646dd]|RELEASE:[none|none]
+lambilly/HA-Smart-Remote: BRANCHES:[main:181a4215241370a6b3fb90e68eb6a600c39484b9]|RELEASE:[none|none]
 lambilly/MQTT-Bridge: BRANCHES:[main:9575cdc6f340de3175ed74bc1b19ca8f3db7bb84]|RELEASE:[none|none]
-lambilly/TPLink-Guard: BRANCHES:[main:06fabef7064a346f14457a581ef7380ac074573c]|RELEASE:[none|none]
+lambilly/TPLink-Guard: BRANCHES:[main:7daee67082ce1cc27146a97f75501630f6bd6cb4]|RELEASE:[none|none]
 lambilly/brands: BRANCHES:[add-daily_fund-icons:4147861d2b79678a7127be187cbe22282652c393;add-hengda_property-icons:6922720ce1e185b1d986a5d2218305479103443d;add-tian_api_icons:d5512e6810fd7ee33163c1d8ef90809395e67fba;master:e9578a138435328dcb49d2909b1c98719ea85d99]|RELEASE:[none|none]
 lambilly/ha-monitor-display: BRANCHES:[main:dc2a32a81ed733a266b79c4735c4f152edade40f;api-legacy:b37c283da627f44686c548381aeaa6da00613d9a]|RELEASE:[v0.9.0|b37c283da627f44686c548381aeaa6da00613d9a]
 lambilly/ha_traccar: BRANCHES:[master:548ca152d6988afae3ff998ce7ea7207aae42c0a]|RELEASE:[v1.0.2|548ca152d6988afae3ff998ce7ea7207aae42c0a]
