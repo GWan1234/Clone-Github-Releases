@@ -2938,7 +2938,7 @@ chuanjinpang/tinyusb: BRANCHES:[pcj_dev:d8f391c2edc55560ff7950a31efe564eac4cf89b
 chuanjinpang/win10_idd_xfz1986_usb_graphic_driver_display: BRANCHES:[main:c2de0f56f778904d663d8e2dc5a71b4a6b270ecc]|RELEASE:[none|none]
 chuanjinpang/windows_win10_idd_xfz1986_usb_display_drv_f1c200s: BRANCHES:[master:957acdb4f46c75542f416fc44cce50c29e8039a3]|RELEASE:[none|none]
 concord-net/FlClash: BRANCHES:[main:deba70d80d2af509171f9c6465de9d14719f0399;dev:deba70d80d2af509171f9c6465de9d14719f0399;rs:56a9cf9f9c3aec4bde3a5b50213233904930fed2]|RELEASE:[v0.9.5|deba70d80d2af509171f9c6465de9d14719f0399]
-concord-net/concord: BRANCHES:[main:9c417da522cd7931714fc1e86205816c9cd49002;dependabot/github_actions/taiki-e/install-action-2.90.11:eaf4a468f58876354e4a0606215609ca23f034bb;dependabot/github_actions/taiki-e/install-action-2.90.8:8bc664bb04c6b66ef7d50fd23042281814435410]|RELEASE:[none|none]
+concord-net/concord: BRANCHES:[main:ff4eae927b776b111c30f9a06567281158e0199d;dependabot/github_actions/taiki-e/install-action-2.90.11:eaf4a468f58876354e4a0606215609ca23f034bb;dependabot/github_actions/taiki-e/install-action-2.90.8:8bc664bb04c6b66ef7d50fd23042281814435410]|RELEASE:[none|none]
 curtanaports/curtanaports.github.io: BRANCHES:[master:47ad46b5a57c04aa4523dba2b9d05fa72b76c275]|RELEASE:[none|none]
 dikeckaan/.github: BRANCHES:[main:5d74392ac29d112a204415cb24d010109dfd471d]|RELEASE:[none|none]
 dikeckaan/AfterFromManjaro: BRANCHES:[master:19d9cd6b5b65fe6939fa4c12d6cbd606485bd9e9;yedek:6938985ffa3b6a05edbe0e104ab84ccd2f8a3496;redoInstallation:c3ee5370b12a96ae520e3b0bff44e6236c937606]|RELEASE:[none|none]
