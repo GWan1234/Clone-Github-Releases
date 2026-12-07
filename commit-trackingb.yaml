@@ -893,6 +893,7 @@ adafruit/Adafruit-DS3502-PCB: BRANCHES:[master:9562216c105b017f94334ad31ba957679
 adafruit/Adafruit-DVI-Breakout-Board-PCB: BRANCHES:[main:178a6d45b2d40acaa1cf14b79479a770cc7d01a5]|RELEASE:[none|none]
 adafruit/Adafruit-DVI-HSTX: BRANCHES:[main:0177f784eee3c4ce1f103072733e18d46a265cef;gh-pages:fbc41ac5418cf1c9476e8c5be2b6822e65843ad5;doublebuffering-fix:636aaee80f2e70d149df4efd69068e40ea910da0;640x480-mode-fixes:e21bf9a48401e0d80a17ed6aa3b28bd77eeb3843;fix-docs:a5a2b632fdbf20498d0bd4262f9d526e28601231;default-pinout-with-warning:bf210232d30fc684172eb4dfd2b23325439322e8;drivers_revert:350a5aa1d712519d023f5bcf4e11262ab77b4478;textmode-improvements:f1535956efb52e6a8fd6bea185a259e807cb906e]|RELEASE:[2.1.0|0177f784eee3c4ce1f103072733e18d46a265cef]
 adafruit/Adafruit-DVI-Sock-for-Pico-PCB: BRANCHES:[main:f9e5a5557654b1b3d8d63e5405fc23394c13cd19]|RELEASE:[none|none]
+adafruit/Adafruit-Digital-Audio-Bit-PCB: BRANCHES:[main:33e8d7c7d55d1c5692d9f319ac364c06c3720d12]|RELEASE:[none|none]
 adafruit/Adafruit-DotStar-FeatherWing-PCB: BRANCHES:[master:5a438d765b2a9e4f756714c5385a355e00b80270]|RELEASE:[none|none]
 adafruit/Adafruit-DragonTail-for-micro-bit-PCB: BRANCHES:[master:2f220715487c3b55339cd84be5d9f9bac4e7a779]|RELEASE:[none|none]
 adafruit/Adafruit-E-Ink-Bonnet-for-Raspberry-Pi-PCB: BRANCHES:[main:1989721717d068c1726f18f8ec16ca58ac011fee]|RELEASE:[none|none]
