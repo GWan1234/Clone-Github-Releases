@@ -1552,7 +1552,7 @@ home-assistant/app-openwakeword: BRANCHES:[renovate/home-assistant-workflows-0.x
 home-assistant/app-piper: BRANCHES:[renovate/home-assistant-workflows-0.x:372731bcce84ecb1d7542feec785c6b3e533a698;main:6b74521f20db07a0f6bda7a5e03805dda61fdb79]|RELEASE:[2.5.5|99983041aab5411767e9608a989caf47f9ed8588]
 home-assistant/app-rpc-shutdown: BRANCHES:[renovate/home-assistant-workflows-0.x:f9d12c5fb226d596956c924512d0e4eb20d81c61;main:327024b2584c877bb6d12ed19c7a1811ab967e9e]|RELEASE:[3.1.0|d98dc483519aaccbf8345af29402b6a64e5df642]
 home-assistant/app-samba: BRANCHES:[renovate/home-assistant-workflows-0.x:a5564a1a0460f4c0d7fbbeaf60ffd1b2600b8938;main:cd8d95857bc8be6c4b823103edf327c3b6b5f4df]|RELEASE:[12.11.0|aedcc750ee69c1a7c72ff830676204a3131381e8]
-home-assistant/app-silabs-flasher: BRANCHES:[main:2c0ae3651a27f2419e12cbb735a5ae504ab4f001;modernize-flasher-v1:8fe726beb81c7b9b5fa26bf822f60d0b96ecb0eb]|RELEASE:[1.0.0|2c0ae3651a27f2419e12cbb735a5ae504ab4f001]
+home-assistant/app-silabs-flasher: BRANCHES:[renovate/home-assistant-workflows-0.x:7dc410261c554e9bec05228d7bf267138b0f156f;main:2c0ae3651a27f2419e12cbb735a5ae504ab4f001;modernize-flasher-v1:8fe726beb81c7b9b5fa26bf822f60d0b96ecb0eb]|RELEASE:[1.0.0|2c0ae3651a27f2419e12cbb735a5ae504ab4f001]
 home-assistant/app-speech-to-phrase: BRANCHES:[renovate/pysilero-vad-3.x:4974cb0d61877524b932021506e0a2f132341315;main:40a3a2672b6e182d2328889add7d8a954574f18e]|RELEASE:[none|none]
 home-assistant/app-ssh: BRANCHES:[main:53dbc640cce568ebcdd182d7113455a62808c684]|RELEASE:[10.6.0|d9513b4bfeed96c4af8c210836ad3a679f0a1636]
 home-assistant/app-vlc: BRANCHES:[main:8496bc9c18a183469b50058188a6cc138037f721]|RELEASE:[1.2.0|66c30e0fdda497ac3d7a877b1c291ce106e1b8c8]
