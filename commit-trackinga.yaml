@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-07 09:38
+commit-tracking: 2026-12-07 09:42
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -2495,7 +2495,7 @@ syb999/openwrt-uclibc-mpg123: BRANCHES:[master:fae9958944150f4c4d8e1f1872c374967
 syb999/openwrt-uclibc-usbip: BRANCHES:[master:f562bd2068b75937431308a542acb5f22db05421]|RELEASE:[none|none]
 syb999/openwrt-uclibc-wireguard: BRANCHES:[master:1f728ac8078a24da4b7446fe40f69eaaf4eb5774]|RELEASE:[none|none]
 syb999/openwrt-udp2raw: BRANCHES:[master:dbd4dd8413968683c5a55a30dae7467951f468a4]|RELEASE:[none|none]
-syb999/openwrt_llama: BRANCHES:[master:4e15f611597c8c076421a42cdab124c237c49b2f]|RELEASE:[none|none]
+syb999/openwrt_llama: BRANCHES:[master:5d91b09d18b7ce83290eadb4cb4b26794c2dcb00]|RELEASE:[3B-agent|3c6ef6fdfc00f90d5e13b462235257b794ce9904]
 syb999/openwrt_rtk: BRANCHES:[master:d237e45ee480ee7e75c80a4c61e1a335a0a77755]|RELEASE:[none|none]
 syb999/openwrtbb: BRANCHES:[master:24f647e1b028c3fa52b5b592b1f792bd7325f6be]|RELEASE:[none|none]
 syb999/oui: BRANCHES:[gh-pages:6818f72989fd803267cf3120cf79cab142198235;master:023b9bee9d42932b3c3b4b303c3da4aa55b8fc3c]|RELEASE:[none|none]
