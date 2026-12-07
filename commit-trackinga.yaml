@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-07 10:04
+commit-tracking: 2026-12-07 10:06
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -2015,11 +2015,11 @@ naoki66/CookLikeHOC: BRANCHES:[main:044fcb7b231ae9acbf87ec3b01a32b7f2212e658;vit
 naoki66/Custom_OpenClash_Rules: BRANCHES:[main:7a76eea88c302a3b3fd63a61cacd19ffb9aaffb2]|RELEASE:[none|none]
 naoki66/Gemtek-brightspeed-chainloader: BRANCHES:[main:a9a12de558903ee3a850211d4939136822f14920]|RELEASE:[2026-11-11-a9a12de55890|a9a12de558903ee3a850211d4939136822f14920]
 naoki66/ImmortalWrt-for-Gemtek-XG2010G: BRANCHES:[master:b935a2b940146c228ec0e2d51ae0d52c34e785a3]|RELEASE:[none|none]
-naoki66/ImmortalWrt-for-Gemtek-brightspeed: BRANCHES:[master:475b6b67ca1267cfeeb3ece414b2bd6d2530a1e1]|RELEASE:[20261203|475b6b67ca1267cfeeb3ece414b2bd6d2530a1e1]
+naoki66/ImmortalWrt-for-Gemtek-brightspeed: BRANCHES:[master:475b6b67ca1267cfeeb3ece414b2bd6d2530a1e1]|RELEASE:[20261206|475b6b67ca1267cfeeb3ece414b2bd6d2530a1e1]
 naoki66/LibreTV: BRANCHES:[main:78ee8bbacc6494b58d0d03e4a1d3879f4cf5ccee]|RELEASE:[none|none]
 naoki66/MoonTV: BRANCHES:[master:702008e7970a749da539f13c24d63cc8524b6da7;main:791de3bd997d371215a4c2ffcafc22702268ec5d]|RELEASE:[none|none]
 naoki66/OmniBox-Spider: BRANCHES:[main:4491c18eb3f2fb4e0b3d2f7218452afd442e9f92]|RELEASE:[none|none]
-naoki66/OpenWrt_AC-Controller: BRANCHES:[dependabot/go_modules/modernc.org/sqlite-1.63.0:3c35b87c9ee2572c0b4efb69068f49e5f8d6c7c7;main:dbda7dee997f3f6c647d03ebdcfab2e817860b74;dependabot/github_actions/actions/checkout-7:8dc204729c253c380afcb893395e3ad61ad30790;dependabot/github_actions/actions/upload-artifact-7:6800fea4529ac3e8567ce521d5507ebe51fb76c0;dependabot/github_actions/actions/download-artifact-8:6c9a1cc7c6e5a7b5db906d173d3b5e8edab5acfe;dependabot/docker/controller/golang-1.27-alpine:1d91341822cda5e8975ee07ff06f1148886cf3c7;dependabot/github_actions/actions/setup-go-7:329c2bc8e0ffcd96efc68759d9d964b52e05a990;dependabot/go_modules/golang.org/x/sys-0.50.0:c8ed8d6fd580c2673e93b5de8c5295e4a8ec8254;main-rewritten:f7dcef1e262a711bf6ae6bad5ac5042b2d958e92]|RELEASE:[v0.7.8|2be00a01783d93650dd1321c362a46eff0dc56b9]
+naoki66/OpenWrt_AC-Controller: BRANCHES:[dependabot/go_modules/modernc.org/sqlite-1.64.0:982b35fb9179c78f40a8ad7b3226b3bbe484183e;main:504b024bcedc66c72d9018ad6817dec9d149e52c;dependabot/go_modules/modernc.org/sqlite-1.63.0:e0c9bbfdbd2aa242461fefe3b03b8c58767f5018;main-rewritten:f7dcef1e262a711bf6ae6bad5ac5042b2d958e92]|RELEASE:[v0.8.0|94f282e209bb114b27c35a9420a58d4e33640870]
 naoki66/OpenWrt_ONU_CONFIG: BRANCHES:[main:3cb13560459f1d51136dac662baa1f399028b2b4]|RELEASE:[none|none]
 naoki66/ProxmoxVE-7.3-DIY: BRANCHES:[master:81c19ea3384da1bd603b41b16329b86b8a854313]|RELEASE:[none|none]
 naoki66/RRR: BRANCHES:[main:aef6ab74da5e79795ff2e3faf30c3af19b543ad5]|RELEASE:[none|none]
@@ -2061,6 +2061,7 @@ naoki66/rea: BRANCHES:[release-please--branches--main--components--rea-agents:fe
 naoki66/rr: BRANCHES:[main:56319ae3474f439e0eb36618ba50b293dc51dcb6;arpl-i18n:e085e4ee48ec7799f72fde48aca22383dd0d2a06]|RELEASE:[none|none]
 naoki66/rr-addons: BRANCHES:[main:46748f785c920a63485a9c80c1c1f54e2d1bd3cd]|RELEASE:[none|none]
 naoki66/rr-modules: BRANCHES:[main:3ea9e3c4953fb87eb2582a2f8825b8767980d566]|RELEASE:[none|none]
+naoki66/rtl9617c-fxs: BRANCHES:[main:2bc9003522259f9256de2811cf7c0773e496a147]|RELEASE:[none|none]
 naoki66/sub-web-modify: BRANCHES:[master:7e00b7e8467ad65549d144ddf412521ffbf480fe]|RELEASE:[none|none]
 naoki66/syno-acme: BRANCHES:[main:5712f81dd85da9c2a953609a0c72df8fdece4dc8;master:186137f21ce82cc2fea9b4e06c3767044910c62c]|RELEASE:[none|none]
 naoki66/tariff: BRANCHES:[main:c5f870a7e1c5c1cf2a371fd78647cdcc67c129a4]|RELEASE:[none|none]
