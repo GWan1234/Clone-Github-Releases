@@ -131,17 +131,32 @@ jobs:
         run: |
           python markdown_backup.py --config websites.yml --site doc.rpdzkj.cn
 
+
       - name: Write backup manifest
         if: always()
         run: |
+          set -e
+
+          # 确保目录存在
+          mkdir -p logs mirror/V1 mirror/V2 mirror/V3
+
           {
+            echo "Website backup manifest"
             echo "UTC: $(date -u '+%Y-%m-%d %H:%M:%S')"
+            echo
+
             for v in V1 V2 V3; do
-              echo "$v files: $(find "mirror/$v" -type f 2>/dev/null | wc -l)"
-              du -sh "mirror/$v" 2>/dev/null || true
+              echo "========== $v =========="
+              echo "Files: $(find "mirror/$v" -type f 2>/dev/null | wc -l)"
+              echo "Size:"
+              du -sh "mirror/$v" 2>/dev/null || echo "0"
+              echo
             done
+
           } > logs/backup-manifest.txt
+
           cat logs/backup-manifest.txt
+
 
       - name: Verify selected backup outputs
         run: |
