@@ -1,0 +1,82 @@
+# V1: SiteOne 普通 HTTP；V2: SiteOne Chromium 渲染；V3: Markdown 专用下载
+backup:
+  v1:
+    enabled: true
+    directory: "mirror/V1"
+  v2:
+    enabled: true
+    directory: "mirror/V2"
+  v3:
+    enabled: true
+    directory: "mirror/V3"
+  release:
+    enabled: true
+    directory: "release-assets"
+    volume_size_mb: 1500
+    tag_prefix: "website-backup"
+
+websites:
+  - name: "Youyeetoo Wiki"
+    id: "wiki.youyeetoo.cn"
+    enabled: true
+    url: "https://wiki.youyeetoo.cn/"
+    max_non200_responses_per_basename: 200
+    v3: { enabled: false }
+
+  - name: "RPDZ 文档站"
+    id: "doc.rpdzkj.cn"
+    enabled: true
+    url: "https://doc.rpdzkj.cn/#/"
+    max_non200_responses_per_basename: 200
+    v3:
+      enabled: true
+      base_url: "https://doc.rpdzkj.cn/"
+      export_dir: "mirror/V3/doc.rpdzkj.cn"
+      seed_files: ["README.md", "_sidebar.md"]
+      max_pages: 2000
+      request_delay: 0.35
+      request_timeout: 30
+      max_retries: 3
+      user_agent: "Mozilla/5.0 (compatible; WebsiteMarkdownBackup/1.0)"
+
+  - name: "Fanconn Wiki"
+    id: "wiki.fanconn.com"
+    enabled: true
+    url: "https://wiki.fanconn.com/docs/intro/"
+    max_non200_responses_per_basename: 150
+    v3: { enabled: false }
+
+  - name: "Embedfire 文档"
+    id: "doc.embedfire.com"
+    enabled: true
+    url: "https://doc.embedfire.com/products/link/zh/latest/index.html"
+    max_non200_responses_per_basename: 200
+    v3: { enabled: false }
+
+  - name: "KickPi 文档"
+    id: "doc.kickpi.cn"
+    enabled: true
+    url: "https://doc.kickpi.cn/"
+    max_non200_responses_per_basename: 200
+    v3: { enabled: false }
+
+  - name: "Kiwipi"
+    id: "kiwipi.com.cn"
+    enabled: true
+    url: "https://kiwipi.com.cn/"
+    max_non200_responses_per_basename: 200
+    v3: { enabled: false }
+
+  - name: "Mekotronics"
+    id: "www.mekotronics.com"
+    enabled: true
+    url: "https://www.mekotronics.com/"
+    max_non200_responses_per_basename: 200
+    v3: { enabled: false }
+
+  - name: "DCZTL"
+    id: "www.dcztl.com"
+    enabled: true
+    url: "https://www.dcztl.com/"
+    max_non200_responses_per_basename: 100
+    v3: { enabled: false }

@@ -1,0 +1,218 @@
+name: Website Three-Track Backup
+
+on:
+  schedule:
+    # UTC 时间：每月 1 日 03:20
+    - cron: "20 3 1 * *"
+  workflow_dispatch:
+    inputs:
+      run_v1:
+        description: "执行 V1：SiteOne 普通爬取"
+        required: true
+        type: boolean
+        default: true
+      run_v2:
+        description: "执行 V2：SiteOne Chromium 浏览器渲染"
+        required: true
+        type: boolean
+        default: true
+      run_v3:
+        description: "执行 V3：Markdown 专用下载"
+        required: true
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: website-backup
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    env:
+      PYTHONUNBUFFERED: "1"
+      TZ: UTC
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y zip unzip curl ca-certificates
+          python -m pip install --upgrade pip PyYAML
+
+      - name: Install SiteOne Crawler
+        run: |
+          curl -1sLf 'https://dl.cloudsmith.io/public/janreges/siteone-crawler/setup.deb.sh' | sudo -E bash
+          sudo apt-get install -y siteone-crawler
+          siteone-crawler --version
+
+      - name: Prepare clean output directories
+        run: |
+          mkdir -p mirror/V1 mirror/V2 mirror/V3 release-assets logs
+          rm -rf mirror/V1/* mirror/V2/* mirror/V3/* release-assets/* logs/*
+
+      - name: V1 - SiteOne normal HTTP crawl
+        if: ${{ github.event_name == 'schedule' || inputs.run_v1 }}
+        run: |
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          import yaml
+          cfg = yaml.safe_load(Path('websites.yml').read_text(encoding='utf-8'))
+          v1 = cfg.get('backup', {}).get('v1', {})
+          if not v1.get('enabled', True):
+              raise SystemExit(0)
+          failures = []
+          for site in cfg.get('websites', []):
+              if not site.get('enabled', True):
+                  continue
+              sid, url = site['id'], site['url']
+              limit = int(site.get('max_non200_responses_per_basename', 200))
+              out = Path(v1.get('directory', 'mirror/V1')) / sid
+              out.mkdir(parents=True, exist_ok=True)
+              # URL、目录和 max-non200 值沿用网站清单中的原始定义。
+              cmd = ['siteone-crawler', f'--url={url}',
+                     f'--offline-export-dir={out.as_posix()}',
+                     f'--max-non200-responses-per-basename={limit}']
+              print('\n[V1]', sid, ' '.join(cmd), flush=True)
+              result = subprocess.run(cmd, stdout=subprocess.PIPE,
+                                      stderr=subprocess.STDOUT, text=True)
+              Path(f'logs/V1-{sid}.log').write_text(result.stdout or '', encoding='utf-8')
+              print(result.stdout or '')
+              if result.returncode:
+                  failures.append(sid)
+          if failures:
+              raise SystemExit('V1 failed: ' + ', '.join(failures))
+          PY
+
+      - name: V2 - SiteOne Chromium browser-rendered crawl
+        if: ${{ github.event_name == 'schedule' || inputs.run_v2 }}
+        run: |
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          import yaml
+          cfg = yaml.safe_load(Path('websites.yml').read_text(encoding='utf-8'))
+          v2 = cfg.get('backup', {}).get('v2', {})
+          if not v2.get('enabled', True):
+              raise SystemExit(0)
+          failures = []
+          for site in cfg.get('websites', []):
+              if not site.get('enabled', True):
+                  continue
+              sid, url = site['id'], site['url']
+              limit = int(site.get('max_non200_responses_per_basename', 200))
+              out = Path(v2.get('directory', 'mirror/V2')) / sid
+              out.mkdir(parents=True, exist_ok=True)
+              cmd = ['siteone-crawler', f'--url={url}',
+                     f'--offline-export-dir={out.as_posix()}',
+                     f'--max-non200-responses-per-basename={limit}',
+                     '--browser', '--browser-auto-download', '--browser-no-sandbox',
+                     '--browser-wait=networkidle', '--browser-wait-extra=1000']
+              print('\n[V2]', sid, ' '.join(cmd), flush=True)
+              result = subprocess.run(cmd, stdout=subprocess.PIPE,
+                                      stderr=subprocess.STDOUT, text=True)
+              Path(f'logs/V2-{sid}.log').write_text(result.stdout or '', encoding='utf-8')
+              print(result.stdout or '')
+              if result.returncode:
+                  failures.append(sid)
+          if failures:
+              raise SystemExit('V2 failed: ' + ', '.join(failures))
+          PY
+
+      - name: V3 - Generic Markdown crawler
+        if: ${{ github.event_name == 'schedule' || inputs.run_v3 }}
+        run: |
+          python markdown_backup.py --config websites.yml --site doc.rpdzkj.cn
+
+      - name: Write backup manifest
+        if: always()
+        run: |
+          {
+            echo "UTC: $(date -u '+%Y-%m-%d %H:%M:%S')"
+            for v in V1 V2 V3; do
+              echo "$v files: $(find "mirror/$v" -type f 2>/dev/null | wc -l)"
+              du -sh "mirror/$v" 2>/dev/null || true
+            done
+          } > logs/backup-manifest.txt
+          cat logs/backup-manifest.txt
+
+      - name: Verify selected backup outputs
+        run: |
+          set -e
+          if [ "${{ github.event_name == 'schedule' || inputs.run_v1 }}" = "true" ] && [ -z "$(find mirror/V1 -type f -print -quit)" ]; then echo 'V1 is empty'; exit 1; fi
+          if [ "${{ github.event_name == 'schedule' || inputs.run_v2 }}" = "true" ] && [ -z "$(find mirror/V2 -type f -print -quit)" ]; then echo 'V2 is empty'; exit 1; fi
+          if [ "${{ github.event_name == 'schedule' || inputs.run_v3 }}" = "true" ] && [ -z "$(find mirror/V3 -type f -print -quit)" ]; then echo 'V3 is empty'; exit 1; fi
+
+      - name: Create 1.5 GB split ZIP archives
+        run: |
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          import yaml
+          cfg = yaml.safe_load(Path('websites.yml').read_text(encoding='utf-8'))
+          rel = cfg.get('backup', {}).get('release', {})
+          if not rel.get('enabled', True):
+              raise SystemExit(0)
+          out = Path(rel.get('directory', 'release-assets'))
+          out.mkdir(parents=True, exist_ok=True)
+          size = int(rel.get('volume_size_mb', 1500))
+          for version in ('V1', 'V2', 'V3'):
+              folder = Path('mirror') / version
+              if not folder.exists() or not any(folder.rglob('*')):
+                  continue
+              archive = out / f'{version}.zip'
+              subprocess.run(['zip', '-s', f'{size}m', '-r', str(archive), str(folder)], check=True)
+              # 分卷 ZIP 不能直接用 zip -T 更新/校验；先合并为临时单卷 ZIP 再测试。
+              merged = out / f'{version}-verify.zip'
+              subprocess.run(['zip', '-s', '0', str(archive), '--out', str(merged)], check=True)
+              subprocess.run(['zip', '-T', str(merged)], check=True)
+              merged.unlink()
+          PY
+          cp websites.yml release-assets/websites.yml
+          find release-assets -maxdepth 2 -type f -printf '%p %s bytes\n' | sort
+
+      - name: Upload diagnostic artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: website-backup-logs-${{ github.run_number }}
+          path: |
+            logs/
+            mirror/V1/
+            mirror/V2/
+            mirror/V3/
+          if-no-files-found: warn
+          retention-days: 7
+
+      - name: Publish all ZIP volumes to one GitHub Release
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          PREFIX=$(python -c "import yaml; print(yaml.safe_load(open('websites.yml'))['backup']['release'].get('tag_prefix','website-backup'))")
+          TAG="${PREFIX}-$(date -u +%Y%m%d)"
+          TITLE="Website backup $(date -u +%Y-%m-%d)"
+          NOTES=$(cat <<'EOF'
+          Automated three-track website backup.
+
+          V1: SiteOne normal HTTP crawl (8 sites)
+          V2: SiteOne Chromium browser rendering (8 sites)
+          V3: Markdown crawler (RPDZ; other sites are not configured for V3)
+
+          ZIP split size: 1.5 GB per volume. Download every volume belonging to a ZIP.
+          EOF
+          )
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" release-assets/* --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES"
+          else
+            gh release create "$TAG" release-assets/* --title "$TITLE" --notes "$NOTES"
+          fi
