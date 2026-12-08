@@ -47,10 +47,34 @@ jobs:
           python -m pip install --upgrade pip PyYAML
 
       - name: Install SiteOne Crawler
+        shell: bash
         run: |
-          curl -1sLf 'https://dl.cloudsmith.io/public/janreges/siteone-crawler/setup.deb.sh' | sudo -E bash
+          set -e
+
+          echo "======================================"
+          echo "Installing SiteOne Crawler"
+          echo "======================================"
+
+          curl -1sLf 'https://dl.cloudsmith.io/public/janreges/siteone-crawler/setup.deb.sh' \
+            | sudo -E bash
+
           sudo apt-get install -y siteone-crawler
-          siteone-crawler --version
+
+          echo
+          echo "======================================"
+          echo "Verify installation"
+          echo "======================================"
+
+          command -v siteone-crawler
+
+          siteone-crawler --version || true
+
+          echo
+          echo "======================================"
+          echo "Check available options"
+          echo "======================================"
+
+          siteone-crawler --help
 
       - name: Prepare clean output directories
         run: |
