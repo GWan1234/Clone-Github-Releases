@@ -74,8 +74,6 @@ jobs:
           echo "Check available options"
           echo "======================================"
 
-          siteone-crawler --help
-
       - name: Prepare clean output directories
         run: |
           mkdir -p mirror/V1 mirror/V2 mirror/V3 release-assets logs
