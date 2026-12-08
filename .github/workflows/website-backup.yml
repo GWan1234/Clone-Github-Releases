@@ -58,7 +58,7 @@ jobs:
           curl -1sLf 'https://dl.cloudsmith.io/public/janreges/siteone-crawler/setup.deb.sh' \
             | sudo -E bash
 
-          sudo apt-get install -y siteone-crawler
+          sudo apt install -y siteone-crawler-static
 
           echo
           echo "======================================"
