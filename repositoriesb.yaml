@@ -33,7 +33,9 @@ allrepositories:
   - crysister
   - mt6890-cpe-recovery
   - mralinp
-  
+  - dpusta
+  - disclosurez
+
 
   - emqx
   #   250
