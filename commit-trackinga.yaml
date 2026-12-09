@@ -1289,7 +1289,7 @@ badtroll77/thelastoutpost-ESP32-C6-LCD-1.47_video_player: BRANCHES:[main:fe4f30b
 ben423423n32j14e/zigbee2mqttadminpanel: BRANCHES:[master:9d9af15eab216e77da68e89f93e628ed0e2e779e]|RELEASE:[none|none]
 catborise/VManagePlatform: BRANCHES:[master:9d5761f28333bdd80befc23759a276336e2b1ba6]|RELEASE:[none|none]
 catborise/backupvm2: BRANCHES:[master:e502b9f4ec4b6feef4fb0b28f361025930b9fd77]|RELEASE:[none|none]
-catborise/bizcarder: BRANCHES:[main:638779ca717c88f9a079e5fa3f84130ccca895d0;feat/executive-assistant-agenda:9738e71fd8b41f533ad630945c759a1b6c41e209]|RELEASE:[v2.1.0|86983280f5ea61b6149e90070acd6fa6c30b898f]
+catborise/bizcarder: BRANCHES:[main:e1ae4b3779d78787c83c9c9db9a7c7e90fc60890;feat/executive-assistant-agenda:9738e71fd8b41f533ad630945c759a1b6c41e209]|RELEASE:[v2.1.0|86983280f5ea61b6149e90070acd6fa6c30b898f]
 catborise/blocked-sites-in-south-korea: BRANCHES:[main:4eaba93608d74004ec507f765ad011bdd08b672d]|RELEASE:[none|none]
 catborise/docker-webvirtcloud: BRANCHES:[master:d72213ba26cd5d35a2bccd8ceff5308e3a1ee1ae;tree/honza:4c2e93ed6954db068a3d505cd616ee7438211e1c;upgrade/d94ca38:66b44278dcf4e21b30c0cd1b4f7c28e4c6d5141b]|RELEASE:[none|none]
 catborise/filesender: BRANCHES:[development:632bc1956d0d059eeef1c31b941c8b894fbf19ec;master:d908ef1cce9393b77184a922900a30c123d505de;revert-526-master:9e1ba1a50863a74b2198b2e587c3d2c3d7218fc2;guidoaben-patch-1:b84b128202a3795d72ad831e44ab3d5247b60c1f;revert-267-2018/march/language-import/en_au:65751a69dbe71e0f92d5b7d45a5cb7cac65d160b;revert-183-2017/zipsagain:578326ab61e1b250e479ab7b7ed04526518ab95b;nicole-updates:f23e4ad6ebeaf8320ffc0484e3cb253009f6cabc;filesender-1.6:5724cd3096687818a1b277c64f9572f91876fcae;wip-break-travis:194aec1c7cdbb5954622aeeb1af4c9e603a96230]|RELEASE:[none|none]
