@@ -1543,7 +1543,7 @@ adafruit/Adafruit_CircuitPlayground: BRANCHES:[master:a6708e5a32bb63713add2aba2d
 adafruit/Adafruit_CircuitPython_24LC32: BRANCHES:[main:c00b2117005011a77fb4e3e65f385176189f1e89]|RELEASE:[1.2.6|c00b2117005011a77fb4e3e65f385176189f1e89]
 adafruit/Adafruit_CircuitPython_74HC595: BRANCHES:[main:8fe7ffa3cd0a7b656575c667b69155497e9137cc;discord-fix:3ddfee13b6ae106c98bc1573dd08cc894e25c014]|RELEASE:[1.5.2|8fe7ffa3cd0a7b656575c667b69155497e9137cc]
 adafruit/Adafruit_CircuitPython_ACeP7In: BRANCHES:[main:488d485db56502609c8b9f5fcc281f2e6c18bcbb]|RELEASE:[1.0.5|488d485db56502609c8b9f5fcc281f2e6c18bcbb]
-adafruit/Adafruit_CircuitPython_AD569x: BRANCHES:[main:f3c9c6194af728c309facdb83dfc8b4e7a34ccf2]|RELEASE:[2.0.11|f3c9c6194af728c309facdb83dfc8b4e7a34ccf2]
+adafruit/Adafruit_CircuitPython_AD569x: BRANCHES:[main:e3527ee1ac91fd70fdca17e85b0b6ee4431c095c]|RELEASE:[2.0.12|e3527ee1ac91fd70fdca17e85b0b6ee4431c095c]
 adafruit/Adafruit_CircuitPython_ADG72x: BRANCHES:[main:b26a70236cc6c532bb0a515c829b04e70fe32378]|RELEASE:[1.0.7|b26a70236cc6c532bb0a515c829b04e70fe32378]
 adafruit/Adafruit_CircuitPython_ADS122C04: BRANCHES:[main:5a89ab160ef6426d4402509d4a5b3a17762ee441]|RELEASE:[1.0.2|5a89ab160ef6426d4402509d4a5b3a17762ee441]
 adafruit/Adafruit_CircuitPython_ADS1x15: BRANCHES:[main:f83cd40a7c0bf0a67d61895716bcaf59ba2d92de]|RELEASE:[3.0.5|f83cd40a7c0bf0a67d61895716bcaf59ba2d92de]
