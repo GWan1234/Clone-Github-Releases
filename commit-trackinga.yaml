@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-09 11:28
+commit-tracking: 2026-12-09 11:30
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -2010,7 +2010,7 @@ mritd/kmtv: BRANCHES:[main:666666660b37a73b7c528f3ec16dfc6c5d12f62a;fix/apple-me
 mvbekkum/reflexion-sparql: BRANCHES:[master:c2dacc9ee0e3ba2b724223ca6a3462fa3e12ff5d]|RELEASE:[none|none]
 naoki66/8311-was-110-firmware-builder: BRANCHES:[master:7d89440c7d9e1f209140910bb039f5d5a24dfbed;pon_status:11c6347220566a466d2ed9db8cdaaf32add8b526]|RELEASE:[none|none]
 naoki66/ACL4SSR: BRANCHES:[master:c461e84746a178bcb792d03b089964dee10bcc01]|RELEASE:[none|none]
-naoki66/Actions-OpenWrt: BRANCHES:[main:b48d82a323e5fff34f8c837d0e132c08a1ca2377;codex/workflow-optimizations:f17fcbf1579d3dcacb2fff7069d5a26689478b6e]|RELEASE:[imagebuilder25.12.0-x64-20261203-0123|b48d82a323e5fff34f8c837d0e132c08a1ca2377]
+naoki66/Actions-OpenWrt: BRANCHES:[main:b48d82a323e5fff34f8c837d0e132c08a1ca2377;codex/workflow-optimizations:f17fcbf1579d3dcacb2fff7069d5a26689478b6e]|RELEASE:[immortalwrt-24.10-X64-2026.12.08-1236|b48d82a323e5fff34f8c837d0e132c08a1ca2377]
 naoki66/CF-Workers-docker.io: BRANCHES:[main:059ff30b89e564ca07b56a2958821f02e6371391]|RELEASE:[none|none]
 naoki66/CookLikeHOC: BRANCHES:[main:044fcb7b231ae9acbf87ec3b01a32b7f2212e658;vitepress:928c53d3996b4c85278832d9eeda5833cdba7967]|RELEASE:[none|none]
 naoki66/Custom_OpenClash_Rules: BRANCHES:[main:7a76eea88c302a3b3fd63a61cacd19ffb9aaffb2]|RELEASE:[none|none]
@@ -2047,6 +2047,7 @@ naoki66/luci-app-pushbot: BRANCHES:[master:87b187d8b1d8b457ad878820a245c7b964c90
 naoki66/luci-theme-argon: BRANCHES:[codex/onu-menu-icons:9d14a0bb99c530f9141a2f43587da6a07e37532c;updates:aba33ccaac118cad3ebccad55701a91fbd8c1fdc;master:5d6a6e8b86ea9aee0f3cbb9637f9140414153a45;3.0:585c22b5372edd0b02ae570417a111355045cdcc;release/v2.4.8-hotfix:9f5d1e79e67623f4006a86471116b6745ea845f7;refactor/architecture:629471f71e1b85bf6257f7db7a1334ba98715163;revert-671-patch-1:e59a7efa8fe7dd988b6e7127bf160f5021096e2d;dev-new:38c19723507766da84e5496580bf44002f83cddd;copilot/fix-loading-icon-alignment:0ec03f824634f10bd73d057b4d0e5c9e9359c07b;18.06:d6dd165802938d455e4967aefd8a95e47773b5d7]|RELEASE:[none|none]
 naoki66/lucky: BRANCHES:[master:b1ef71c36cffcc07aeced03022d52cacdf03cf74]|RELEASE:[none|none]
 naoki66/mdd-sim-gateway: BRANCHES:[main:71ea92728fb1aa4f22bb7a4e7794285c41cd9668;develop:540bf0ab315e39fcda69674f834c69ec099ae965;fix/container-modem-name-vowifi-reason:e7578b7afbad14ece7597dd850790fc78e27aca0]|RELEASE:[none|none]
+naoki66/megaco-sip-gateway: BRANCHES:[main:1fbabe213752d314b905bc7c2083af074380a89e]|RELEASE:[none|none]
 naoki66/nas-tools: BRANCHES:[master:974321e92b02d5dc55785edbd5b2320c27b3aa67]|RELEASE:[none|none]
 naoki66/nas-toolsB: BRANCHES:[master:1a54303946f87d8b672999df222f5304ec02934f]|RELEASE:[none|none]
 naoki66/node-ws: BRANCHES:[hug:8c2c9dbb59844755e2f04b10243a9af0ee2298b2;main:53873858d671987c527e864ac1bc2945cdb3671d;node-xray:7fe54391c79892f19503ae15444fcfabbd0b7a76]|RELEASE:[none|none]
