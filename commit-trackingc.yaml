@@ -2658,7 +2658,7 @@ waveshareteam/WAVEGO_Pro: BRANCHES:[main:3d74e86d7320a892a822739b21a2a1e62822c15
 waveshareteam/WM8960-Audio-HAT: BRANCHES:[master:d4915ac97730e78e43f985dabcf3903e85eb8b0a;6.18.x:fb6c81cef4126a0d0f0a28f4d49a8dceab883508;6.18-x:fbfbb0ee949103b6b3c07fd7bb9c5c6f3d9810ba;6.12.x:971890c0f31be554647f7591579c43b1bca55b93;rpi-4.9.y:a9aa1d0a10356fbfb56fcd8a63c7435ac80eb173]|RELEASE:[none|none]
 waveshareteam/WS_FingerprintF_Examples: BRANCHES:[main:66458220af3a68b6d6ece0063203829e84802f44]|RELEASE:[none|none]
 waveshareteam/Waveshare-DSI-LCD: BRANCHES:[main:0d3dcd2aa4eb65a46c98240baf326641a4c3884e]|RELEASE:[none|none]
-waveshareteam/Waveshare-ESP32-components: BRANCHES:[master:2a32f6b29802c1ea01cf4562d04ee74152377d03;feat/esp32-c6-touch-amoled-2-16-bsp:3ee1111431a150f0cc391288c59cee1b2e5e93ad;codex/fix-xc-touch-reset-gpio23:a95610f6f324bb32b2cba4fa347cdf1b892187b0]|RELEASE:[none|none]
+waveshareteam/Waveshare-ESP32-components: BRANCHES:[master:c98841fb730c1b9e50f86391d149c872541d0919;feat/esp32-c6-touch-amoled-2-16-bsp:3ee1111431a150f0cc391288c59cee1b2e5e93ad;codex/fix-xc-touch-reset-gpio23:a95610f6f324bb32b2cba4fa347cdf1b892187b0]|RELEASE:[none|none]
 waveshareteam/Waveshare-ScreenKey: BRANCHES:[main:badb772628495ffcb3e5432d7a8fb18a0385e03d]|RELEASE:[V1.1|badb772628495ffcb3e5432d7a8fb18a0385e03d]
 waveshareteam/arduino-esp32-boards: BRANCHES:[main:33719f7bde2c3bbdea0ac15a6221bc84f75e95fb]|RELEASE:[none|none]
 waveshareteam/codex-meter: BRANCHES:[main:7c6db73b923ce842ca4746ca735220ed9794d5e7]|RELEASE:[none|none]
