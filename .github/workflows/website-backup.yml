@@ -54,14 +54,6 @@ jobs:
           set -e
           curl -1sLf 'https://dl.cloudsmith.io/public/janreges/siteone-crawler/setup.deb.sh' | sudo -E bash
           sudo apt-get install -y siteone-crawler-static
-          command -v siteone-crawler
-          siteone-crawler --version
-          # 当前 2.5.1 的 --help 会在打印帮助后返回非零码，故只检查输出内容。
-          siteone-crawler --help > /tmp/siteone-help.txt 2>&1 || true
-          grep -q -- '--offline-export-dir=' /tmp/siteone-help.txt
-          grep -q -- '--browser ' /tmp/siteone-help.txt
-          grep -q -- '--browser-timeout=' /tmp/siteone-help.txt
-          echo "SiteOne crawler and browser options are ready."
 
       - name: Prepare clean output directories
         shell: bash
