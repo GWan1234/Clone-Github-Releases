@@ -1573,7 +1573,7 @@ m5stack/M5Template-C-CPP: BRANCHES:[main:ff1d57da79c9d738206d8e9a50550e8589c7a1c
 m5stack/M5Tools: BRANCHES:[master:2d9b8b2edcfe554c36b930f682140fe2c033c468]|RELEASE:[none|none]
 m5stack/M5Tough: BRANCHES:[master:2dc8ad313f13d64da8aaaa1c8a448e2862ddadee]|RELEASE:[none|none]
 m5stack/M5Unified: BRANCHES:[develop:21b31e49cc105870e8b937592fd502a9a41e2484;master:fb20bf98cf73416bf15e004cd4b2237972900f7d]|RELEASE:[0.3.1|fb20bf98cf73416bf15e004cd4b2237972900f7d]
-m5stack/M5Unit-8Angle: BRANCHES:[main:eb8263555f4563cd5b8b27276869789a5adfa50f]|RELEASE:[none|none]
+m5stack/M5Unit-8Angle: BRANCHES:[main:54515d5cff26fb1ec6b2bbaab8311883a3a53238;fix/driver-and-packaging:54515d5cff26fb1ec6b2bbaab8311883a3a53238]|RELEASE:[none|none]
 m5stack/M5Unit-8Angle-Internal-FW: BRANCHES:[main:26957170dfe2cda158fdfaa33c99324ff3daabfe]|RELEASE:[none|none]
 m5stack/M5Unit-8Encoder: BRANCHES:[main:7447df753d85ee485fe34721cc9a2f8e4aed05e4]|RELEASE:[0.0.1|2cec67233b2d4cf66cf3e6d7b156d48c35256a16]
 m5stack/M5Unit-8Encoder-Internal-FW: BRANCHES:[main:d822bd3e9d0b628a92131782a689fdb5882653d2]|RELEASE:[2.0|ea8805288555ac1305c09a7b58fd192e8cf17398]
