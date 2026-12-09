@@ -3146,6 +3146,7 @@ dikeckaan/z590-tomahawk-wifi-hackintosh-efi: BRANCHES:[main:b9a0bd73d667ba7f68e5
 dikeckaan/zte-f50-toolkit: BRANCHES:[main:f8a2da288898d95c2ad140ca582e7b341da1ff19]|RELEASE:[releasev2|f8a2da288898d95c2ad140ca582e7b341da1ff19]
 dikeckaan/zte-u30-pro-launcher: BRANCHES:[main:4c0d204975be0dfeb5b5547e37de62619eff55f2;guc-optimizasyonu:a24ee8c4d4e00b34aebf7cd0ea011229afba33ff]|RELEASE:[v2.7|95df5cd2caf6a60e929eab9443fad9a2866dd952]
 dikeckaan/zte-ums9620-kernel-5.4.254: BRANCHES:[imgbot:2d371017061beef21ce8e0377fcf31d9c057ea76;merge-with-MU3351:c10485991eba18cc0ed94a5691bffa5ef78b114b;u30air:b50db5b6224c11db42a246e8fcdaad1e1d59f478;main:b50db5b6224c11db42a246e8fcdaad1e1d59f478]|RELEASE:[none|none]
+disclosurez/AW1000Ultra-OpenWRT: BRANCHES:[main:b86dc5d56f4dc398a48ddc6c592515b18db8212a]|RELEASE:[none|none]
 dpusta/almost-helpful: BRANCHES:[main:6246bd2852eda376c578f9c8b9acf2468c68af89]|RELEASE:[none|none]
 dpusta/cidrsubnet: BRANCHES:[main:9d66353e44a55ac526f6aa07ac33447d51825fa3]|RELEASE:[none|none]
 dpusta/home-llm-proxy: BRANCHES:[main:90d1b64319706ebdcf0b9cdf4daa7f73b3c9b5f6]|RELEASE:[none|none]
