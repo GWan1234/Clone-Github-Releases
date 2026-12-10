@@ -244,9 +244,9 @@ jobs:
               print('[V3] Disabled in websites.yml; skipping.')
               raise SystemExit(0)
 
-          script = Path('scripts/markdown_backup.py')
+          script = Path('markdown_backup.py')
           if not script.is_file():
-              raise SystemExit('Missing required script: scripts/markdown_backup.py')
+              raise SystemExit('Missing required script: markdown_backup.py')
 
           log_file = Path('logs/V3-doc.rpdzkj.cn.log')
           cmd = [sys.executable, str(script), '--config', 'websites.yml', '--site', 'doc.rpdzkj.cn']
