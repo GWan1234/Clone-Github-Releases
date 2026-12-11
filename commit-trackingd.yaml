@@ -3145,7 +3145,7 @@ sparkfun/SparkFun_Red_Vision_Kit_for_XRP: BRANCHES:[gh-pages:0c412ec11d63829f575
 sparkfun/SparkFun_Red_Vision_Touch_Display_for_Pico: BRANCHES:[main:00066e6757895a66544c5c06ea17ca2a6486e0c5]|RELEASE:[none|none]
 sparkfun/SparkFun_Red_Vision_Touch_Display_for_RedBoard: BRANCHES:[main:55d207429ee28a6960ceab4883a13edf81adeecc]|RELEASE:[none|none]
 sparkfun/SparkFun_Refrigeration_Gas_Sensor_ZMOD4450_Qwiic: BRANCHES:[master:265d15c7acec81ca38a64c36feb75c299d38801f]|RELEASE:[none|none]
-sparkfun/SparkFun_RockBLOCK_9604_Shield: BRANCHES:[develop:d0995310b0c6ea9b0c06f74a9575e8854d8363bb;main:9315ee0d635cc33873ea00651bdada1377102a85]|RELEASE:[none|none]
+sparkfun/SparkFun_RockBLOCK_9604_Shield: BRANCHES:[develop:92da9608b23c0e5a2afa364a7ad1dad500f82821;main:9315ee0d635cc33873ea00651bdada1377102a85]|RELEASE:[none|none]
 sparkfun/SparkFun_Roller_Encoder_Breakout: BRANCHES:[main:9aeb5e878ea6ae5c3becabfbdb2607528404c4b3]|RELEASE:[none|none]
 sparkfun/SparkFun_SAMD_Register_Debug_Tools: BRANCHES:[main:2231c1c4be98e1c288b473670fbc630efc894318]|RELEASE:[none|none]
 sparkfun/SparkFun_SAMD_WDT_Arduino_Library: BRANCHES:[master:3b7228d5d86dac84cf8c7446bcec3402e459b3c7]|RELEASE:[none|none]
