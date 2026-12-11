@@ -562,7 +562,7 @@ DFRobot/pxt-micro-IOBOX: BRANCHES:[master:3e52e7ed48bcd1f04d05b93e7efecb30cdf625
 DFRobot/pxt-motor: BRANCHES:[master:3af4091584abe939ea773e09a82da683dbff0f70;fix/dual-stepper-equal-degrees:a0b6190813e5c3adb55133f8ed3ce292bfc9b3b2]|RELEASE:[none|none]
 DFRobot/pxt-zhangkong_microbit_expansion_for_boson: BRANCHES:[master:c6911ded61f696a44d2db2851bec4640102fc26a]|RELEASE:[v0.0.3|c6911ded61f696a44d2db2851bec4640102fc26a]
 DFRobot/raspberrypi_ups: BRANCHES:[master:d18bb92ff15dfc6f6c12dd9fcbb7709aadc65bf4]|RELEASE:[none|none]
-DFRobot/rk1828-notebook: BRANCHES:[rk3576:4069714359120e694624865974a8b4d1ca094d6c;dev_en:d88f3c05f4047736de02d3d228e2d82d741d0123;dev_cn:8d1fa5b28140dda4b83992d1f86b1408589e49c8;chinese:872568cca1fa00583e3199e238cb6240331819df;master:32a1d4018126b3c27a9e35e3c3ef0ab41c2cd0b3]|RELEASE:[none|none]
+DFRobot/rk1828-notebook: BRANCHES:[rk3576:4398bc6b004361937f8e08cb9b5338fa5cb0912b;dev_en:d88f3c05f4047736de02d3d228e2d82d741d0123;dev_cn:8d1fa5b28140dda4b83992d1f86b1408589e49c8;chinese:872568cca1fa00583e3199e238cb6240331819df;master:32a1d4018126b3c27a9e35e3c3ef0ab41c2cd0b3]|RELEASE:[none|none]
 DFRobot/rk3576-notebook: BRANCHES:[main:e143f17eebb07705dde1c23c864372322fd0b854]|RELEASE:[models-v1|a9bb92b996eac2493760ec717d87d1f4abd852fb]
 DFRobot/rtc-aigc-embedded-demo: BRANCHES:[master:9224e493e054b51fb607e3ed84473b6faa6d72b6]|RELEASE:[none|none]
 DFRobot/seeMoteCap: BRANCHES:[master:e52013341a552d430b0b7612423ea2e4f9cada66]|RELEASE:[none|none]
