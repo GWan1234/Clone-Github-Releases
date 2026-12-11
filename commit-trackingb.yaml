@@ -1721,7 +1721,7 @@ adafruit/Adafruit_CircuitPython_ImageLoad: BRANCHES:[main:11855997455465bc93670e
 adafruit/Adafruit_CircuitPython_Intellikeys: BRANCHES:[main:75075716ec2a968f9fd79e05b9a4bedbec93ee48]|RELEASE:[none|none]
 adafruit/Adafruit_CircuitPython_IterTools: BRANCHES:[main:c7295159281f63c18f658f47494738bf9620b03c]|RELEASE:[2.1.8|c7295159281f63c18f658f47494738bf9620b03c]
 adafruit/Adafruit_CircuitPython_JD79661: BRANCHES:[main:bb1c133e7892491f90254d09c28e62d0153bfb74]|RELEASE:[1.0.4|bb1c133e7892491f90254d09c28e62d0153bfb74]
-adafruit/Adafruit_CircuitPython_JD79667: BRANCHES:[main:4a5ce53302152058cac151cef6d5c528304d3437]|RELEASE:[1.0.3|4a5ce53302152058cac151cef6d5c528304d3437]
+adafruit/Adafruit_CircuitPython_JD79667: BRANCHES:[main:79e19c88178d6faafcc176f27fab91ca8adfa01f]|RELEASE:[1.0.4|79e19c88178d6faafcc176f27fab91ca8adfa01f]
 adafruit/Adafruit_CircuitPython_JSON_Stream: BRANCHES:[main:54b53031b137cd52cc4d282408bf2b839bb93e01]|RELEASE:[0.9.5|54b53031b137cd52cc4d282408bf2b839bb93e01]
 adafruit/Adafruit_CircuitPython_JTAG: BRANCHES:[main:5b5dea36851d35875de9edec2523eaacf0cae461]|RELEASE:[none|none]
 adafruit/Adafruit_CircuitPython_JWT: BRANCHES:[main:c5148643033ea4e6a55c0dbe2ee4027427ed68f9;REUSE:68f3480783e4757d32a641527d537c3cccf97e9f]|RELEASE:[1.2.25|c5148643033ea4e6a55c0dbe2ee4027427ed68f9]
