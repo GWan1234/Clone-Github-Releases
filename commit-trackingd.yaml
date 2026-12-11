@@ -3586,7 +3586,7 @@ ventoy/wimiso: BRANCHES:[master:2052ac4a462897708de71573129f71d54f72f614]|RELEAS
 vernesong/OpenClash: BRANCHES:[package:20866e2f56a26b7523c31bbb159f9d7f0a53d311;dev:91d73707a6bcd0f8ec96a57095d72b1b4357cbe7;core:276ae9d8e7f7d9b9814ae23e015cfe29804b2cbe;master:e553e82e01c697aefbe1555261a503f425e00ccd]|RELEASE:[v0.48.002|e553e82e01c697aefbe1555261a503f425e00ccd]
 waveshareteam/.github: BRANCHES:[main:715fab298db64f1b89822a1204d48102d5f91af8]|RELEASE:[none|none]
 waveshareteam/0.85inch-ScreenKey-Module: BRANCHES:[main:7d5f0c54384edeffe4ae17e35e8573eff8551e4b]|RELEASE:[none|none]
-waveshareteam/1.22inch_e-Paper: BRANCHES:[main:ff3996be0e52db4d17cc726301e108c463a033d3]|RELEASE:[none|none]
+waveshareteam/1.22inch_e-Paper: BRANCHES:[main:70485c78dfae86cc578258532738778a18043ea0]|RELEASE:[none|none]
 waveshareteam/1.46inch-Touch-LCD-Module: BRANCHES:[main:37f1f8cc184467fcaa6b841c940d5ea4d7f23169]|RELEASE:[none|none]
 waveshareteam/1.54inch-Touch-LCD-Module: BRANCHES:[main:f3a58436b584baf71f8c4bac80f604582a66132f]|RELEASE:[none|none]
 waveshareteam/1.54inch_e-Paper_E: BRANCHES:[main:c47e06cfe0e156e765216183837ad49ad8538c02]|RELEASE:[none|none]
