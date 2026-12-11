@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-11 19:42
+commit-tracking: 2026-12-11 19:43
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 21pages/rustdesk: BRANCHES:[websocket-proxy-ci:0e589b383f35d97917c35348dc2deefd53228d43;websocket-proxy:9ad0ca2358d31fca3d6748762c1ac8c3f17a16b6;window-arm64-build:93e22351adf7323b6c522a3c4811cfb8d8a27c2a;win7_cmd_null_std:342505108cdda83cd657021a52a4479c6f7c1b51;win7_cmd_old:b0df5c2bbe1b1de2e7e5cc75dd56559db4473273;win7_cmd_not_set_std:148b320e7bd830381c9ee32cdd6350b417b008f1;win7_cmd_log:8bac4c4c8c7f9dc38e50a9368f7bfa0238e64306;win7_cmd_remove_subsystem_hide_cmd:8ac31dce98e16da07aca4b2b583966a7c432fdd4;win7_cmd_init_hidden_window:4b3786d8d71d6403b4237b0431c75d238cc3f0d2;win7_32_cmd_remove_subsystem2:ec5334e1e30e5fd915932027c0e12ff41e4ae840]|RELEASE:[tmp|c844d99ff16092540f7b06c28d249fde1bc4ebca]
 33333s/zwrt-datad: BRANCHES:[main:059ebbbed701402ec745e2c90bea8a08897dd9b6;u30pro:0294220df8bc3f35376b9a6c3ceee8ab780ebe3a;arm32:41f2071804cb718b74d623fd795a3fa3cda87ba0;33333s/power-off-dormant:838ab27bc9e1415dc02362835654fb7d91fe2ea9;c:42dc577da8a04c9aae11f0f1925456bc21780362]|RELEASE:[v0.10.84|059ebbbed701402ec745e2c90bea8a08897dd9b6]
@@ -3905,7 +3905,7 @@ pvvx/iramsdk: BRANCHES:[master:b0b2bcc1e0bf9166b35f11ded7ca9f82eecedb83]|RELEASE
 pvvx/mp3_decode: BRANCHES:[master:c62af5da583660c94b55257855dbd0ccb1617be2]|RELEASE:[none|none]
 pvvx/pvvx.github.io: BRANCHES:[master:b03fc792261805900525e4bb508eb69a78fe5b98]|RELEASE:[none|none]
 pvvx/rtl00TstMinAmebaV35a: BRANCHES:[master:463a3a7057cb88ae04adef719ef0f770e700858c]|RELEASE:[none|none]
-rbouteiller/airplay-esp32: BRANCHES:[staging:7a50d140ff60543c2c3ce0e495a27b1302fd88a8;main:35be6fcb58f7224a50b9f8500482fa8a2a989307;codex/release-v0.2.1:40de1f721718fa10f6b36fc576eaac5f0aa3dce5]|RELEASE:[v0.3.0|35be6fcb58f7224a50b9f8500482fa8a2a989307]
+rbouteiller/airplay-esp32: BRANCHES:[staging:f49f3a406124d78812d417d6128b73187fb71de9;main:35be6fcb58f7224a50b9f8500482fa8a2a989307;codex/release-v0.2.1:40de1f721718fa10f6b36fc576eaac5f0aa3dce5]|RELEASE:[v0.3.0|35be6fcb58f7224a50b9f8500482fa8a2a989307]
 rime/OpenCC: BRANCHES:[master:908d1fc5014e0dd4727c90999ba1cd60260daf94;gh-pages:bfc61c123d4128d90d12883772b5a5f41a16ee8f]|RELEASE:[none|none]
 rime/artworks: BRANCHES:[master:0c9d917d0fff818c058b244a7701a0b3852a2d8d]|RELEASE:[none|none]
 rime/brise: BRANCHES:[master:8d5bc2e1b99f8efb2b3f3adf656009669baa1a5f;archives:42795a149a5e5fdbc90aeb4a34ab8873eb85a1a5]|RELEASE:[brise-0.38|f266b990409f7085c0312543639d5edaa3d7d0b1]
