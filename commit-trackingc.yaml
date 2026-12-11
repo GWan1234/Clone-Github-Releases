@@ -2068,7 +2068,7 @@ sparkfun/SparkFun_STTS22H_Arduino_Library: BRANCHES:[refactor/toolkit:5ddc2e2802
 sparkfun/SparkFun_STUSB4500_Arduino_Library: BRANCHES:[master:7f76188b7900d930aeb7908319d463b6446257c6]|RELEASE:[V1.1.5|7f76188b7900d930aeb7908319d463b6446257c6]
 sparkfun/SparkFun_SX1509_Arduino_Library: BRANCHES:[master:523e4fe8c4c9671a0226990979aaed408f587db4]|RELEASE:[v3.0.6|523e4fe8c4c9671a0226990979aaed408f587db4]
 sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138: BRANCHES:[main:89fb89156547127c3dc262fd7d005e53817f617a]|RELEASE:[none|none]
-sparkfun/SparkFun_Septentrio_GNSS: BRANCHES:[develop:2f45618c7608da59bb1d1e38751d742fc804e080;main:67e9c93854a76dc1b6657ec6db256c4dcfbbcda8]|RELEASE:[v1.0.0|67e9c93854a76dc1b6657ec6db256c4dcfbbcda8]
+sparkfun/SparkFun_Septentrio_GNSS: BRANCHES:[main:f44971c3259ce05d7f92f7632f8ebb7c27dbceff;develop:5d32ac2d37eeafa8844b6e5a4c8e621926659139]|RELEASE:[v1.0.1|f44971c3259ce05d7f92f7632f8ebb7c27dbceff]
 sparkfun/SparkFun_SerLCD_Arduino_Library: BRANCHES:[master:4b1fd6b97f1f21731f4e319442b34356bade2bbb]|RELEASE:[v1.0.9|82d697f737706c84013260b6d99730c5851b4908]
 sparkfun/SparkFun_Serial_Controlled_Motor_Driver_Arduino_Library: BRANCHES:[master:2fc3acb208b8530e489be425e19da2c347c77662]|RELEASE:[v1.0.4|ad468e28d858b78993c27b23627ee4f7aa6abffd]
 sparkfun/SparkFun_Serial_Graphic_LCD_Particle_Library: BRANCHES:[master:b7be4abded92a76fa55d5f860f45b6737cd68384]|RELEASE:[none|none]
