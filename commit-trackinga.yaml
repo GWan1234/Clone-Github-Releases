@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-11 16:41
+commit-tracking: 2026-12-11 16:42
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -1558,7 +1558,7 @@ home-assistant/app-speech-to-phrase: BRANCHES:[unix-socket:040eaac9f08e335a42e92
 home-assistant/app-ssh: BRANCHES:[main:5296b43dc8c88d7af825e73980f8e5ba6ef6e7c8]|RELEASE:[10.6.0|d9513b4bfeed96c4af8c210836ad3a679f0a1636]
 home-assistant/app-vlc: BRANCHES:[main:8496bc9c18a183469b50058188a6cc138037f721]|RELEASE:[1.2.0|66c30e0fdda497ac3d7a877b1c291ce106e1b8c8]
 home-assistant/app-whisper: BRANCHES:[supervisor-api-socket:5b8cea0960c234d1df14effea7e5e5cd5b5656fe;renovate/sherpa-onnx-2.x:59ca01881aebc1c924a82a861d95eb36b3979aee;main:7d6235c5a58dcdd826051b2cc7903804a565398a;docs-sherpa-streaming:7acd31cd8016eac8148850ee65a865b4c1dcbb37;renovate/ctranslate2-4.x:a052535e06784cd53b3bb6ddc48aa2fbee259bd6]|RELEASE:[3.9.0|7d6235c5a58dcdd826051b2cc7903804a565398a]
-home-assistant/app-zwave-js: BRANCHES:[renovate/home-assistant-workflows-0.x:dd93347d1356cc66dbc68a8ff0ba552fd3b56651;main:fcb6d1f9891ac80049cea693e5a88e98bc8fd0fb]|RELEASE:[1.11.0|e9510b7e3e30d585f6f19938950c768f15fa525c]
+home-assistant/app-zwave-js: BRANCHES:[supervisor-api-socket:ca022434896f14ea186af06461061efed54cb023;main:db84308459cecc48deefd54b9ea28261b5905396]|RELEASE:[1.13.0|db84308459cecc48deefd54b9ea28261b5905396]
 home-assistant/apps: BRANCHES:[master:719a97d27efc0ab92a757f3d6639a1b61b1d6c7f;copilot/rename-labels-from-addon-to-app:ab41621f8213642ac02c92992cf74c8a538e511d;update-silabs-flasher:2f89988a6053bd1087309f1bb1a465a59121ced8;mariadb-enable-auto-upgrade:5a22333431147923e661ed41c9c62eb29eb02aa6;config-docs:7dff95d51f6de9a395e3c53ee09eb5719d4a798e;silabs-multiprotcol-use-gecko-sdk-4.3.2:ec16cbcaf740021c91acb8400c191dbf72cb7652]|RELEASE:[none|none]
 home-assistant/apps-dev: BRANCHES:[main:55b32d52723d0e7f61d2a164eba756a1761ddb3c;split-cec-scan:7c4bba47b2e7862be315453c5286bd84dcd6d341]|RELEASE:[none|none]
 home-assistant/apps-development: BRANCHES:[master:dcb95e008629978185ac5353245da6db22acb3f0]|RELEASE:[none|none]
