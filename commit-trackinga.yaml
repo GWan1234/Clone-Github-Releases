@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-11 16:40
+commit-tracking: 2026-12-11 16:41
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -1553,7 +1553,7 @@ home-assistant/app-openwakeword: BRANCHES:[supervisor-api-socket:70a8cd6adc4fe47
 home-assistant/app-piper: BRANCHES:[renovate/uv-0.x:13970da1741be1e1965381c35829b29e50ae6100;supervisor-api-socket:f5e1b34d65a5014d4fb97d7091183b7f1a92f8f0;main:1af4b699724710a8ac6ddd7de3eb5ad01cb67478]|RELEASE:[2.5.5|99983041aab5411767e9608a989caf47f9ed8588]
 home-assistant/app-rpc-shutdown: BRANCHES:[supervisor-api-socket:d003e7322f6e5affbfe6fd06781ab7fa9e2ab18c;main:a00d31df1092cc8baeb2b8862b4a47d857320a82]|RELEASE:[3.1.0|d98dc483519aaccbf8345af29402b6a64e5df642]
 home-assistant/app-samba: BRANCHES:[supervisor-api-socket:fd7a54a24075280614e857ff82faba7246019b23;main:719cd5950be5a428164f30da599cc4668d3b221b]|RELEASE:[12.11.0|aedcc750ee69c1a7c72ff830676204a3131381e8]
-home-assistant/app-silabs-flasher: BRANCHES:[renovate/home-assistant-workflows-0.x:7dc410261c554e9bec05228d7bf267138b0f156f;main:2c0ae3651a27f2419e12cbb735a5ae504ab4f001;modernize-flasher-v1:8fe726beb81c7b9b5fa26bf822f60d0b96ecb0eb]|RELEASE:[1.0.0|2c0ae3651a27f2419e12cbb735a5ae504ab4f001]
+home-assistant/app-silabs-flasher: BRANCHES:[supervisor-api-socket:343a7c1f1c983d9ee2973e3fadcbeb64a0ea78e8;main:b6ff4c135d6830f613e27f2025d88679537cc45f;modernize-flasher-v1:8fe726beb81c7b9b5fa26bf822f60d0b96ecb0eb]|RELEASE:[1.0.0|2c0ae3651a27f2419e12cbb735a5ae504ab4f001]
 home-assistant/app-speech-to-phrase: BRANCHES:[renovate/home-assistant-workflows-0.x:e455bd9b535469b18b2d5e001b58a07c4d32a06e;renovate/pysilero-vad-3.x:4974cb0d61877524b932021506e0a2f132341315;main:40a3a2672b6e182d2328889add7d8a954574f18e]|RELEASE:[none|none]
 home-assistant/app-ssh: BRANCHES:[renovate/home-assistant-workflows-0.x:37df38eaf8faee9aee70e2b6c5129c5e3c6328ef;main:53dbc640cce568ebcdd182d7113455a62808c684]|RELEASE:[10.6.0|d9513b4bfeed96c4af8c210836ad3a679f0a1636]
 home-assistant/app-vlc: BRANCHES:[main:8496bc9c18a183469b50058188a6cc138037f721]|RELEASE:[1.2.0|66c30e0fdda497ac3d7a877b1c291ce106e1b8c8]
