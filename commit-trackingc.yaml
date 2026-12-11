@@ -2541,7 +2541,7 @@ waveshareteam/ESP32-S3-AMOLED-1.91: BRANCHES:[main:e134d3055101d2751e93124417e13
 waveshareteam/ESP32-S3-AUDIO-Board: BRANCHES:[chore/adopt-repo-template:c9307caaa05b5f9cfe42471e4936facbb93d23d4]|RELEASE:[none|none]
 waveshareteam/ESP32-S3-CAM-OVxxxx: BRANCHES:[main:72af9302030bb6f018d5c21b1225005481e09fda]|RELEASE:[none|none]
 waveshareteam/ESP32-S3-CAN-2CH: BRANCHES:[main:a405baa25a2459a37790b6602a3f13507856d363;firmware/organize-20260920:3df2d90480fb3af2d217a4df84829796b8ab1e56]|RELEASE:[none|none]
-waveshareteam/ESP32-S3-DualEye-LCD-1.28: BRANCHES:[main:51da43c777347a6667143b2fcc0493dc2244c7fc]|RELEASE:[none|none]
+waveshareteam/ESP32-S3-DualEye-LCD-1.28: BRANCHES:[main:881551bb09f4768c951487969dc1fc33f356ad51]|RELEASE:[none|none]
 waveshareteam/ESP32-S3-DualEye-Touch-LCD-1.28: BRANCHES:[main:40fc2be624e47540b5ac93f2f543b1e4bd7a8cc1]|RELEASE:[none|none]
 waveshareteam/ESP32-S3-GEEK: BRANCHES:[main:ec93b55c006aa5c2b25487fe8d27b11fdd48c459;firmware/esp32-s3-geek-20260409:c2e03fb2a0e359a4d3925816344a7c092f555ac7;chore/adopt-repo-template:c0674423cef9f667139dbdb49aedb0dd24eb290c]|RELEASE:[none|none]
 waveshareteam/ESP32-S3-LCD-0.85: BRANCHES:[main:6fc190a0d5e89e4f4d5d5069c331311337f40f2e]|RELEASE:[none|none]
