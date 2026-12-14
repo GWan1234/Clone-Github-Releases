@@ -2695,7 +2695,7 @@ xiaoshi930/household_expenses: BRANCHES:[main:d72e14956052c8bdc91454a57eb4456f18
 xiaoshi930/lunar_calendar: BRANCHES:[main:3fb8a804b1af0f2fb5e377b42d6834f8fbf276d3]|RELEASE:[4.7|3fb8a804b1af0f2fb5e377b42d6834f8fbf276d3]
 xiaoshi930/petrochina: BRANCHES:[main:2a9cd20a5af9c0f31a4e2fcad0e65cc0da258410]|RELEASE:[3.8|2a9cd20a5af9c0f31a4e2fcad0e65cc0da258410]
 xiaoshi930/proxmoxve: BRANCHES:[main:cf9c7b25161ba53f6c16a99703c9c608c5da1b1f]|RELEASE:[1.3|cf9c7b25161ba53f6c16a99703c9c608c5da1b1f]
-xiaoshi930/qinhua_gas: BRANCHES:[main:9bff5289133aeafae87b0c373e549692831a4a02]|RELEASE:[2.5|9bff5289133aeafae87b0c373e549692831a4a02]
+xiaoshi930/qinhua_gas: BRANCHES:[main:53caadd82ea1e829d286f2bd9b5559f68fd0081b]|RELEASE:[3.0|53caadd82ea1e829d286f2bd9b5559f68fd0081b]
 xiaoshi930/qweather: BRANCHES:[main:f8e0596af0b11dc62617f41e1fa8e77d96c2f037]|RELEASE:[6.9|f8e0596af0b11dc62617f41e1fa8e77d96c2f037]
 xiaoshi930/state_grid_info: BRANCHES:[main:05c1f7e5d20c7b3cae369401b8b1f00f34a93f08]|RELEASE:[5.1|05c1f7e5d20c7b3cae369401b8b1f00f34a93f08]
 xiaoshi930/tencent_commute: BRANCHES:[main:13091d2363020398c9777514f78ea24747c4b9ca]|RELEASE:[1.8|13091d2363020398c9777514f78ea24747c4b9ca]
