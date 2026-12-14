@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-14 14:46
+commit-tracking: 2026-12-14 14:47
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -2625,6 +2625,7 @@ ventoy/riscv-gnu-toolchain: BRANCHES:[master:793da994ddf3fb24563859370f8a832f461
 ventoy/rufus: BRANCHES:[master:a1f5909516ef09840e1994f26114052a4eea1d5b;imgbot:f2d981ff8a2baa7fb87ad9f9bad2c43fa8ad57ee;appstore:85cd19eb76f3c277d0f0593407926477dafc52a5;gh-pages:21ea4228a9fa2ba88cf741b7e15c253bcb72812d;ui_redesign:77ce9d543c505323d37a0d72e09aaa6852ee56ff;localization:bd319269aae59fbaead0d3ed6e1d7d340813fd42;iso:2826c784f10beb915d733a240df203c465c2fbcf]|RELEASE:[none|none]
 ventoy/statictool: BRANCHES:[main:6a14d69d4e1a0e514e90a39b46991fc295da04fc]|RELEASE:[none|none]
 ventoy/systemd: BRANCHES:[main:f5fd17da9ad35bfe1cddfde057ec918860fa629c]|RELEASE:[none|none]
+ventoy/ttyd: BRANCHES:[mbedtls-1.7.7:7601b0071c1095d2add2cc310fa747dd9f2d4c89;main:5520e31c1deaf100171c021e6283b8f53557e05a]|RELEASE:[none|none]
 ventoy/vdiskchain: BRANCHES:[main:73a58de2240cadc4b1d5795af5dfcd38458eca13]|RELEASE:[v1.3|5228721df26c9fe9d0ea00721da1d97c0912e119]
 ventoy/vhdiso: BRANCHES:[master:165180496eeed748f8d59dc43ccdbeb2127ce8a9]|RELEASE:[v3.0|165180496eeed748f8d59dc43ccdbeb2127ce8a9]
 ventoy/vtoyboot: BRANCHES:[master:704706d8c4d69be052583efb45d29017b68b4e14]|RELEASE:[v1.0.36|704706d8c4d69be052583efb45d29017b68b4e14]
