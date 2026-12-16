@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-16 14:35
+commit-tracking: 2026-12-16 14:36
 HelTecAutomation/Cloud_Platform_Docs: BRANCHES:[master:c296de87da07e1bf88c1304ad796c219800cdc85]|RELEASE:[none|none]
 HelTecAutomation/Cloud_Platform_Docs-zh_CN: BRANCHES:[master:cee7878529c694939f36d360f6545b108cc81385]|RELEASE:[none|none]
 HelTecAutomation/CubeCell-Arduino: BRANCHES:[master:a4973ec25f36e68c5f6d7bf726ebac6505524d2d;asr650x:d7ed75ab4a63ed955ec9c23a3b74a714d215bf1e]|RELEASE:[V1.7.1|d758b50971adb7b67babab4d031625066da879c0]
@@ -35,7 +35,7 @@ HelTecAutomation/picolorasdk: BRANCHES:[master:809cdd66d617bc43057f92ab20b40fdb4
 HelTecAutomation/platform-asrmicro650x: BRANCHES:[develop:9ed99d9a35420b3f06a507a5717f10964a2b6e47;master:29225749f54c4ab2849e4c1bded814e9c61a7deb]|RELEASE:[v1.5.1|29225749f54c4ab2849e4c1bded814e9c61a7deb]
 HelTecAutomation/platform-heltec-cubecell: BRANCHES:[develop:7986121b2f431f5fcf0d55700aa329af3c7500c0;master:c05b0d3b45a736f98a3a1d4ca105edfba11c2c63]|RELEASE:[v1.1.0|c05b0d3b45a736f98a3a1d4ca105edfba11c2c63]
 HelTecAutomation/protobufs: BRANCHES:[master:54d3d10b4b9513f4c77ca814f9c7adec32acb0bd]|RELEASE:[none|none]
-HelTecAutomation/snapemu: BRANCHES:[main:8f689f9a155a7c365b61f3a467ea3231474e0b44]|RELEASE:[none|none]
+HelTecAutomation/snapemu: BRANCHES:[main:1da9f9fb2afd43f7c7c6b393810710235702df39]|RELEASE:[none|none]
 Seeed-Studio/.github: BRANCHES:[master:504a7a7dbf9154690d2b9144945b6d065d35fb50]|RELEASE:[none|none]
 Seeed-Studio/ACC_Adxl345_Suli: BRANCHES:[master:edd1f2024adff6a413a2fda774e882c11046b408]|RELEASE:[none|none]
 Seeed-Studio/AWS_Arduino_SDK: BRANCHES:[master:b4eef4abb7f59a1b74945354fa87c6a68f2502da]|RELEASE:[none|none]
