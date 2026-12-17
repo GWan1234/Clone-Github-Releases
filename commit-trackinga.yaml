@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-17 19:03
+commit-tracking: 2026-12-17 19:09
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -1076,8 +1076,8 @@ Sirherobrine23/Wireguard-tools.js: BRANCHES:[main:5dda64304ab0651109f392261b8380
 Sirherobrine23/XStreaming-desktop: BRANCHES:[main:e5efa9ad3c436da1b99bc722124963f36ac0938b]|RELEASE:[none|none]
 Sirherobrine23/action-release: BRANCHES:[master:46a2badc652e9b302a1b0e73e0dcf049fe0646b4]|RELEASE:[none|none]
 Sirherobrine23/airoha_atf-reconstructed: BRANCHES:[claude/new-session-hkbluu:b4ef08a35b3408687a20b770f77450640e5e2a6c;main:5ab25b4f2ab1e1fe7128543ac64cdf7a60924bff]|RELEASE:[none|none]
-Sirherobrine23/airoha_builds: BRANCHES:[main:24325dd1fad1214252e3eee4f445987dcfd8c33c]|RELEASE:[v49219546511_an7581|24325dd1fad1214252e3eee4f445987dcfd8c33c]
-Sirherobrine23/airoha_kernel: BRANCHES:[airoha-eth-upstream:a8fa86d53acfca18d27e59fddd49ff772ae0bb13;mediatek-master:91423920201754b33052f8f143b0f2a5df9a4ed9;airoha_all:a73220ee4b46826ed9f0527826b4d05e78a94975]|RELEASE:[none|none]
+Sirherobrine23/airoha_builds: BRANCHES:[main:24325dd1fad1214252e3eee4f445987dcfd8c33c]|RELEASE:[v49921332269_en751221|24325dd1fad1214252e3eee4f445987dcfd8c33c]
+Sirherobrine23/airoha_kernel: BRANCHES:[airoha-eth-upstream-for-next:9df20787f6526e9ad6b7689201f2bd7d69529458;mediatek-for-next:4c190355dec7887ad189993b17ad9177295093bd;airoha-eth-upstream:994e7f201b2345bc2250e7f8ac4b5b45cc09840f;mediatek-master:91423920201754b33052f8f143b0f2a5df9a4ed9;airoha_all:a73220ee4b46826ed9f0527826b4d05e78a94975]|RELEASE:[none|none]
 Sirherobrine23/airoha_mips_dramc: BRANCHES:[main:d0b7e55338b3cb662e4adf2ba9ef60a86fa6a91a;update_codes:58281a43f00046cca114e54534ade2d3c161e765]|RELEASE:[none|none]
 Sirherobrine23/airoha_sdk_wireless: BRANCHES:[main:828414b3db0af4ada1ddf086c9a13e3b57ce626d]|RELEASE:[none|none]
 Sirherobrine23/airoha_voip: BRANCHES:[main:01cb43c19f3fd3b4b49d9e8fe03cb282b77eac15;dxs-pcm-tx-pair-swap:01cb43c19f3fd3b4b49d9e8fe03cb282b77eac15;claude/airoha-voip-platform-notes:6b5ee7c83efd9962118649735c7fb369c6897a2c;claude/slic-power-topology:327f14236bd1becf44ed8f29c27d8208fb2784b4]|RELEASE:[none|none]
