@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-17 19:00
+commit-tracking: 2026-12-17 19:01
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -1355,7 +1355,7 @@ dailook/immortalwrt-24.10: BRANCHES:[24.10.7:901d4f948305c2dfa50520de2b3ee24256f
 dailook/immortalwrt-mt798x: BRANCHES:[openwrt-21.02:3a35815705448b4dd8e56507ee6009d0a7dd4af6]|RELEASE:[none|none]
 dailook/immortalwrt-mt798x-6.6: BRANCHES:[mt798x-mt799x-6.6-mtwifi:60d2c1ed1fad0dcdabfecb6137a721b109aaa89c;sync-237-6.6:c7b9308b29a040cf6b17dffdbce83848107553d2;2410:d39cdc44de0a906b6eed4472bdd273dbd5a26f24;openwrt-24.10-6.6:a320a353413d2040c510f244aaca0cffbaf9a695;24.10.6:4d3d25baa06dc5a24703fcfda57aa340ae3eaed0;24.10-5.4-high_kernel:4b75bfd812343ef88549bee5ffa440988b242dc1;openwrt-23.05:ec388f343491085cdf32da506da071cf022fb7d7]|RELEASE:[none|none]
 dailook/immortalwrt-mt798x-rebase: BRANCHES:[25.12:419ca3e139f3052a243fed30ae2795552910ac59;25.12-dev-wifi7:c26fdc11bce86eb510b4e82014f152e47eaf83ff;openwrt-25.12:7e9c221aed5a738a24d2665dc80184a84c9ec595;rework-24.10:29a6cc9d4a1e7e3c3c6c2aad03996d7dfa346936;rework-21.02:4f07b582334bc7dcbf8e396087c949b155ce4582]|RELEASE:[none|none]
-dailook/lede: BRANCHES:[master:4c99a1b508c75ce41237f5826bc4a7f43b583b07]|RELEASE:[none|none]
+dailook/lede: BRANCHES:[master:8a5d8606d95450d0b834a60597dd74cc0a140b17]|RELEASE:[none|none]
 dailook/luci-app-adguardhome: BRANCHES:[main:36108202f326f65ab6f5a85d15adcba6538f8e8b]|RELEASE:[none|none]
 dailook/luci-app-airoha-npu: BRANCHES:[main:561263eb624912cd427f3f4a09f3994a76f2ec6a]|RELEASE:[none|none]
 dailook/luci-app-easytier: BRANCHES:[main:bfaeeac084b3e48a5e6c5bb72b711f631e70cc0a]|RELEASE:[none|none]
