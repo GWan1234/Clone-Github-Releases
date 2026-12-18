@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-18 06:38
+commit-tracking: 2026-12-18 06:39
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -2638,7 +2638,7 @@ ventoy/vtoyboot: BRANCHES:[master:704706d8c4d69be052583efb45d29017b68b4e14]|RELE
 ventoy/vtoydump: BRANCHES:[master:79d58b487f7c05065f842ccb9b8e798f00ad16f5]|RELEASE:[none|none]
 ventoy/vtoytoolchain: BRANCHES:[main:7ef92b6fa5bd62270fbe53571e032f338a753e45]|RELEASE:[1.0|7ef92b6fa5bd62270fbe53571e032f338a753e45]
 ventoy/wimiso: BRANCHES:[master:2052ac4a462897708de71573129f71d54f72f614]|RELEASE:[v1.0|1011a7d0293ab8644ebd75426092f71b59d9cfe6]
-vernesong/OpenClash: BRANCHES:[dev:6a05ceaeab5e7b367ce89c9d07910778042467d2;package:476052173db17b3b5a956a7451b54abe9a91de1e;core:b39bb7f427773b2058e2458b05d2903165150a09;master:e553e82e01c697aefbe1555261a503f425e00ccd]|RELEASE:[v0.48.002|e553e82e01c697aefbe1555261a503f425e00ccd]
+vernesong/OpenClash: BRANCHES:[dev:cde220b4f7f486a442f489e842d751800b882535;package:476052173db17b3b5a956a7451b54abe9a91de1e;core:b39bb7f427773b2058e2458b05d2903165150a09;master:e553e82e01c697aefbe1555261a503f425e00ccd]|RELEASE:[v0.48.002|e553e82e01c697aefbe1555261a503f425e00ccd]
 voorz/Kwrt: BRANCHES:[main:043372fb066ec9b8b6bec3e843698cdff0152a3e]|RELEASE:[v1.0.7|043372fb066ec9b8b6bec3e843698cdff0152a3e]
 voorz/MT5WebAPIGO: BRANCHES:[main:e7768e353e8a94cd71230f046dceb5a6524f920d]|RELEASE:[none|none]
 voorz/NekokoLPA2: BRANCHES:[master:32f8b58dd1536fbc29e7c9127ab36ab8db240215;release:727655642f52df8b4bb713b67a6bdcc6f2bb0253]|RELEASE:[v2.8.5+614|0c0fb44055cd2a526d1e76cd1c09c29746baf550]
