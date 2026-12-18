@@ -255,7 +255,7 @@ LilyGO/use_vim_as_ide: BRANCHES:[master:a56c4412b4885aa41410d9f0ba4f7b9fdc214ce1
 LilyGO/vl53l0x-arduino: BRANCHES:[master:22d997afc59625d14c3940d54dfd6d1800efa627]|RELEASE:[none|none]
 LimitedResults/PocketGlitcher: BRANCHES:[main:37dacfa3db54a4a03b464c38478ba8c15aed93fa]|RELEASE:[none|none]
 MISTERNEGATIVE21/QuectelEC200U: BRANCHES:[main:b97088cfbc8e27ccf3e054cdcca1064864eafea8]|RELEASE:[v4.0.1|b97088cfbc8e27ccf3e054cdcca1064864eafea8]
-MTalon63/GobDump: BRANCHES:[fixes:5e62ae591ebb8e33b8881ad7079387935da8e7a1;ports:a651b09c72a0e5560dcd98acbe4e2fba242c36af;master:340978194df0d4d213f70e0512586dcad9b2d2a7]|RELEASE:[1.0.3|340978194df0d4d213f70e0512586dcad9b2d2a7]
+MTalon63/GobDump: BRANCHES:[fixes:56903da26a086a405213501b17ff136eefb160f5;ports:a651b09c72a0e5560dcd98acbe4e2fba242c36af;master:340978194df0d4d213f70e0512586dcad9b2d2a7]|RELEASE:[1.0.3|340978194df0d4d213f70e0512586dcad9b2d2a7]
 Maaz77/ohmyjob: BRANCHES:[main:a15ee22f08d358b53a28e030b339313bfee50360;fix/154-run-ends-before-report:6c37f57ded8ef6bb241cb6e5cba5e913fd0b34f7;feat/ui-docker:56c18b42aad45d173bc5281c7ddb588fa2f7df28;develop:6b799ad3fbb9ab218823ea56a3ec2f3d6b9b791b]|RELEASE:[v0.4.0|f584682dfcfd70a5800384a93609d66095f86182]
 MetaCubeX/1password-teams-open-source: BRANCHES:[main:37b06112c25f20b675a499d10b4a381f770b75ab]|RELEASE:[none|none]
 MetaCubeX/Clash.Mini: BRANCHES:[release:dc83bd3a64ea7b859fc4627a13bdfad8baba3baa;develop:4ad2c0d5e8ea65fb7171e8eef4015478ad2e4dd3;pre-release:bb2b03a0ea5e935bbe7af27f4935759922c0ed1e;master:ae89dfc502a77f7a23aa6de4660cef9a35520348]|RELEASE:[v0.2.2|ae89dfc502a77f7a23aa6de4660cef9a35520348]
