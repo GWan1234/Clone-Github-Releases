@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-18 06:31
+commit-tracking: 2026-12-18 06:32
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -305,7 +305,7 @@ DFRobot/DFRobot_RPi_Eink_Display: BRANCHES:[main:c7b2022acd8a3aaf565be7adf2ef8ff
 DFRobot/DFRobot_RTK_4G: BRANCHES:[master:04f635f5c74c431c91052030ff575fe3afd89aca]|RELEASE:[none|none]
 DFRobot/DFRobot_RTK_LG_EG: BRANCHES:[master:40e298d82ea8d2359cd10e4131bce6fc389d06a6]|RELEASE:[none|none]
 DFRobot/DFRobot_RTK_LoRa: BRANCHES:[master:ec6bbb720f741a1aeea60611b7e6d3df09ba43e3;docs/python-get-quality:5c87b268b090080fbfa9ce735c110b4a30372192;fix/default-i2c-address:f3e488684612cd1a09afdae47d2fc738e938d652]|RELEASE:[none|none]
-DFRobot/DFRobot_RTU: BRANCHES:[master:54df8dbace1c636ed0c05cc407b42055a3810919]|RELEASE:[none|none]
+DFRobot/DFRobot_RTU: BRANCHES:[master:1a53ac2aa8d8388a458e1a02e50dc9db60d6283c;fix-readcoils-memory-leak:59dedde99f2c22d35ae3e985ccd66624bd0579dc]|RELEASE:[none|none]
 DFRobot/DFRobot_RainfallSensor: BRANCHES:[master:38fea5e02b40a5430be6dab39a99a6f6347d667e]|RELEASE:[none|none]
 DFRobot/DFRobot_RaspberryPi_A02YYUW: BRANCHES:[master:3fc1e664ff097dce9e1ad126947aac1941996ffb]|RELEASE:[none|none]
 DFRobot/DFRobot_RaspberryPi_Expansion_Board: BRANCHES:[master:d83c356e6f2b33b4eee4cc1f3a78ee10006abc5f]|RELEASE:[none|none]
