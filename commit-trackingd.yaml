@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-18 00:22
+commit-tracking: 2026-12-18 00:23
 0-Mqix/airplay-esp32: BRANCHES:[main:98ea475951e2b48739daaa709436757077c88b8e]|RELEASE:[none|none]
 DFRobot/18650-Battery-Safety-Guidance: BRANCHES:[master:0a345b55b28ac764484fe3e38f2de9da1dc30bbd]|RELEASE:[none|none]
 DFRobot/3D-designs: BRANCHES:[master:e33ed1d834818f48b48420ce7615e588c6efcd75]|RELEASE:[none|none]
@@ -3118,7 +3118,7 @@ sparkfun/SparkFun_RHT03_Arduino_Library: BRANCHES:[master:8fe3386324b0506d363f1a
 sparkfun/SparkFun_RHT03_Particle_Library: BRANCHES:[master:f03156d061a32dff31b52a58dc7020bc9768c075]|RELEASE:[none|none]
 sparkfun/SparkFun_RTK_Arduino_Lib_Builder: BRANCHES:[main:961af1ac382b68a4891592a471cc78d8f1ce5f0a;bt-task-stacks:2118e79c042b4887bcc79c1e08c129e63600c1c9;extra_debug:d05397316174f979bde8683c7e2b950785bbf742]|RELEASE:[none|none]
 sparkfun/SparkFun_RTK_EVK: BRANCHES:[gh-pages:a82ee4b34f0e3ae1165ff39f6beab0c3bf596240;main:5704e26d9ca373bed4e0504b0571e29be5153b1c]|RELEASE:[none|none]
-sparkfun/SparkFun_RTK_Everywhere_Firmware: BRANCHES:[spget-empty-value:9253f049f44d34919bca554c3a0579e1bedc0693;release_candidate:7005debcfbe127d3b9f31a558d9f4dbfd5ac7eba;gh-pages:395139bbadac98331f163e98a92117a471e75a39;main:0eeaf4fe6f24e925c87fbd5a54f5ce7c0d3c393a;mosaic-sd-size:b427f79fa7066a4d8d51c2db9201713d063f0b61;web-config-settings:cf956b85bd5ed59418f9fce162928a21bebef7f7;hide-debug-menus:15af1a2d46b3b3210153d428ccca10207ec81d32;password-log-leaks:0e2d72b321b1e3622fdb328e1fe426904cb47b6f;efuse-secrets-key:54465c24308bf2102e73942b041aee3415f25023;lfs-safe-save:2844d33248926bcc51568e997ac54de99ff4c788]|RELEASE:[v3.5|3a1bb8dd2f9cde4a4d5f8d1e21c23a816d7006c8]
+sparkfun/SparkFun_RTK_Everywhere_Firmware: BRANCHES:[release_candidate:9a7c40c2211b1b9fab97e0a7eedd6599ff7447e3;corrections-status:08f7e991eeea255b0c18d5edec5f0c84e23a8ff6;spget-empty-value:d4e6408e4a2bb42f3e4ae47cd1e967eeb103a135;gh-pages:395139bbadac98331f163e98a92117a471e75a39;main:0eeaf4fe6f24e925c87fbd5a54f5ce7c0d3c393a;mosaic-sd-size:b427f79fa7066a4d8d51c2db9201713d063f0b61;web-config-settings:cf956b85bd5ed59418f9fce162928a21bebef7f7;hide-debug-menus:15af1a2d46b3b3210153d428ccca10207ec81d32;password-log-leaks:0e2d72b321b1e3622fdb328e1fe426904cb47b6f;efuse-secrets-key:54465c24308bf2102e73942b041aee3415f25023]|RELEASE:[v3.5|3a1bb8dd2f9cde4a4d5f8d1e21c23a816d7006c8]
 sparkfun/SparkFun_RTK_Everywhere_Firmware_Binaries: BRANCHES:[main:e20bef70df603debc26bd3ba7bf58ce33823852a]|RELEASE:[none|none]
 sparkfun/SparkFun_RTK_Express: BRANCHES:[main:9a1a2809881a38f75973cf141140e90c2611aff1;release_candidate:e752d84f6098c38462c89c29caf1c6c7547f1867]|RELEASE:[v1.2|2f2cf5482294cf52162e6e4c3c522946efc56e4f]
 sparkfun/SparkFun_RTK_Express_Plus: BRANCHES:[main:1bffa4b6a035cf0f61e334fe3dde4d06c67a6733]|RELEASE:[none|none]
