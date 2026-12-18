@@ -1,10 +1,10 @@
-commit-tracking: 2026-12-18 05:04
+commit-tracking: 2026-12-18 05:05
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
 AlistGo/Alist-CoreELEC: BRANCHES:[main:a46aedca9f659cd83bfaf7ce32d42cd6db442b54]|RELEASE:[alist-v3.70.0|a46aedca9f659cd83bfaf7ce32d42cd6db442b54]
 AlistGo/Alist-FN: BRANCHES:[main:df78adb74c82ee397d32f45ef66faba622b166fd]|RELEASE:[alist-v3.70.0|df78adb74c82ee397d32f45ef66faba622b166fd]
-AlistGo/Alist-ikuai: BRANCHES:[main:84dca60ff69b73d85c36b67effae0b378981a25a]|RELEASE:[v3.69.0|84dca60ff69b73d85c36b67effae0b378981a25a]
+AlistGo/Alist-ikuai: BRANCHES:[main:006d4367d22f8f6f78323c4dad52540990686a48]|RELEASE:[v3.70.0|006d4367d22f8f6f78323c4dad52540990686a48]
 AlistGo/alist: BRANCHES:[main:719a4931ff6e271383a7d3cbf220f2001f1932dd;codex/189-tv:f06168aaa208b4868872d1e8691590e95a23a33c;fix/guangyapan-download-fallback:7dc7409ceb3d4e40cc2174534e9757fc8f285664;fix/guangyapan-download-url:5b7ca789176df17a9e08ca2b5e6b76680012942b;feat/guangyapan-open:91107986c5b6e099f9709f1f9966f3fbde92979a;fix/ci-freebsd-probe-mock:7deff8d16afbda742ff76c0c9420515b606d2a67;fix/lanzou-absolute-download-endpoint:f4b915174f8cedd1a3496e3c372de1d67b594845;feat/139-pc-client-type:33edee2a0dd774293d6d955407579ff7ceec05c1;feat/139-parallel-upload:6ff463f8186b6966db3cc07409f10b6b256b58f3;fix/139-part-index-skip:0d4aa06a3c2fa4c0de9c0e0e93d827073f5aacd7]|RELEASE:[v3.70.0|719a4931ff6e271383a7d3cbf220f2001f1932dd]
 AlistGo/alist-agent: BRANCHES:[main:a1f6a8c7f44d272a31c7821ec0a165095790a13f]|RELEASE:[none|none]
 AlistGo/alist-doc: BRANCHES:[main:64a4af832b77be1caf6e5e8811e5875e17a8ad4f;renovate/configure:6c89fec5ffd2a4a7285ddf429ab4884c16b2627d]|RELEASE:[none|none]
