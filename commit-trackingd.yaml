@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-18 00:40
+commit-tracking: 2026-12-18 00:41
 0-Mqix/airplay-esp32: BRANCHES:[main:98ea475951e2b48739daaa709436757077c88b8e]|RELEASE:[none|none]
 DFRobot/18650-Battery-Safety-Guidance: BRANCHES:[master:0a345b55b28ac764484fe3e38f2de9da1dc30bbd]|RELEASE:[none|none]
 DFRobot/3D-designs: BRANCHES:[master:e33ed1d834818f48b48420ce7615e588c6efcd75]|RELEASE:[none|none]
@@ -1503,7 +1503,7 @@ m5stack/M5Module-4IN8OUT: BRANCHES:[main:d404bf5b74f26d607afddc3a0de0903b57ebce9
 m5stack/M5Module-4Relay: BRANCHES:[main:02f9b3adbc8f4f47a48ec0f4440529846695ebc7]|RELEASE:[0.0.1|a20cf8b9e2390da3e85252bf4cce904e1a047008]
 m5stack/M5Module-4Relay-Internal-FW: BRANCHES:[main:8bdad17b02ae3867f614ad85015f11007059c488]|RELEASE:[none|none]
 m5stack/M5Module-AC-2Relay-Internal-FW: BRANCHES:[main:05a9785507019d1f6f470decd3ee356f1bc7a931]|RELEASE:[none|none]
-m5stack/M5Module-Audio: BRANCHES:[main:48ce6f64033d5d49a32a38b6fc8d85313f11729b]|RELEASE:[0.0.2|72c98cc7746ae76bee05ee9dee4576b2a658aeb9]
+m5stack/M5Module-Audio: BRANCHES:[main:8cd86dbc0e8528a530ab6a36d81a4a7502adcc30]|RELEASE:[0.0.2|72c98cc7746ae76bee05ee9dee4576b2a658aeb9]
 m5stack/M5Module-Audio-Internal-FW: BRANCHES:[main:780f681cb85bb3d7897ed90fc7d6a5c7319faa41]|RELEASE:[none|none]
 m5stack/M5Module-Audio-v1.1-Internal-FW: BRANCHES:[main:16467f650043e1e12a8399e052e7c664c7126d2a]|RELEASE:[none|none]
 m5stack/M5Module-DMX512: BRANCHES:[master:5b209bfb589f5ac498dc299b072b27111cd0ceb0]|RELEASE:[none|none]
