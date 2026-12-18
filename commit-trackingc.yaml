@@ -2494,7 +2494,7 @@ waveshareteam/ESP32-C5-RS485-CAN-FD-U: BRANCHES:[main:ec08dc491efb31dc9cff42f8bb
 waveshareteam/ESP32-C5-Relay-1CH-U: BRANCHES:[main:0c083c4c89df85f8d27e4883119f6c8c60f54391;publish-c5-relay-examples:ac3c046b44511047bb24b91e23e386c0ecb53862]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-Touch-LCD-1.54: BRANCHES:[main:058ac0b5d71d9e3e5dd692cbd7c181211034b64f;codex/adopt-repo-template:21281efea29ea4c57f33500630fc07b009044b89]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-Touch-LCD-1.69: BRANCHES:[main:136f2a8c68b3808ce4a9dbea218e9c3a4928212f;firmware/esp32-c5-touch-lcd-1.69-factory-20260626:f1e63c8f9031fbe89366695672951dfc4163e3d3]|RELEASE:[none|none]
-waveshareteam/ESP32-C5-Touch-LCD-2.73: BRANCHES:[update/ESP32-C5-Touch-LCD-2.73-resources:55cf4ac97914d0a083ecc86baab66a5696bb672e]|RELEASE:[none|none]
+waveshareteam/ESP32-C5-Touch-LCD-2.73: BRANCHES:[update/ESP32-C5-Touch-LCD-2.73-resources:0c1d5e3052ec6c5a78ccd085eeaaca017721e30e]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-Touch-LCD-2.8: BRANCHES:[main:0196dcb7e601d6faa1c33785a71f6b0c35b532e6;chore/keep-latest-factory-firmware:cf06c7794c970eb67654c4171cca92d4c0312877;chore/rebuild-basic-examples:fefd7d71b384227aac5abc73fb6bff720c70a840;feat/example-firmware-artifacts:4656a2163faea75c5f5fdd62511149272c34d26c;chore/repository-modernization:6fd37989f97f5014759b159573f4a06a65e779fb]|RELEASE:[v1.2.0|77a7dceac38a1bd491173b3906205217a382c08c]
 waveshareteam/ESP32-C5-Touch-LCD-3.5: BRANCHES:[main:a39067a9b897f54c2b8dccb597542caa4e826349;docs/add-c5-35-stp:73645bc4d08499f50f719a86ca5f86d5bad2792f;chore/standardize-product-repository-20261022:0d084987aa7074db29f94f2618980013c8ed3db0]|RELEASE:[none|none]
 waveshareteam/ESP32-C5-Zero: BRANCHES:[main:0dc2567a87741639be311ff0d4a60f588f63b58f]|RELEASE:[none|none]
