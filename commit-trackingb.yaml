@@ -3495,6 +3495,7 @@ giszh86/vohive: BRANCHES:[main:f240894e763cf7f0cf74c88562bb9b55f0d573b1]|RELEASE
 hsmnzaydn/AfterFromManjaro: BRANCHES:[master:19d9cd6b5b65fe6939fa4c12d6cbd606485bd9e9;yedek:6938985ffa3b6a05edbe0e104ab84ccd2f8a3496;redoInstallation:c3ee5370b12a96ae520e3b0bff44e6236c937606]|RELEASE:[none|none]
 huasifei-source/oui: BRANCHES:[master:a86dd36ae14342da317b4476913c7845b315962c]|RELEASE:[none|none]
 iamromulan/QuecDeploy: BRANCHES:[main:397a270469f7ce3139a5c93f28fb4d801bd1939f]|RELEASE:[v1.0.7|397a270469f7ce3139a5c93f28fb4d801bd1939f]
+iamromulan/TermServ-Manager: BRANCHES:[main:86da72f4010fce77c696909a68a47f2f8fbcf0b2]|RELEASE:[none|none]
 iamromulan/atcli_rust: BRANCHES:[main:3711676de41d362ce8b52c0cef2324f5752f8c4f]|RELEASE:[none|none]
 iamromulan/autoupgrade: BRANCHES:[main:cb58c7fbd50da6998d64baf6a8e2d89b00a82c03]|RELEASE:[v0.5.2|b97540a0f63acbe270d5e68469745507aa2abf96]
 iamromulan/cellular-modem-wiki: BRANCHES:[main:c4f9593252971ded2a25df3ce33b906f78f1b66a]|RELEASE:[none|none]
