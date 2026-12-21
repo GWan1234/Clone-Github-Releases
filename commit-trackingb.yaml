@@ -1769,7 +1769,7 @@ adafruit/Adafruit_CircuitPython_HTU21D: BRANCHES:[main:a48fc7538790bb45ec6d301ed
 adafruit/Adafruit_CircuitPython_HTU31D: BRANCHES:[main:8edac0f7264b3457d96c9cdb3dce8b8c838ce5d6]|RELEASE:[1.1.22|8edac0f7264b3457d96c9cdb3dce8b8c838ce5d6]
 adafruit/Adafruit_CircuitPython_HUSB238: BRANCHES:[main:acd68db15040942bdbb96868698280cac0a2d863]|RELEASE:[1.0.8|acd68db15040942bdbb96868698280cac0a2d863]
 adafruit/Adafruit_CircuitPython_HX711: BRANCHES:[main:3058a5123a28221a3f5fb891b9db617eb22bbaae]|RELEASE:[1.1.2|3058a5123a28221a3f5fb891b9db617eb22bbaae]
-adafruit/Adafruit_CircuitPython_HX8357: BRANCHES:[main:736c2ded2f65bb9f96e4e4236ec507cb8a1b9c97;setup-py-disabled:1d6480c1cdc1d7d4d8d9d5c697b96a83c9ef5d08]|RELEASE:[2.0.4|736c2ded2f65bb9f96e4e4236ec507cb8a1b9c97]
+adafruit/Adafruit_CircuitPython_HX8357: BRANCHES:[main:d421f8c76f7ee1ae7eb75b4b0868aae9be2e936b;setup-py-disabled:1d6480c1cdc1d7d4d8d9d5c697b96a83c9ef5d08]|RELEASE:[2.0.5|d421f8c76f7ee1ae7eb75b4b0868aae9be2e936b]
 adafruit/Adafruit_CircuitPython_Hue: BRANCHES:[main:141e5993860c9ab6f6d6791d46564ae4c06da247]|RELEASE:[2.0.6|141e5993860c9ab6f6d6791d46564ae4c06da247]
 adafruit/Adafruit_CircuitPython_ICM20X: BRANCHES:[main:0c6b21a1fc41f8c7f1b597d7a5fba1996a93618e;fix_rtd_theme:f03167fb5c770acd849d7a9821afd7ff956a5eb3;patch-fix:8804667609778bc4955f80f01e69676794b71a4d;icm20948:185855a53b2e63864d579a8c743546d7738072f6]|RELEASE:[2.1.11|0c6b21a1fc41f8c7f1b597d7a5fba1996a93618e]
 adafruit/Adafruit_CircuitPython_ICN6211: BRANCHES:[main:1c219ab2a01d8ceb50d10f75a1b46a4dd0e0d92e]|RELEASE:[none|none]
