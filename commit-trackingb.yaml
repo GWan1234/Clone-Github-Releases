@@ -2012,7 +2012,7 @@ adafruit/Adafruit_CircuitPython_UC8179: BRANCHES:[main:12347183b5e93483a04f179cd
 adafruit/Adafruit_CircuitPython_UC8253: BRANCHES:[main:5ca527699999373b48abfe731ee28582cf5d005d]|RELEASE:[1.0.5|5ca527699999373b48abfe731ee28582cf5d005d]
 adafruit/Adafruit_CircuitPython_ULP_Blink: BRANCHES:[main:d9b2796facf9a346a257a68ffd008a6f9762ac12]|RELEASE:[none|none]
 adafruit/Adafruit_CircuitPython_US100: BRANCHES:[main:f0e7f036217a942594839d2166d4ff8b046fe393]|RELEASE:[1.1.24|f0e7f036217a942594839d2166d4ff8b046fe393]
-adafruit/Adafruit_CircuitPython_USB_Host_Camera: BRANCHES:[main:dc1d7036138c4bb164551c3953516e2f4db82ac6]|RELEASE:[1.0.0|dc1d7036138c4bb164551c3953516e2f4db82ac6]
+adafruit/Adafruit_CircuitPython_USB_Host_Camera: BRANCHES:[main:4c54f10e9e225765929f8da7e21efcea901d3ab7]|RELEASE:[1.0.1|4c54f10e9e225765929f8da7e21efcea901d3ab7]
 adafruit/Adafruit_CircuitPython_USB_Host_Descriptors: BRANCHES:[main:cbde75b6a44fd052a4d779e0b6fdf6ae32656688;TheKitty-patch-1:7398f86991435a3138613035ea0830c46d263435]|RELEASE:[0.6.0|cbde75b6a44fd052a4d779e0b6fdf6ae32656688]
 adafruit/Adafruit_CircuitPython_USB_Host_MIDI: BRANCHES:[main:92268538668c9736e2a18a1f284981507d600408;tannewt-patch-1:db1f5fe9febfb4678fa9595acee2b899afeb266c]|RELEASE:[0.8.10|92268538668c9736e2a18a1f284981507d600408]
 adafruit/Adafruit_CircuitPython_USB_Host_Mass_Storage: BRANCHES:[main:d3977af72ac362eedaa225327eae6146c25a392b]|RELEASE:[0.8.6|d3977af72ac362eedaa225327eae6146c25a392b]
