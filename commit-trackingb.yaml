@@ -1751,7 +1751,7 @@ adafruit/Adafruit_CircuitPython_Fingerprint: BRANCHES:[main:b2d9a4842b8fca7fa51f
 adafruit/Adafruit_CircuitPython_FocalTouch: BRANCHES:[main:889c6a9407e402380970d66aeae9a618f767e30b;ladyada-patch-1:287f9e8b6afe37d295aab3e9719b16a5d5602863]|RELEASE:[1.5.10|2070d7853cd1fe81381e02f4bc0af1bb145cb69e]
 adafruit/Adafruit_CircuitPython_FruitJam: BRANCHES:[main:7c6ae6226c25224e023b3df336e53a1afb32edb5]|RELEASE:[1.8.0|7c6ae6226c25224e023b3df336e53a1afb32edb5]
 adafruit/Adafruit_CircuitPython_FunHouse: BRANCHES:[main:df6800e4d6b20c00b525392d7364ef6c745dcf62]|RELEASE:[2.4.5|df6800e4d6b20c00b525392d7364ef6c745dcf62]
-adafruit/Adafruit_CircuitPython_GC9A01A: BRANCHES:[main:4ae517a21cd92e8ac880962189fa5ef010da270b]|RELEASE:[1.0.3|4ae517a21cd92e8ac880962189fa5ef010da270b]
+adafruit/Adafruit_CircuitPython_GC9A01A: BRANCHES:[main:a1fd5d9cd0b3853a92b69ebb0495f808ab7a53cd]|RELEASE:[1.0.4|a1fd5d9cd0b3853a92b69ebb0495f808ab7a53cd]
 adafruit/Adafruit_CircuitPython_GC_IOT_Core: BRANCHES:[main:63f87ca9dbffc8294e3fdac4ff7496cb166f82a9]|RELEASE:[4.0.5|63f87ca9dbffc8294e3fdac4ff7496cb166f82a9]
 adafruit/Adafruit_CircuitPython_GFX: BRANCHES:[main:a1bb86535edc7631e98636e96f342107b6be79e5;docs_req_fixes:5595fd9f064cac2d932a23c60485a5ab6398f44b;patch-fix:db7275f967b6b04e27ebcae2109c9059b7920ebe;discord-fix:883171741058060cb94894aa9ccc336697e81d1c]|RELEASE:[1.1.28|a1bb86535edc7631e98636e96f342107b6be79e5]
 adafruit/Adafruit_CircuitPython_GP8403: BRANCHES:[main:5c6df9bf9c7a4d4cd67a92aa9af1ddfb40aca050]|RELEASE:[1.0.0|5c6df9bf9c7a4d4cd67a92aa9af1ddfb40aca050]
