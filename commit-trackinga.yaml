@@ -1637,7 +1637,7 @@ home-assistant/partner.home-assistant: BRANCHES:[eleventy:fb142ea79bc2d0369487e3
 home-assistant/people: BRANCHES:[master:4720f0e0125260e4fe8fbb9c0f19ada703f2c133;sort_users:fe71c7db6e88309ccecaaa8e712721156521dde2]|RELEASE:[none|none]
 home-assistant/pi-gen: BRANCHES:[dev:9ecf3cc2c5e2346229edccd0bba70c5701e8d79d;repo:6b0d65c1671ad41c2a43d7c59fe005e988fd2c9b]|RELEASE:[v1.6.1|9ecf3cc2c5e2346229edccd0bba70c5701e8d79d]
 home-assistant/plugin-audio: BRANCHES:[master:a1f908f3f75d3978e96abc7605e35d0ea7559d13]|RELEASE:[2026.10.0|3b14764ed451b211623483d8b0af6490a70e0606]
-home-assistant/plugin-cli: BRANCHES:[master:29c22181b6011866c0d1368ced6ade058d794083]|RELEASE:[2026.11.0|9a55d1bcda392beafccac5836fcdb983b213eadb]
+home-assistant/plugin-cli: BRANCHES:[master:ec4330ed559e7abd1078bc1aba2073a4effe9dee]|RELEASE:[2026.12.0|ec4330ed559e7abd1078bc1aba2073a4effe9dee]
 home-assistant/plugin-dns: BRANCHES:[master:a182cdda0cc1e47ab37ebfb92a103bf933b678e1;skip-kill-gracetime:7156cc73f24770fd8fbf1f036c9c36668e75648e]|RELEASE:[2026.10.0|7115121a4bbcbc8c4f50b0d595e02a65e575750c]
 home-assistant/plugin-multicast: BRANCHES:[master:7178e9ffd8436a12b4c8821f49142b453182889c;update-mdns-repeater:835f25b36ad3a1b8e9062662ece0403229569e71;new-mdns-repeater:25003601dbee04297ed31222a53712b6e0fd9b01]|RELEASE:[2026.10.0|e6aeb220220b733ab966a5b58296f50d1b3ee501]
 home-assistant/plugin-observer: BRANCHES:[master:5b302f36f857d81129d008c6ac4bace827a8ad99]|RELEASE:[2026.08.0|aadd23ef7b298af366123e1830261ad3994a1ca2]
