@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-23 08:03
+commit-tracking: 2026-12-23 08:04
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 21pages/rustdesk: BRANCHES:[websocket-proxy-ci:0e589b383f35d97917c35348dc2deefd53228d43;websocket-proxy:9ad0ca2358d31fca3d6748762c1ac8c3f17a16b6;window-arm64-build:93e22351adf7323b6c522a3c4811cfb8d8a27c2a;win7_cmd_null_std:342505108cdda83cd657021a52a4479c6f7c1b51;win7_cmd_old:b0df5c2bbe1b1de2e7e5cc75dd56559db4473273;win7_cmd_not_set_std:148b320e7bd830381c9ee32cdd6350b417b008f1;win7_cmd_log:8bac4c4c8c7f9dc38e50a9368f7bfa0238e64306;win7_cmd_remove_subsystem_hide_cmd:8ac31dce98e16da07aca4b2b583966a7c432fdd4;win7_cmd_init_hidden_window:4b3786d8d71d6403b4237b0431c75d238cc3f0d2;win7_32_cmd_remove_subsystem2:ec5334e1e30e5fd915932027c0e12ff41e4ae840]|RELEASE:[tmp|c844d99ff16092540f7b06c28d249fde1bc4ebca]
 33333s/zwrt-datad: BRANCHES:[main:059ebbbed701402ec745e2c90bea8a08897dd9b6;u30pro:0294220df8bc3f35376b9a6c3ceee8ab780ebe3a;arm32:41f2071804cb718b74d623fd795a3fa3cda87ba0;33333s/power-off-dormant:838ab27bc9e1415dc02362835654fb7d91fe2ea9;c:42dc577da8a04c9aae11f0f1925456bc21780362]|RELEASE:[v0.10.84|059ebbbed701402ec745e2c90bea8a08897dd9b6]
@@ -782,6 +782,7 @@ ZhiyuanYuanNJ/DSView: BRANCHES:[master:2e9e2c8e726df4ef5687d39b83d4f797cc44b574]
 ZhiyuanYuanNJ/HexCtrl: BRANCHES:[master:4de58cd780390b594e718f81e83dce2a03a6aacc]|RELEASE:[HexCtrl_release_04_15|4de58cd780390b594e718f81e83dce2a03a6aacc]
 ZhiyuanYuanNJ/OpenOCD_CH347_STMicroelectronics: BRANCHES:[openocd-cubeide-r7:7089e8844e0d0c9b4b998fcd2faee198c26fc432;openocd-cubeide-r6:e0e8953c8fc9795b968b7765bd22b2833ceb2f02]|RELEASE:[OpenOCD_CH347_STMicroelectronics_r7|7089e8844e0d0c9b4b998fcd2faee198c26fc432]
 ZhiyuanYuanNJ/SNANDer: BRANCHES:[master:315f2b9b0dc388e35554e44118771f5acf4a4e3d]|RELEASE:[v1.0|315f2b9b0dc388e35554e44118771f5acf4a4e3d]
+ZhiyuanYuanNJ/SavvyCAN_CH9433: BRANCHES:[main:170cbcae9175a86979b27b69a30c495cdce94182]|RELEASE:[none|none]
 ZhiyuanYuanNJ/Serial-Studio: BRANCHES:[fix/uart-com-port-tooltip:070097d405c4784d43d6dc650b47b8e60d4ebcdb;fix/15m-baud-uart-garbled:768b1378cb3fc5f72bd7c7391cc6fda21706f72e;master:b1929bdfcbc238fa6ac13a69f0414c98f7958e8d]|RELEASE:[none|none]
 ZhiyuanYuanNJ/SerialToCrossConnect: BRANCHES:[main:11c1227476b42071522f31678e89435ef4077c20]|RELEASE:[none|none]
 ZhiyuanYuanNJ/SerialToIocHUB_Linux: BRANCHES:[main:69d813acb6c48c245a29b40b319d4a420c2c5f4f]|RELEASE:[none|none]
@@ -796,6 +797,7 @@ ZhiyuanYuanNJ/openocd: BRANCHES:[master:da3920b0a52dc2d394afb222c688dac7e57acc1b
 ZhiyuanYuanNJ/probe-rs: BRANCHES:[master:224b79c0c077999cf3d6c8bdd0d55e90a2e3d22a]|RELEASE:[none|none]
 ZhiyuanYuanNJ/probe-rs-gui: BRANCHES:[main:45dd83807bba59c1834582e9e1f7e71fc9de2dad]|RELEASE:[none|none]
 ZhiyuanYuanNJ/pulseview: BRANCHES:[master:53fd0d56f141c70b70a64e213e906c881f82cdd0]|RELEASE:[none|none]
+ZhiyuanYuanNJ/python-can-ch9433: BRANCHES:[main:2d1a10377c3e46afb98fb0ef2d9e74e893352aea]|RELEASE:[none|none]
 ZhiyuanYuanNJ/sigrok2dsl: BRANCHES:[main:ee4100e48f7b1c7f9abfa36e3b4f33eb65e03f4b]|RELEASE:[none|none]
 ZhiyuanYuanNJ/xvcd-ch347: BRANCHES:[main:850eda3eb8c8c7d85b12611674e666ba64ef707b]|RELEASE:[v1.0|30c240e703ff1877b3ac911d32f37a45bf2008db]
 aabbabaab/Modem_Webui: BRANCHES:[main:a33a710f853675cf39aec3de93da23489c96d338]|RELEASE:[none|none]
