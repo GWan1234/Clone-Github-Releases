@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-23 05:58
+commit-tracking: 2026-12-23 05:59
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -2569,7 +2569,7 @@ thelastoutpostworkshop/ESP32-S3_3_16_ST7701_movie_player: BRANCHES:[main:d7d4841
 thelastoutpostworkshop/ESP32LCDRound240x240Eyes: BRANCHES:[main:0d987ac201cca626899565d2369dba2ce5fee24d]|RELEASE:[none|none]
 thelastoutpostworkshop/ESP32ManyRoundScreenTest: BRANCHES:[main:0dbb3db9049517a8d5885d00cab5acb3bee149c0]|RELEASE:[none|none]
 thelastoutpostworkshop/ESP32PartitionBuilder: BRANCHES:[main:b58efdf22d56417312123c95fb576ecff2949c33;gh-pages:fa576b7479647b0b79836ff16b7f029b10e9f4bd]|RELEASE:[v1.2.10|b58efdf22d56417312123c95fb576ecff2949c33]
-thelastoutpostworkshop/ESPConnect: BRANCHES:[main:c4a4621b1e6b86fd2f787d0ccf30a1e56a740a5d;gh-pages:358d67a87cba14569dd1a37ff2a8ee90ad5ccdac]|RELEASE:[v1.1.26|c4a4621b1e6b86fd2f787d0ccf30a1e56a740a5d]
+thelastoutpostworkshop/ESPConnect: BRANCHES:[espstub-s3:65560fcd81a2816741750363c36be2d448aa09d6;main:c4a4621b1e6b86fd2f787d0ccf30a1e56a740a5d;gh-pages:358d67a87cba14569dd1a37ff2a8ee90ad5ccdac]|RELEASE:[v1.1.26|c4a4621b1e6b86fd2f787d0ccf30a1e56a740a5d]
 thelastoutpostworkshop/ESPImageFirmware: BRANCHES:[main:8dbb890d18335d899ea2daa8f7bd675406925484]|RELEASE:[v1.1.45|8dbb890d18335d899ea2daa8f7bd675406925484]
 thelastoutpostworkshop/ESPImageServer: BRANCHES:[main:f7cc24688899823f0864d943c456faa2bbcc76c0]|RELEASE:[v1.1.15|f3068190d35809691fa75113eaffee2fe19af783]
 thelastoutpostworkshop/ESPVault: BRANCHES:[main:01a7da1176454859f5ce31f06dc272b093c00c95]|RELEASE:[v1.0.36|01a7da1176454859f5ce31f06dc272b093c00c95]
@@ -2596,7 +2596,7 @@ thelastoutpostworkshop/esp-pinout-explorer: BRANCHES:[main:15fec2314a94e88f0cacf
 thelastoutpostworkshop/esp32-2432S028_video_player: BRANCHES:[main:649de8cc41e31326d324d4b0a09c3a567aabfeb1]|RELEASE:[none|none]
 thelastoutpostworkshop/esp32AdvancedStarWarsTacticalDisplay: BRANCHES:[main:7386322fe7c6823f06e26bc49a9585354df1c715]|RELEASE:[none|none]
 thelastoutpostworkshop/esp32_task_demo: BRANCHES:[main:51c6a757a8d456d96146f4910b7464e95009e05c]|RELEASE:[none|none]
-thelastoutpostworkshop/firmware-releases: BRANCHES:[main:f05bd562020121900acc75e6f41339e9d51835bb]|RELEASE:[v1.0.0|f05bd562020121900acc75e6f41339e9d51835bb]
+thelastoutpostworkshop/firmware-releases: BRANCHES:[main:f05bd562020121900acc75e6f41339e9d51835bb]|RELEASE:[none|none]
 thelastoutpostworkshop/gif_image_processing: BRANCHES:[main:512a57feebe0647963f4ca002bf5d71f82739bbd]|RELEASE:[none|none]
 thelastoutpostworkshop/gpio_viewer: BRANCHES:[main:4f5a1ba611879c07539d74454e674b08e6163046;compat/esp32-arduino-v4:503a68ee9d25e9534eab0a1ecbebe5418cf42715]|RELEASE:[v1.8.0|4f5a1ba611879c07539d74454e674b08e6163046]
 thelastoutpostworkshop/images: BRANCHES:[main:2db3a5bc11654ffe3f74d93427e6e7071bf95088]|RELEASE:[none|none]
