@@ -2860,7 +2860,7 @@ adafruit/umac: BRANCHES:[main:d08af73527e47b839744434a0707a6e164f3a82d;soundemu:
 adafruit/usb_descriptor: BRANCHES:[master:d687dc3f03dacaf0750db65562fd43aad79b8a9a;dynamic-descriptors-help:727530692805bb1c9d9d20d7477804a1799e358d]|RELEASE:[none|none]
 adafruit/wchisp: BRANCHES:[add-linux-aarch64:68a782a1244859d598d54a0049399f7eb9ae2c76;main:266538ad3ed47f6d07022aa1e7b08ea0bd1cfaa9;unix-tar:2c05739470ceea5d9eaf9fb276064a1c29f5d4f9]|RELEASE:[0.0.1|968f72df89b45c3a7f2cf5da2698f7a4e5e79b38]
 adafruit/web-bdftopcf: BRANCHES:[gh-pages:4010d0eb29f3e00c465288a4e9635e49338d30d8;main:79242837737d841c38d671e11a0e46600dc3db32;fix-unused-var:ca25b061898bedc978fa6a4460ef0f6fe763b6ec]|RELEASE:[none|none]
-adafruit/web-firmware-installer-js: BRANCHES:[main:72df8985026e9126a5833b0d51759751749b9bc7]|RELEASE:[2.3.0|72df8985026e9126a5833b0d51759751749b9bc7]
+adafruit/web-firmware-installer-js: BRANCHES:[main:d7d03a12b5089935e7c2905d05d4974cf9a45982]|RELEASE:[2.3.0|72df8985026e9126a5833b0d51759751749b9bc7]
 adafruit/wifi-reset: BRANCHES:[master:5e3cb3ca69763878886f1156e19ee0c98b50b2dd]|RELEASE:[none|none]
 adafruit/workflows-circuitpython-libs: BRANCHES:[main:6bc0333d687df75bca3c1f5bfe5968f3627eed1b;dhalbert-patch-1:dd1bf13e0e0397b44a05ee893cf18e78d9f962b3;build-bundles-community-ci:e9a918e851fe76d96039e45ae6212f9af690b6be;test:dc353843f40951576bf8eb502fd3e1da6c9c5974]|RELEASE:[none|none]
 adafruit/wreath-of-khan-2025: BRANCHES:[main:29c2e99a5bce06bdfc28a02a5d8858ff2c986906]|RELEASE:[none|none]
