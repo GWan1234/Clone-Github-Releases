@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-23 10:57
+commit-tracking: 2026-12-23 10:58
 HelTecAutomation/Cloud_Platform_Docs: BRANCHES:[master:c296de87da07e1bf88c1304ad796c219800cdc85]|RELEASE:[none|none]
 HelTecAutomation/Cloud_Platform_Docs-zh_CN: BRANCHES:[master:cee7878529c694939f36d360f6545b108cc81385]|RELEASE:[none|none]
 HelTecAutomation/CubeCell-Arduino: BRANCHES:[master:a4973ec25f36e68c5f6d7bf726ebac6505524d2d;asr650x:d7ed75ab4a63ed955ec9c23a3b74a714d215bf1e]|RELEASE:[V1.7.1|d758b50971adb7b67babab4d031625066da879c0]
@@ -559,7 +559,7 @@ m5stack/ATOM_DTU_CAT1: BRANCHES:[master:c939f144dd489777fe22cb96812f2437ffdbf1cd
 m5stack/ATOM_DTU_LoRaWAN: BRANCHES:[master:718dc6d0ab04a77296f697e3a8303febbcfdb197]|RELEASE:[0.0.2|7931009b0bd4d8eae23331d722b7a94b9bd3ea58]
 m5stack/ATOM_DTU_NB: BRANCHES:[master:9aec31ad386fc4698f4a7960162c23a965d65a69]|RELEASE:[0.0.2|545338f6427cb0841c3b7c8110fa6ddedf599354]
 m5stack/AWS_IoT_Connect--Arduino--Core2_for_AWS: BRANCHES:[main:8042e064bbeec38b762f13cc34c01860f50467b6]|RELEASE:[none|none]
-m5stack/AirQUserDemo: BRANCHES:[main:a76f76a72fa107519c81606b77048754a91b7ce6]|RELEASE:[0.2.0|a2abd67f852b552949a02a40bb8711f2977f8a67]
+m5stack/AirQUserDemo: BRANCHES:[main:f142f209aeba4f81f9ed5be7c215ef914c14a6df]|RELEASE:[0.2.0|a2abd67f852b552949a02a40bb8711f2977f8a67]
 m5stack/Applications-Lepton3.0: BRANCHES:[master:2798cf88f44656ee2f0123d94e910aba8c6e01aa]|RELEASE:[none|none]
 m5stack/Applications-LidarBot: BRANCHES:[master:6d62ec165a90aa163f5ba87865a2d01e900ab6a9]|RELEASE:[0.0.2|0aa1b47f9d8e89ede6baf97a23e45a6b7596239a]
 m5stack/Applications-M5PIANO: BRANCHES:[master:f1d7bb59eeb08d6a4dab07fe42c05ad74cb5d7ac]|RELEASE:[none|none]
