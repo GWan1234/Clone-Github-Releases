@@ -3020,7 +3020,7 @@ chuanjinpang/tinyusb: BRANCHES:[pcj_dev:d8f391c2edc55560ff7950a31efe564eac4cf89b
 chuanjinpang/win10_idd_xfz1986_usb_graphic_driver_display: BRANCHES:[main:c2de0f56f778904d663d8e2dc5a71b4a6b270ecc]|RELEASE:[none|none]
 chuanjinpang/windows_win10_idd_xfz1986_usb_display_drv_f1c200s: BRANCHES:[master:957acdb4f46c75542f416fc44cce50c29e8039a3]|RELEASE:[none|none]
 chuanjinpang/yuan_EyePoseGuard: BRANCHES:[master:14f5d28bf7807a7cbe8842103ec8ba0b86a559a7]|RELEASE:[none|none]
-concord-net/FlClash: BRANCHES:[pre:d488ab617865816df06690b39a98f5a14c9b7f46;main:d488ab617865816df06690b39a98f5a14c9b7f46]|RELEASE:[v0.9.7|d488ab617865816df06690b39a98f5a14c9b7f46]
+concord-net/FlClash: BRANCHES:[main:3bd22c49e67c1ae805a6278d102bd317435ad844;pre:d488ab617865816df06690b39a98f5a14c9b7f46]|RELEASE:[v0.9.7|d488ab617865816df06690b39a98f5a14c9b7f46]
 concord-net/concord: BRANCHES:[main:fcd534e14290150415c52bff02509ad330499105;dependabot/github_actions/taiki-e/install-action-2.90.11:eaf4a468f58876354e4a0606215609ca23f034bb;dependabot/github_actions/taiki-e/install-action-2.90.8:8bc664bb04c6b66ef7d50fd23042281814435410]|RELEASE:[v0.1.1+3|fcd534e14290150415c52bff02509ad330499105]
 crysister/Actions-OpenWrt-AN758X: BRANCHES:[main:1b8a7fbaeb0a49ebcbda577b17f2070bebfee8b3]|RELEASE:[ponwrt-an7581-gemtek_xg2010g-master|1b8a7fbaeb0a49ebcbda577b17f2070bebfee8b3]
 crysister/Actions-OpenWrt-RTL9617C: BRANCHES:[main:f9315b1cfb0c26954607f7f7fa5b102e016c69ba]|RELEASE:[rtl9617c-2026.12.20-1304|f9315b1cfb0c26954607f7f7fa5b102e016c69ba]
