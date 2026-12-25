@@ -1480,7 +1480,7 @@ m5stack/M5Faces: BRANCHES:[main:639e63e559ee251005241a6dcfadba8110c97e93]|RELEAS
 m5stack/M5Faces-Calculator3-Internal-FW: BRANCHES:[main:2f80236c37dbdcf95d8525914490815ccc1569e3]|RELEASE:[none|none]
 m5stack/M5Faces-Gamepad3-Internal-FW: BRANCHES:[main:bd8ec6d9d577614c52230f1ddc62f1633d741ec2]|RELEASE:[none|none]
 m5stack/M5Faces-Keyboard3-Internal-FW: BRANCHES:[main:2b74078b459fc81da52479a89e9641c11ad2e3b6]|RELEASE:[none|none]
-m5stack/M5Family: BRANCHES:[main:c6c258606dbdab79d7875f8b0aab1ed8dd0d74ba]|RELEASE:[0.1.3|e123ad4804b1f89b7c1024438a4cde52c804f227]
+m5stack/M5Family: BRANCHES:[main:b672d42b4f806a97c172dcd6f8e2ba89fa61aba4]|RELEASE:[0.1.3|e123ad4804b1f89b7c1024438a4cde52c804f227]
 m5stack/M5GFX: BRANCHES:[develop:96100cf6d4af2399fb9ed56b1429ef7822b6571d;master:7b6f7d104c910a924e679af249334c17f8d132c3;copilot/fix-code-for-review-comments:7502f29622dff7e19dd5c24cddbf1d3b58786ff0;feature/lvgl_font_support:62f5ba0747877ad7723d8aca6035bcbf3a9bb85d;fhd60:3c509b7d02c79acfb76879d82016ad6a766ca929]|RELEASE:[0.3.2|7b6f7d104c910a924e679af249334c17f8d132c3]
 m5stack/M5GO: BRANCHES:[master:084e878dfdeabe3de883809db79bfb94b3a067b4]|RELEASE:[none|none]
 m5stack/M5GO_Azure_pnp: BRANCHES:[master:842825d18bbfb0fcf22d562a81cfa68cb91cc8dd]|RELEASE:[none|none]
