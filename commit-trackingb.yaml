@@ -1960,7 +1960,7 @@ adafruit/Adafruit_CircuitPython_SSD1608: BRANCHES:[main:bb64472826b9a68e93ea85a7
 adafruit/Adafruit_CircuitPython_SSD1675: BRANCHES:[main:e66f011a8651ce3c3b2b798389dfaf8ed337ed25;pylint_update:1d30ef9c7a90de023c225ad05afadb277eeb9fa6]|RELEASE:[2.0.6|e66f011a8651ce3c3b2b798389dfaf8ed337ed25]
 adafruit/Adafruit_CircuitPython_SSD1677: BRANCHES:[main:fee22a90f23bed7149cdde93aef60d669d3604a0]|RELEASE:[1.0.3|fee22a90f23bed7149cdde93aef60d669d3604a0]
 adafruit/Adafruit_CircuitPython_SSD1680: BRANCHES:[main:2529c5e8fd748407a35b4b06e99cfeeada2f76cd;redundant-constructor:d48f4a2336186bf91a4e3c710bd3c00160bb01ab]|RELEASE:[2.2.1|2529c5e8fd748407a35b4b06e99cfeeada2f76cd]
-adafruit/Adafruit_CircuitPython_SSD1681: BRANCHES:[main:5f2d7bf54cb04b8df3da10ccd4367d4a03f4c3b9]|RELEASE:[2.1.1|5f2d7bf54cb04b8df3da10ccd4367d4a03f4c3b9]
+adafruit/Adafruit_CircuitPython_SSD1681: BRANCHES:[main:a2112b58472c526dd7af890cc5311e50ab090156]|RELEASE:[2.1.1|5f2d7bf54cb04b8df3da10ccd4367d4a03f4c3b9]
 adafruit/Adafruit_CircuitPython_SSD1683: BRANCHES:[main:a38cf0615e2c188c27512a8249c46b0dbf118ef2]|RELEASE:[1.0.5|a38cf0615e2c188c27512a8249c46b0dbf118ef2]
 adafruit/Adafruit_CircuitPython_ST7565: BRANCHES:[main:299b16e023f59d8ec8239f016df328a6db205189;patch:afa530e745851165c2a20e4fce891a0a796033ba]|RELEASE:[1.1.16|299b16e023f59d8ec8239f016df328a6db205189]
 adafruit/Adafruit_CircuitPython_ST7735: BRANCHES:[main:fb8027dd100cd8c2a3287d3479a9c2c95de0b216;setup-py-disabled:3814f672f5565e7f9c60f5f5f6d32e90c90da96d]|RELEASE:[1.2.23|fb8027dd100cd8c2a3287d3479a9c2c95de0b216]
