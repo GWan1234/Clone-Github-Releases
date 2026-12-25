@@ -1504,7 +1504,7 @@ m5stack/M5Module-4IN8OUT: BRANCHES:[main:76dea08bb147cd600ef65e28588dc6712278b1d
 m5stack/M5Module-4Relay: BRANCHES:[main:f195caa8f2d76daf915aa4bab7207de97c8fd552]|RELEASE:[0.0.1|a20cf8b9e2390da3e85252bf4cce904e1a047008]
 m5stack/M5Module-4Relay-Internal-FW: BRANCHES:[main:8bdad17b02ae3867f614ad85015f11007059c488]|RELEASE:[none|none]
 m5stack/M5Module-AC-2Relay-Internal-FW: BRANCHES:[main:05a9785507019d1f6f470decd3ee356f1bc7a931]|RELEASE:[none|none]
-m5stack/M5Module-Audio: BRANCHES:[main:de56e9297737b636c0982ec7250045654333c4ce]|RELEASE:[0.1.0|de54f975e44f785602d8f24b9ba74d73da780712]
+m5stack/M5Module-Audio: BRANCHES:[main:808218c8bc5be15dd28f3e854c15e909d52652b4]|RELEASE:[0.1.0|de54f975e44f785602d8f24b9ba74d73da780712]
 m5stack/M5Module-Audio-Internal-FW: BRANCHES:[main:780f681cb85bb3d7897ed90fc7d6a5c7319faa41]|RELEASE:[none|none]
 m5stack/M5Module-Audio-v1.1-Internal-FW: BRANCHES:[main:16467f650043e1e12a8399e052e7c664c7126d2a]|RELEASE:[none|none]
 m5stack/M5Module-DMX512: BRANCHES:[master:b249c366ec2563475e184ae6701e66b02028c66c]|RELEASE:[none|none]
