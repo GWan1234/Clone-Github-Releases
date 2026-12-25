@@ -1665,7 +1665,7 @@ m5stack/M5Unit-Roller485-Internal-FW: BRANCHES:[main:7216b24a264ee406c5c02942a7f
 m5stack/M5Unit-RollerCAN-Internal-FW: BRANCHES:[main:5410e37b6910eb3a80c7446bdfbdd3ce93893389]|RELEASE:[none|none]
 m5stack/M5Unit-Scales: BRANCHES:[main:490bb289627f3084bff1d448d37a1b2eb7b547f2]|RELEASE:[none|none]
 m5stack/M5Unit-Scales-Internal-FW: BRANCHES:[main:8dca5f0ffe8f8c5238f6bdea109c292a01b1569d]|RELEASE:[none|none]
-m5stack/M5Unit-Scroll: BRANCHES:[main:1a85ea79649f4593f381a789cab1ae57c3f02d86]|RELEASE:[none|none]
+m5stack/M5Unit-Scroll: BRANCHES:[main:cd4d722f44fcd313e209abecc75c07fcbb459c07]|RELEASE:[none|none]
 m5stack/M5Unit-Scroll-Internal-FW: BRANCHES:[main:e396d1c61f6646a1130fbc28c1cbce21085cb93d]|RELEASE:[none|none]
 m5stack/M5Unit-Sonic: BRANCHES:[master:1b313692d62509f7dfc92ae3743bb91061e34fab]|RELEASE:[0.0.2|0fc7fffed7d0c07e77d682e8757440510a5cbebf]
 m5stack/M5Unit-Step16: BRANCHES:[main:1b2c773172675d7ce6358b39f832968395c2ecf2]|RELEASE:[1.0.1|20c0445c9e755cfd9096a8e9e830de9653a864c9]
