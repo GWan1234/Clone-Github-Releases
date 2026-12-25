@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-25 13:16
+commit-tracking: 2026-12-25 13:17
 HelTecAutomation/Cloud_Platform_Docs: BRANCHES:[master:c296de87da07e1bf88c1304ad796c219800cdc85]|RELEASE:[none|none]
 HelTecAutomation/Cloud_Platform_Docs-zh_CN: BRANCHES:[master:cee7878529c694939f36d360f6545b108cc81385]|RELEASE:[none|none]
 HelTecAutomation/CubeCell-Arduino: BRANCHES:[master:a4973ec25f36e68c5f6d7bf726ebac6505524d2d;asr650x:d7ed75ab4a63ed955ec9c23a3b74a714d215bf1e]|RELEASE:[V1.7.1|d758b50971adb7b67babab4d031625066da879c0]
@@ -91,6 +91,7 @@ Seeed-Studio/Digital_Compass_Suli: BRANCHES:[master:89724b4126d4d0c07653df3dcedf
 Seeed-Studio/Digital_Infrared_Temperature_Sensor_MLX90615: BRANCHES:[master:c18da10a9fd35353db6a3dbd41802642adeeacca]|RELEASE:[v1.0.0|1ae3f080d541e632056e743808a215026a8cffcc]
 Seeed-Studio/Drv8830_Motor_Driver: BRANCHES:[master:713be154879ef1638e4066ac8af2db0910c11260]|RELEASE:[none|none]
 Seeed-Studio/EMSTS: BRANCHES:[master:0c69690124ace07a5e49015ad91e98663c13d86d]|RELEASE:[none|none]
+Seeed-Studio/ESP8266SAM: BRANCHES:[gnu23_std:688f7a541baac8870127e102297760a58aad409d;master:bb3e2559387dc89b43cc1a6c37abaa02eb8410d1]|RELEASE:[none|none]
 Seeed-Studio/Eagle_Library: BRANCHES:[master:8e37830dfcda3af7b4eb069d1acf55d4776dc893]|RELEASE:[none|none]
 Seeed-Studio/Edison_WiFi_Car: BRANCHES:[master:5fb36b3d9eb4006a0b0fa4d9491abc86a0c903aa]|RELEASE:[v0.2|df52c857e674da131a3e1d7dadcf283c40940648]
 Seeed-Studio/Ethernet_Shield_W5200: BRANCHES:[master:810c0ca6a96b0ebeefbb137e121c206f956bc828]|RELEASE:[v1.0.0|c2ec0281b2ae84ecfb528184ce9c8624846aee05]
