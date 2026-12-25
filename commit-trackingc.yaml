@@ -674,7 +674,7 @@ m5stack/M5Hat-Mini-JoyC: BRANCHES:[main:b6ea428fec9a46630f4e005e70b02b3525af0e77
 m5stack/M5Hat-PowerC: BRANCHES:[master:a067d439147ecc1eec0729aa85da0caab0e7bfec]|RELEASE:[none|none]
 m5stack/M5IOE1: BRANCHES:[main:8401119bf171cb8f906fbe22e7490989077bbee8;develop:bce0047e93459c675930601d93e408c31e505b82]|RELEASE:[1.0.9|846eec7d05e25c09013be2acdb8804487f48a62e]
 m5stack/M5Module-2Relay-13.2: BRANCHES:[main:ea6efcafc3ab3169f0df5687c833f853d1540ad0]|RELEASE:[0.0.2|a1091a8a16f8786f3624f101077a70c67b63d8e0]
-m5stack/M5Module-4-20mA: BRANCHES:[main:fc17bc5f8f1a6403db7972713ce0968150954a49]|RELEASE:[none|none]
+m5stack/M5Module-4-20mA: BRANCHES:[main:bd2dada584c0f2f4cfe4d7539687ca68e72fe58b]|RELEASE:[none|none]
 m5stack/M5Module-4-20mA-Internal-FW: BRANCHES:[main:e8d381ed15413f2ae1585b3f7c1cadcd9c9f4c1c]|RELEASE:[none|none]
 m5stack/M5Module-4EncoderMotor: BRANCHES:[main:045b1b8f9ebdfb5fccb08c75460e05a5858ca174]|RELEASE:[1.0.0|89ee0591b4725777ceb1d934c6676274075af971]
 m5stack/M5Module-4EncoderMotor-Internal-FW: BRANCHES:[main:549730d8a5d687bad35c733d01427b36d39b8b37;V1.0:b645454045368940b48d8936d24e2032beca5ebe]|RELEASE:[none|none]
