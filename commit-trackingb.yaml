@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-23 10:08
+commit-tracking: 2026-12-25 07:58
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 21pages/rustdesk: BRANCHES:[websocket-proxy-ci:0e589b383f35d97917c35348dc2deefd53228d43;websocket-proxy:9ad0ca2358d31fca3d6748762c1ac8c3f17a16b6;window-arm64-build:93e22351adf7323b6c522a3c4811cfb8d8a27c2a;win7_cmd_null_std:342505108cdda83cd657021a52a4479c6f7c1b51;win7_cmd_old:b0df5c2bbe1b1de2e7e5cc75dd56559db4473273;win7_cmd_not_set_std:148b320e7bd830381c9ee32cdd6350b417b008f1;win7_cmd_log:8bac4c4c8c7f9dc38e50a9368f7bfa0238e64306;win7_cmd_remove_subsystem_hide_cmd:8ac31dce98e16da07aca4b2b583966a7c432fdd4;win7_cmd_init_hidden_window:4b3786d8d71d6403b4237b0431c75d238cc3f0d2;win7_32_cmd_remove_subsystem2:ec5334e1e30e5fd915932027c0e12ff41e4ae840]|RELEASE:[tmp|c844d99ff16092540f7b06c28d249fde1bc4ebca]
 33333s/zwrt-datad: BRANCHES:[main:059ebbbed701402ec745e2c90bea8a08897dd9b6;u30pro:0294220df8bc3f35376b9a6c3ceee8ab780ebe3a;arm32:41f2071804cb718b74d623fd795a3fa3cda87ba0;33333s/power-off-dormant:838ab27bc9e1415dc02362835654fb7d91fe2ea9;c:42dc577da8a04c9aae11f0f1925456bc21780362]|RELEASE:[v0.10.84|059ebbbed701402ec745e2c90bea8a08897dd9b6]
@@ -4012,7 +4012,7 @@ rime/plum-windows-bootstrap: BRANCHES:[master:449dbbe98556f397f5f6c9d785924bfb58
 rime/rime-array: BRANCHES:[master:65cada61571db64d9beea30fa3b47df5816fb06b]|RELEASE:[none|none]
 rime/rime-bopomofo: BRANCHES:[master:03edcf12bc5bcabf79a876eefc849943e8323eda]|RELEASE:[none|none]
 rime/rime-cangjie: BRANCHES:[master:09f8650c378229eeeb720f8e4a00eccb36175382;unicode10:7ccea77e1922a2f4cebaf896b4bd49afc3a7d1cd]|RELEASE:[none|none]
-rime/rime-cantonese: BRANCHES:[main:259f0e48bba840c3a2e0d117539e96937f3d89bc;install:0920fcfb63f49eb7caca84ad0b92355d490f2b3e;quick:37976da80c9d73224845f969f02ea0de52e3c14e;predict:703c56b88e3180f7b9e09344338620271075366b;ci_fix:50519e1e4cc6e3e1857b2cad12d39ae3c10e49c5;master:ac277184f161f297c2031b497588975234019f9d;build:d2c0d27d9f3115fe1c78fcee4963a75ad85bba2b;essay-cantonese:6adb7421df1b21495232f83757979f4349657956;三拼:c41f3358fc9595df1941230feeda9f9108740201]|RELEASE:[latest|259f0e48bba840c3a2e0d117539e96937f3d89bc]
+rime/rime-cantonese: BRANCHES:[main:3242b538e843c58d6dd32c4536706782e92ad05e;install:967db0b46cd3692522c892b6a7a37ee3e7015067]|RELEASE:[latest|259f0e48bba840c3a2e0d117539e96937f3d89bc]
 rime/rime-combo-pinyin: BRANCHES:[master:19160c394808dcf69a876ed580308788113a1200]|RELEASE:[none|none]
 rime/rime-custom: BRANCHES:[master:9cb580f9e42fe27c72427a796d5ac0b720a790ea]|RELEASE:[none|none]
 rime/rime-double-pinyin: BRANCHES:[master:6fe1fc507ff3301972c28c4f23ec89679815a743]|RELEASE:[none|none]
@@ -4038,7 +4038,7 @@ rime/rime.github.io: BRANCHES:[master:8ab2b57edbfa1c8cf73c343ff17145a0299a2fa5;r
 rime/rppi: BRANCHES:[master:0f1346f27dce5e381d518ebfa6a6410e5c56ca15]|RELEASE:[none|none]
 rime/squirrel: BRANCHES:[master:822ed9069eb1a5f7895dde18dbfb383561cb1a05;cmake:10a85e770991f0f4259dc855c5dafd6cf68acce3;fast-check:4d1f549cbc87b3e4e9c2d04ecba44570c10e1526;nil-event:5c98d784c59ba7c8bd9dbc4f3e3580176a702a4c;app-bundle:a30a6e94d1b90f559567d592186b048ea8103102;core_text:94edfb611e05735b4e96253cdb487998dab7e33a]|RELEASE:[1.1.2|876adebaf2f612951dcdca8a591de65401222b9a]
 rime/tests: BRANCHES:[main:9e31ead4cf4fdb398662cb7bb06a0966b6bba222]|RELEASE:[none|none]
-rime/weasel: BRANCHES:[master:e019e31f8b38b10c9a32f79285e07ea8eea6b7e5;revert-1499-fix_status:935dc990f36f3d4f50809f6c3a28d34685c5d117;legacy:ce48ad184c0f8b0cb486f2c3533e85dc43227b1f]|RELEASE:[0.18.0|4a21139c6cbd7157da36e404369e9ab596b931e6]
+rime/weasel: BRANCHES:[master:3c7b5a5fbd08441d3016fc187559304074ffca2e;revert-1499-fix_status:935dc990f36f3d4f50809f6c3a28d34685c5d117;legacy:ce48ad184c0f8b0cb486f2c3533e85dc43227b1f]|RELEASE:[0.18.0|4a21139c6cbd7157da36e404369e9ab596b931e6]
 rustdesk-org/Dash-Chat-2: BRANCHES:[main:bd6b5b41254e57c5bcece202ebfb234de63e6487]|RELEASE:[none|none]
 rustdesk-org/RustDeskIddDriver: BRANCHES:[main:1eac3d28ad077e82662396869f0df364bf990992]|RELEASE:[v0.4|448e627e2fc6238f0371f8d9963a6ad7a5925f4e]
 rustdesk-org/RustDeskTempTopMostWindow: BRANCHES:[main:ecd8d6a139eee76845ea66423fb739af450fda90]|RELEASE:[v0.3|53b548a5398624f7149a382000397993542ad796]
