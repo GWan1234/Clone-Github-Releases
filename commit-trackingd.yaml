@@ -1660,7 +1660,7 @@ m5stack/M5Unit-RGB: BRANCHES:[main:d093f8bb46007f131f3f03e912a5d3b781b92297;gh-p
 m5stack/M5Unit-RS485: BRANCHES:[gh-pages:a4a0a2172936f50faf1bae71082a39491d56f36a;main:086cff971ed67b5ca1aae6ba27460d1ed15e09d2;develop:42bbd7d577adbe2d555015179272454be506690f]|RELEASE:[0.2.1|086cff971ed67b5ca1aae6ba27460d1ed15e09d2]
 m5stack/M5Unit-RTC: BRANCHES:[develop:45ed91fceb8357e6c2ac5487397f95448ac45f4f;master:53a06b497753622a33cb2520040ca9387f4b13d3;gh-pages:50f89ece4bd8344366d8841f8fb401dee8396687]|RELEASE:[0.2.0|92220a20e25f9c9ea2f084611dddfc53cf600887]
 m5stack/M5Unit-ReflectiveIR: BRANCHES:[main:30c720c9f5f16a0063d28173cfcd6e7760334d6c]|RELEASE:[none|none]
-m5stack/M5Unit-Roller: BRANCHES:[main:90c84dd21a8e46a9e50406ced25407e94666a11a]|RELEASE:[none|none]
+m5stack/M5Unit-Roller: BRANCHES:[main:963e6a8c7c0d77ca374328ea7cd914fc13976c6d]|RELEASE:[none|none]
 m5stack/M5Unit-Roller485-Internal-FW: BRANCHES:[main:7216b24a264ee406c5c02942a7fe9b3cdaba732b]|RELEASE:[none|none]
 m5stack/M5Unit-RollerCAN-Internal-FW: BRANCHES:[main:5410e37b6910eb3a80c7446bdfbdd3ce93893389]|RELEASE:[none|none]
 m5stack/M5Unit-Scales: BRANCHES:[main:490bb289627f3084bff1d448d37a1b2eb7b547f2]|RELEASE:[none|none]
