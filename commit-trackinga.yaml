@@ -124,7 +124,7 @@ DFRobot/DFRobot_ADXL345: BRANCHES:[main:4f5cd7efd1802d98629e1e1cedfc53a9b52a933d
 DFRobot/DFRobot_AGS01DB: BRANCHES:[]|RELEASE:[none|none]
 DFRobot/DFRobot_AHT20: BRANCHES:[master:4301f51df4132c99129ff8c4530602f79a774a13]|RELEASE:[none|none]
 DFRobot/DFRobot_AI10: BRANCHES:[master:4f4f5b566bed09d418dd8efb01a22e5f1bed2f94]|RELEASE:[none|none]
-DFRobot/DFRobot_AS3935: BRANCHES:[master:1d974051b06a0d3930311fc47a98b1fabfb1f35c]|RELEASE:[none|none]
+DFRobot/DFRobot_AS3935: BRANCHES:[master:d1f7e0356e47a746cab6c2f05f795da98235f6be]|RELEASE:[none|none]
 DFRobot/DFRobot_AS6221: BRANCHES:[master:580302ebf8daddbdb54e2bf9c14ac83d277b1295]|RELEASE:[none|none]
 DFRobot/DFRobot_AS7341: BRANCHES:[master:3980054604ce92209a4dfd157be872ec85cc813a]|RELEASE:[none|none]
 DFRobot/DFRobot_ASR: BRANCHES:[main:fece70339902f606a28e9e34fa5e370ef1e28568]|RELEASE:[none|none]
