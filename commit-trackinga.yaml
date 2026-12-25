@@ -609,7 +609,7 @@ Finb/TrendRadar: BRANCHES:[master:7662ab7fa891bc565d4557adca12b3fd6a6818b5]|RELE
 Finb/V2ex-Swift: BRANCHES:[master:961abaf290a6bea7c32d006f05d255b79d105042]|RELEASE:[none|none]
 Finb/XHLaunchAd: BRANCHES:[master:1bb06b0b7c2f2566cd951d3b47a2f0868e1ffebf]|RELEASE:[none|none]
 Finb/ZXFileBrowser: BRANCHES:[main:d336db998a171e60854cde1e5c797d0949e51e68]|RELEASE:[none|none]
-Finb/bark-server: BRANCHES:[master:1fd10e823df77c776cdd8a848bd08bd7ed8beb01;dependabot/go_modules/github.com/klauspost/compress-1.20.2:3967f542067be8b430fc9b1da8ddde3039fa765d]|RELEASE:[v2.4.1|1fd10e823df77c776cdd8a848bd08bd7ed8beb01]
+Finb/bark-server: BRANCHES:[master:6322cc4020a63aa886c7905f71ae1067da47b7b0]|RELEASE:[v2.4.1|1fd10e823df77c776cdd8a848bd08bd7ed8beb01]
 Finb/configs: BRANCHES:[main:f31c00e4483395b1a25a7d844085a7c96f0d2e1e]|RELEASE:[none|none]
 Finb/finb.github.com: BRANCHES:[gh-pages:e6ec5c7f34f00e6b3e5e8c0061406c805756836e;master:dccafac99b184b9ec9af497369e380b98761cbf3]|RELEASE:[none|none]
 Finb/iOSLogBrowserSDK: BRANCHES:[master:99e6445cce8f05d99e9c45da35a547b65ec63d64]|RELEASE:[none|none]
