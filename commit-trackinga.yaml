@@ -2014,7 +2014,7 @@ martin-ger/esp_mqtt: BRANCHES:[master:7d9409284916c8f20b8433c3e9efafa9c5ceea17;d
 martin-ger/esp_nacl: BRANCHES:[master:fcb13c26b7117104d2923177b6c9cda683b68254]|RELEASE:[none|none]
 martin-ger/esp_peap_psk: BRANCHES:[master:9e4cc25a3796ce0e099d6bf19033969ffc1f80f9]|RELEASE:[none|none]
 martin-ger/esp_slip_router: BRANCHES:[master:10194e50dec474adf0f4e94e37609fe092b6b23a]|RELEASE:[none|none]
-martin-ger/esp_wifi_repeater: BRANCHES:[master:3bb7571e8bf775184cab228d4105f3363770ed92;puya:f66c83fafe98be1ff4d2719fc4e68bf100a45805;mqtt_tun:d3ffca4f32b04f7313fdcbba29d726abae8cb7f2;enc_polling:998b50a5ab02cfd00e6a44768ebca077e86c1a20]|RELEASE:[none|none]
+martin-ger/esp_wifi_repeater: BRANCHES:[master:d38d01f729af196928c9ca5d581671c5524372d7;puya:f66c83fafe98be1ff4d2719fc4e68bf100a45805;mqtt_tun:d3ffca4f32b04f7313fdcbba29d726abae8cb7f2;enc_polling:998b50a5ab02cfd00e6a44768ebca077e86c1a20]|RELEASE:[none|none]
 martin-ger/esp_wireguard_idf_5.5.x: BRANCHES:[main:7bf85b2ebd3ef421663ff54396d07998aae2fa1a]|RELEASE:[none|none]
 martin-ger/lwip_nat_arduino: BRANCHES:[master:ca2bdc9f37203b9061064e0fdfa78f293a84e2b2]|RELEASE:[none|none]
 martin-ger/solo: BRANCHES:[master:efb18f03922c23f6d28f8e6876ddd3716d9af0ae;backup_improvements:6a18037911cdac843252c2e72b6d734f9f43c7d8;b3.1.1:20fc5313cf13558eba0e4b51a05a9b08ae9f6485;aaguid_cert_update:5b2d85bbbf76a55d7f138d1cf516e767d8c31ac0;library_refactor:6b01bb7f1ed0b81e147284393064cd576b4741c7;all-contributors/add-Nitrokey:f4b729ee1490b275221ee6a6163c36ee99981f1b;bump3.0.0:873c514b2fe38413bff1cb54fa12a37872ee1602;all-contributors/add-ccinelli:f9937546e0f1003626307f445b031eee439c4c82;simplify_build:f019d7fc2285e790327860003ff2de1a9f57fdca;move_certs_and_lock_to_data:0873fa5f34f6922773562540fcc906fcb7fbf5b7]|RELEASE:[none|none]
