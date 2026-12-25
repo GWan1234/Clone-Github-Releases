@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-25 12:30
+commit-tracking: 2026-12-25 12:31
 HelTecAutomation/Cloud_Platform_Docs: BRANCHES:[master:c296de87da07e1bf88c1304ad796c219800cdc85]|RELEASE:[none|none]
 HelTecAutomation/Cloud_Platform_Docs-zh_CN: BRANCHES:[master:cee7878529c694939f36d360f6545b108cc81385]|RELEASE:[none|none]
 HelTecAutomation/CubeCell-Arduino: BRANCHES:[master:a4973ec25f36e68c5f6d7bf726ebac6505524d2d;asr650x:d7ed75ab4a63ed955ec9c23a3b74a714d215bf1e]|RELEASE:[V1.7.1|d758b50971adb7b67babab4d031625066da879c0]
@@ -2476,7 +2476,7 @@ waveshareteam/2.4inch-RPi-LCD: BRANCHES:[add-2.4inch-RPi-LCD:1c310af68c25c55fce7
 waveshareteam/4.26inch_e-Paper_G: BRANCHES:[main:0f0bc77494d768b1ee3a7aaa16cc4068681b0c56]|RELEASE:[none|none]
 waveshareteam/5-DSI-TOUCH-B-V2: BRANCHES:[main:c2ca63b9cf1da6f60efdb0e60cf48b9d2e668b9a]|RELEASE:[none|none]
 waveshareteam/5inch_e-Paper: BRANCHES:[main:40e88e349afb5a222449279a5a4653494d9ee3a1]|RELEASE:[none|none]
-waveshareteam/7.09inch_e-Paper_E: BRANCHES:[main:45c4e15d60c33cc03e44b0ba1a1f0d327133cca1]|RELEASE:[none|none]
+waveshareteam/7.09inch_e-Paper_E: BRANCHES:[main:16a49b40e0bb141b058ba9fde546f2cf185b381a]|RELEASE:[none|none]
 waveshareteam/7.5inch_e-Paper_E: BRANCHES:[main:71c0e67865b35c1a3deb12ac6797eb600afe10ca]|RELEASE:[none|none]
 waveshareteam/7inch-FHD-AMOLED: BRANCHES:[main:1a6f8ddebc3c0ad89cbca63528f9cd2215396505]|RELEASE:[none|none]
 waveshareteam/8.14inch_e-Paper_E: BRANCHES:[main:54edebdb509ccee6f7a1d12a851085a387b64a3c]|RELEASE:[none|none]
