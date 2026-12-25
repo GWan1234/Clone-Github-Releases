@@ -754,7 +754,7 @@ m5stack/M5Tough: BRANCHES:[master:2dc8ad313f13d64da8aaaa1c8a448e2862ddadee]|RELE
 m5stack/M5Unified: BRANCHES:[master:9aac9ffe76ad186583d9a155dc45bb98e551976c;develop:1ec39168364350a1dd2b16e3773e323c6df7e30c]|RELEASE:[0.3.2|9aac9ffe76ad186583d9a155dc45bb98e551976c]
 m5stack/M5Unit-8Angle: BRANCHES:[main:bcc739a240e17213859613443734494f91145a92;fix/driver-and-packaging:54515d5cff26fb1ec6b2bbaab8311883a3a53238]|RELEASE:[none|none]
 m5stack/M5Unit-8Angle-Internal-FW: BRANCHES:[main:26957170dfe2cda158fdfaa33c99324ff3daabfe]|RELEASE:[none|none]
-m5stack/M5Unit-8Encoder: BRANCHES:[main:7447df753d85ee485fe34721cc9a2f8e4aed05e4]|RELEASE:[0.0.1|2cec67233b2d4cf66cf3e6d7b156d48c35256a16]
+m5stack/M5Unit-8Encoder: BRANCHES:[main:db9fb3dde23b519c2530ea0550fc3ab34d240347]|RELEASE:[0.0.1|2cec67233b2d4cf66cf3e6d7b156d48c35256a16]
 m5stack/M5Unit-8Encoder-Internal-FW: BRANCHES:[main:d822bd3e9d0b628a92131782a689fdb5882653d2]|RELEASE:[2.0|ea8805288555ac1305c09a7b58fd192e8cf17398]
 m5stack/M5Unit-8Servo: BRANCHES:[main:1d161170c2eb57d3b001165df28132e207822f13]|RELEASE:[none|none]
 m5stack/M5Unit-8Servos2-I2C: BRANCHES:[main:2f02c0b58f42f74f7fc6de51832ce52bba92fcd5]|RELEASE:[v1.0.1|03646d5fea236d366893836c947491ed46c486ef]
