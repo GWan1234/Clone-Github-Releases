@@ -1679,6 +1679,7 @@ m5stack/M5Unit-Scroll-Internal-FW: BRANCHES:[main:e396d1c61f6646a1130fbc28c1cbce
 m5stack/M5Unit-Sonic: BRANCHES:[master:1b313692d62509f7dfc92ae3743bb91061e34fab]|RELEASE:[0.0.2|0fc7fffed7d0c07e77d682e8757440510a5cbebf]
 m5stack/M5Unit-Step16: BRANCHES:[main:1b2c773172675d7ce6358b39f832968395c2ecf2]|RELEASE:[1.0.1|20c0445c9e755cfd9096a8e9e830de9653a864c9]
 m5stack/M5Unit-Step16-Internal-FW: BRANCHES:[main:f38479ae964f5404876810236fca4c3345e31375]|RELEASE:[none|none]
+m5stack/M5Unit-Stepmotor: BRANCHES:[main:ad62284f4d96b6629b95d7afe57c21ce4371d218]|RELEASE:[none|none]
 m5stack/M5Unit-Stepmotor-Internal-FW: BRANCHES:[main:dd5202b6a20306f6d7269c2fa3c429a8609c871f]|RELEASE:[none|none]
 m5stack/M5Unit-Synth: BRANCHES:[main:a11abddd9cb1a0d66fddce654f48cd51980ce8f7]|RELEASE:[1.0.1|892c3b7b45e8540e2696fff009faf7eb14e6a856]
 m5stack/M5Unit-THERMO: BRANCHES:[main:d5e566e1f4ee9a8325fea5e778b07e317279e064;gh-pages:ba1460b0542aa9b6c62ac27b2db22ccddbfe7bf7;develop:5c106573df69f506c2676f6d693ce941d1966808]|RELEASE:[0.4.0|7cce598f7126bd362b90841cfd6cd7e0b19af36e]
