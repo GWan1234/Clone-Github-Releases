@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-28 06:21
+commit-tracking: 2026-12-28 06:22
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -1940,8 +1940,9 @@ ioBroker/youtube-lounge: BRANCHES:[main:aea6ffbb7c464c12e48913b725a268cc7113622d
 kukudemajia/esp_framework: BRANCHES:[esp32:b097f01b9f80f7fff70eb2be341a1aa4de0768a9;master:10c56b4f94c1ec79a65c4d8eb890e2ac4e9b11bc;2023.03.02.1000:4b4f1bd2649f3b540ca20945f461287d4f987a01]|RELEASE:[v2023.03.02.1000|0f4071a61b4ba8a7119d3405e760929089545f9e]
 lambilly/ESP-ASR-Speaker: BRANCHES:[main:2ec13f2062271bc6c94c8814f0a16f170c775d89]|RELEASE:[none|none]
 lambilly/ESP32-Squeezelite-Speaker: BRANCHES:[main:2c2d3ac364abe09c7d4d5daf05c3ddb1800975f8]|RELEASE:[none|none]
+lambilly/HA-Control-Panel: BRANCHES:[main:c94dcc07896039aa5b2a9f92f2bed241c3417c13]|RELEASE:[none|none]
 lambilly/HA-Home-Portal: BRANCHES:[main:56530b358288f841bf92f3515ea90e98e4a67dee]|RELEASE:[none|none]
-lambilly/HA-Smart-Remote: BRANCHES:[main:181a4215241370a6b3fb90e68eb6a600c39484b9]|RELEASE:[none|none]
+lambilly/HA-Smart-Remote: BRANCHES:[main:51f96b2e918d1eb903fb0f1e7f0ce39add2ee335]|RELEASE:[none|none]
 lambilly/MQTT-Bridge: BRANCHES:[main:9575cdc6f340de3175ed74bc1b19ca8f3db7bb84]|RELEASE:[none|none]
 lambilly/TPLink-Guard: BRANCHES:[main:6839bed67fe3ad785bf35c90e18525523f07ca76]|RELEASE:[none|none]
 lambilly/brands: BRANCHES:[add-daily_fund-icons:4147861d2b79678a7127be187cbe22282652c393;add-hengda_property-icons:6922720ce1e185b1d986a5d2218305479103443d;add-tian_api_icons:d5512e6810fd7ee33163c1d8ef90809395e67fba;master:e9578a138435328dcb49d2909b1c98719ea85d99]|RELEASE:[none|none]
