@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-28 07:17
+commit-tracking: 2026-12-28 07:18
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -762,7 +762,7 @@ Koenkk/zigbee2mqtt-user-extensions: BRANCHES:[main:4a69b45dae3f0c63510d11813aab7
 Koenkk/zigbee2mqtt.io: BRANCHES:[gh-pages:c9ee11b757f5c16b5a501647c7a04ff476f1ff0e;dev:df51ab75b25fe49c6a0e43683d47b960a06f5d84;master:4d643b6ec0dac55c9d3b03725647fa289827b3f3;fix/revert-vuepress-plugins:de443c8f569af0d84195a1f57ec21e97817942bf]|RELEASE:[none|none]
 Koenkk/zigpy-zigate: BRANCHES:[master:04d72d8e4299054a6112a471959370161a9289e8]|RELEASE:[none|none]
 Koenkk/zstack-constants: BRANCHES:[master:a6a57116a42ab38cd87d33e4737502c28c46d1b3]|RELEASE:[none|none]
-LazuliKao/openwrt-fttr: BRANCHES:[main:186401471a65eb474929ef067a7a0275b7341b61;fix/tyfza1-sqfscat-diagnostics:ded52d8526d1346023d520449d21f3839009c12e;feat/ty-fs803g-wlan:98252360ae5dcf1e86f232d394abf89fd8df50a6;feat/ty-fs803g-mqtt-adapter:7781d9c06739f82fee514d8a0370bdeb4a880764]|RELEASE:[none|none]
+LazuliKao/openwrt-fttr: BRANCHES:[main:d547c7f9a2a7e4962a8885c127cf3bb378068c72;fix/tyfza1-sqfscat-diagnostics:ded52d8526d1346023d520449d21f3839009c12e;feat/ty-fs803g-wlan:98252360ae5dcf1e86f232d394abf89fd8df50a6;feat/ty-fs803g-mqtt-adapter:7781d9c06739f82fee514d8a0370bdeb4a880764]|RELEASE:[none|none]
 LeoChen-CoreMind/UDX710-TOOLS: BRANCHES:[main:f36f9a66612ee4c6116dd7c3f0fc6b13754d69bb;SZ50:ce5ff9585bd868f2023a8605e74beb8f51713cd5]|RELEASE:[V3.4.6|f36f9a66612ee4c6116dd7c3f0fc6b13754d69bb]
 MISTERNEGATIVE21/QuectelEC200U: BRANCHES:[main:b97088cfbc8e27ccf3e054cdcca1064864eafea8]|RELEASE:[v4.0.1|b97088cfbc8e27ccf3e054cdcca1064864eafea8]
 MetaCubeX/mihomo: BRANCHES:[Alpha:500a0d72d068ecd7ded5a67f3c663dcefe4b35b9;Meta:d3dadabf36a8bc9b957f3b023e2b41d47cc17cd0;dev-conn-prepare:58c4110b57d2f94867a352a37bc492f896eda5f5;main:008b91bfe8c0e2daca0ab69061efd9ea1ad71bd2;android-real:807d41f57bdd7a9c74e91c978b9551facb211d16;android-open:80fabce99c5ffd8aaa594a7c43ec10aa139eac83;Mitm:a0fd6cfeeab71eb2861f8e8ea672a3091f3642f3;memory:d4e48d709f7185c0c5b809c702fa53f62944e849;dev-refactor-udp:637a8b6ed5eb1e9b63215f84bf8ff0668a57e823;rm:8ff8ddc88f4ccc5405e06c0c4721cb3060ae5d92]|RELEASE:[v1.19.36|d3dadabf36a8bc9b957f3b023e2b41d47cc17cd0]
