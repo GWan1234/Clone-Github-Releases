@@ -1409,7 +1409,7 @@ m5stack/Core2-for-AWS-IoT-Kit: BRANCHES:[master:e1c3750e204e714ca62b93f6c20aabd7
 m5stack/Core2forAWS-MicroPython: BRANCHES:[master:6fd6134fc500f802499346e9938a727027610e1c]|RELEASE:[none|none]
 m5stack/CoreMP135_Bare_computer_project: BRANCHES:[master:50ca01ea94fe6b52321d42b8fa46b289c727ebf3]|RELEASE:[v0.0.1|5c2b61b51dca0d1848b2e03e873f37fac6a6e263]
 m5stack/CoreMP135_buildroot: BRANCHES:[st/2023.02.2:b885d5525ad332995dc08b1b2d48ef9995326169;master:d3d1d5a2dab19a954915c807e90ac74708b7e9ce]|RELEASE:[v1.0.1|b885d5525ad332995dc08b1b2d48ef9995326169]
-m5stack/CoreMP135_buildroot-external-st: BRANCHES:[st/2023.02.10:6126c14814bed57de87ce51665adef5037e0e741;test:a376bc8b735070c4bb6a4e61af40e8b6047c177d]|RELEASE:[none|none]
+m5stack/CoreMP135_buildroot-external-st: BRANCHES:[st/2023.02.10:081138b6e812778e9f92a134264202e618c6afa0;test:a376bc8b735070c4bb6a4e61af40e8b6047c177d]|RELEASE:[none|none]
 m5stack/CoreS3-Box: BRANCHES:[master:405c5438b399a27459fb45c097fcca19c295e029;dev-cores3:5bfae0f56bf370a9ca735e9e9cd10a4d36ceca26]|RELEASE:[none|none]
 m5stack/CoreS3-UserDemo: BRANCHES:[main:b429684565cc8d6571da6046425870a02648ae36]|RELEASE:[none|none]
 m5stack/DEMO-BOARD: BRANCHES:[master:b03ff4adbc294f7556fe1865c9f6efa5eaccac72]|RELEASE:[0.0.2|4cbaebf3227b9580493f3f250bd0bc9397212321]
