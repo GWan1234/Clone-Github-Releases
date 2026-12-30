@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-30 14:35
+commit-tracking: 2026-12-30 14:36
 HelTecAutomation/Cloud_Platform_Docs: BRANCHES:[master:c296de87da07e1bf88c1304ad796c219800cdc85]|RELEASE:[none|none]
 HelTecAutomation/Cloud_Platform_Docs-zh_CN: BRANCHES:[master:cee7878529c694939f36d360f6545b108cc81385]|RELEASE:[none|none]
 HelTecAutomation/CubeCell-Arduino: BRANCHES:[master:a4973ec25f36e68c5f6d7bf726ebac6505524d2d;asr650x:d7ed75ab4a63ed955ec9c23a3b74a714d215bf1e]|RELEASE:[V1.7.1|d758b50971adb7b67babab4d031625066da879c0]
@@ -469,7 +469,7 @@ Seeed-Studio/meshcore-firmware: BRANCHES:[dev:b0bacf8a0451b1b5e5b32015dbf2f204fa
 Seeed-Studio/meshtastic-Crypto: BRANCHES:[idf-6.x-migrate:6b3a489815d28a04b110d603719076c4c1b4c6ab;main:9ceb213b3967246ade4394a8ba8895dddffb4366]|RELEASE:[none|none]
 Seeed-Studio/meshtastic-device-ui: BRANCHES:[master:138eaf2065aa485f1bf97015a12b6ca37b2bfe9d]|RELEASE:[none|none]
 Seeed-Studio/meshtastic-esp32-unified-ota: BRANCHES:[esp32s31:7719f2e10bef3875e685714685a385f0fb352d6b;main:6258997041a3b6c06b7581bb91421000025d1f2b]|RELEASE:[none|none]
-Seeed-Studio/meshtastic-firmware: BRANCHES:[seeed-mesh-pager-x2:aa2b608b8bc635f2cafa9a69ae1f307514e3f417;fix/meshpager-x2-key-feedback:1935e170af748c3fbf49b41aa1c757619973532e;seeed_wio_tracker_L2:573793b6fe88a9c4a61e90acdb778dde9f5891cf;wio-lr2021-dev-kit:393d64ed0a3b44e5359aaf4ae5243ba22e887257;tracker-t1000-e-pro:03f2634a94768459cd2421f19dec93a067a90856;tracker-t1000-e-pro-lora:25a0a729607a5d360f8101028933af9d829d9417;master:c0e52e6e1c2a5e5aaa960de853f5f9f917084ec5;dev/tracker-t1000-e-pro/wenzy:5510dbd6824397f18247cf3f156dbd8148ecab10;feat/t2000:97802762aa0b89049942a3aeb6d4a8fb012daa24;arduino_core_update:6b05f090dcc72112ded205369926688f3d6a2d1d]|RELEASE:[none|none]
+Seeed-Studio/meshtastic-firmware: BRANCHES:[fix/meshpager-x2-key-feedback:7982aa359d75029d74e8d546f5ead9d20883f979;seeed-mesh-pager-x2:021bf03acca0adda1dd22a9e257dab5db576f0d5;fix/meshpager-x2-ocv:effec078e125ef4ab1e339c6ab6883110be8ac44;feat-x2/i2s-speaker-volume:f9eb6759f35a96a0b3de9fc4d6edaa4d00d6c556;seeed_wio_tracker_L2:573793b6fe88a9c4a61e90acdb778dde9f5891cf;wio-lr2021-dev-kit:393d64ed0a3b44e5359aaf4ae5243ba22e887257;tracker-t1000-e-pro:03f2634a94768459cd2421f19dec93a067a90856;tracker-t1000-e-pro-lora:25a0a729607a5d360f8101028933af9d829d9417;master:c0e52e6e1c2a5e5aaa960de853f5f9f917084ec5;dev/tracker-t1000-e-pro/wenzy:5510dbd6824397f18247cf3f156dbd8148ecab10]|RELEASE:[none|none]
 Seeed-Studio/meshtastic-protobufs: BRANCHES:[master:cd06f0c6657edfa0cf3167a52f573312f7852f45]|RELEASE:[none|none]
 Seeed-Studio/meshtastic_esp32_https_server: BRANCHES:[master:ec7e549e90c558c697404f2443523eb03941e9f0]|RELEASE:[none|none]
 Seeed-Studio/meta-odyssey-x86: BRANCHES:[main:b61479a4be063d072593a76f5597900f7794a75d;kirkstone:080104d91c7fd229f653796f20d89e5cbd363736;dunfell:006d63b7e682c244aba09e9b606ffdd7030d993a;balena:a57f16e86b346c579d1b5ecd7f6a38759f615d45]|RELEASE:[none|none]
