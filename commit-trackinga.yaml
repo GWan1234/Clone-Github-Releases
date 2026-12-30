@@ -1,4 +1,4 @@
-commit-tracking: 2026-12-30 08:38
+commit-tracking: 2026-12-30 08:39
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -1571,7 +1571,7 @@ home-assistant/app-piper: BRANCHES:[main:5b532d32910013e9ea267d0fee10a3d1b6d72ac
 home-assistant/app-rpc-shutdown: BRANCHES:[main:8b4dbd37f4202391d3ffed5ac49400f3fe23f807;frenck/release-drafter-v8:ffc6f56f0fa72eb9b1209e80b121c96a6e499535;supervisor-api-socket:d003e7322f6e5affbfe6fd06781ab7fa9e2ab18c]|RELEASE:[3.1.0|d98dc483519aaccbf8345af29402b6a64e5df642]
 home-assistant/app-samba: BRANCHES:[main:6b527bfccd60628ca0d7e1907c33c49ae02ee2a7;frenck/release-drafter-v8:0c7f211efaabb506fb25e449a1a762d4e2be0f74;supervisor-api-socket:fd7a54a24075280614e857ff82faba7246019b23]|RELEASE:[12.11.0|aedcc750ee69c1a7c72ff830676204a3131381e8]
 home-assistant/app-silabs-flasher: BRANCHES:[main:5bc7f589c7c4510b40e15764eeff6e53604181d2;frenck/release-drafter-v8:ffc42a57ccd3bcbd8250c806908b60b88a3aaa47;supervisor-api-socket:343a7c1f1c983d9ee2973e3fadcbeb64a0ea78e8;modernize-flasher-v1:8fe726beb81c7b9b5fa26bf822f60d0b96ecb0eb]|RELEASE:[1.0.0|2c0ae3651a27f2419e12cbb735a5ae504ab4f001]
-home-assistant/app-speech-to-phrase: BRANCHES:[unix-socket:040eaac9f08e335a42e92ea401421be0b8d9fe67;supervisor-socket-proxy:2ed0f0e9fa487c78c23e45f141fb7472f618f380;main:11cbefdc2c9d0a1adac16eb0e6ad8a6540fc2231]|RELEASE:[none|none]
+home-assistant/app-speech-to-phrase: BRANCHES:[main:54be9d68e0a155ab7209657d23fd794733fb0d30;frenck/release-drafter-v8:dd9f5168a658c95feaa107ceba4d8b59de35e4a8;unix-socket:040eaac9f08e335a42e92ea401421be0b8d9fe67;supervisor-socket-proxy:2ed0f0e9fa487c78c23e45f141fb7472f618f380]|RELEASE:[none|none]
 home-assistant/app-ssh: BRANCHES:[renovate/home-assistant-cli-6.x:5c4eca3ebdb2a217072ba3c13d6bafd0576d36ca;main:5296b43dc8c88d7af825e73980f8e5ba6ef6e7c8]|RELEASE:[10.6.0|d9513b4bfeed96c4af8c210836ad3a679f0a1636]
 home-assistant/app-vlc: BRANCHES:[main:8496bc9c18a183469b50058188a6cc138037f721]|RELEASE:[1.2.0|66c30e0fdda497ac3d7a877b1c291ce106e1b8c8]
 home-assistant/app-whisper: BRANCHES:[renovate/funasr-1.x:3e0d35a527001adf3ca297dc1daec5d8f7e8813c;renovate/ctranslate2-4.x:5e6fa71ae749ab50cdcdd7dd4b281fb86fb42ab3;main:f88186e66d86e33c7684e370f08b0f2703969019;supervisor-api-socket:5b8cea0960c234d1df14effea7e5e5cd5b5656fe]|RELEASE:[3.10.0|a52eb1b0fd135577696f48dca1c7f809530df038]
