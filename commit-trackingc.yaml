@@ -697,7 +697,7 @@ m5stack/M5Module-Audio-v1.1-Internal-FW: BRANCHES:[main:16467f650043e1e12a8399e0
 m5stack/M5Module-Audio-v1.1-UserDemo: BRANCHES:[main:c26722ceb175850756969609672108095703fd9f;dev:cfc8daabb8c9d1d05dc80e8dee6f67122f3a5f01]|RELEASE:[none|none]
 m5stack/M5Module-DMX512: BRANCHES:[master:b249c366ec2563475e184ae6701e66b02028c66c]|RELEASE:[none|none]
 m5stack/M5Module-Display-13.2: BRANCHES:[main:fe1ccacf3d4b014d77db601aa67f40cf6f5a0adf]|RELEASE:[none|none]
-m5stack/M5Module-DualKmeter-13.2: BRANCHES:[main:5f31185e7e8855dded4d7b5bf15950ca2ae3b78e]|RELEASE:[none|none]
+m5stack/M5Module-DualKmeter-13.2: BRANCHES:[main:dbdae55d0ad9a6af5ca27d8806ad02e0647bb650]|RELEASE:[none|none]
 m5stack/M5Module-DualKmeter-13.2-Internal-FW: BRANCHES:[main:1ad6c1233f1b69922acad13c5d7f4c79870530ff]|RELEASE:[none|none]
 m5stack/M5Module-Fan: BRANCHES:[main:49abd13cf5b10c4a19c37fd5c1155a25c2b160dc]|RELEASE:[none|none]
 m5stack/M5Module-Fan-Internal-FW: BRANCHES:[main:93506c94b68d6653160ff52470c1979b69235272]|RELEASE:[none|none]
