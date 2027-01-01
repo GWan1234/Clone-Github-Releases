@@ -1540,7 +1540,7 @@ m5stack/M5Module-Stepmotor: BRANCHES:[master:0221ff317a4788404da8aa2668ec22a8cf4
 m5stack/M5MorseMatrix-UserDemo: BRANCHES:[main:79ea8261593c07f83f511b27a773337123e5af9f]|RELEASE:[none|none]
 m5stack/M5NanoC6: BRANCHES:[main:f6504ff68e5bca0a651d467f79e391bc8aebd739]|RELEASE:[1.0.0|7cf509694316c9acb41e98658fb0ddb8ab6db790]
 m5stack/M5PM1: BRANCHES:[main:315d2899c863ae34b59197392b9f4c59490751ef;develop:3f84249a51fe5149966e9915d2c2221ecb9077b9]|RELEASE:[1.0.7|be9a5456c007c333e7ac963f33bfde1ffa5d82ee]
-m5stack/M5PaperColor-UserDemo: BRANCHES:[main:b814b0358214c6be7760acc6141dfdd9efd7657c]|RELEASE:[none|none]
+m5stack/M5PaperColor-UserDemo: BRANCHES:[main:40df1053417f7aae6b501b9f4a15c612105af74a]|RELEASE:[none|none]
 m5stack/M5PaperDIY-UserDemo: BRANCHES:[main:71748ca831af4c67b18d63822fda45d1a2a1a739]|RELEASE:[none|none]
 m5stack/M5PaperMono-OTP-Demo: BRANCHES:[main:aecf81dbbea43a8a97e91c1b271f25ed6ff48a65]|RELEASE:[none|none]
 m5stack/M5PaperMono-PowerDemo: BRANCHES:[main:10af57a553c3a1087919f0082a3552ccbec7b42e]|RELEASE:[none|none]
