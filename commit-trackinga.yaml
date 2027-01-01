@@ -1,4 +1,4 @@
-commit-tracking: 2027-01-01 06:59
+commit-tracking: 2027-01-01 07:01
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -2392,7 +2392,7 @@ sonocotta/esp32-tas5805m-dac: BRANCHES:[main:6ba7abc1156a1be5154b01c6d6d8b2b755b
 sonocotta/esp32c3-dev-board: BRANCHES:[main:a6194a7d33debfb0ff611d6e8bc8954459285bdd]|RELEASE:[none|none]
 sonocotta/esparagus-echo: BRANCHES:[main:fdbb2123a58b67e75728d842bb3a9c8c25526d2b;fix-mww-restart-after-timer-dismiss:1bea0988b7c8eec24526c9bea6312977769bfead]|RELEASE:[none|none]
 sonocotta/esparagus-media-center: BRANCHES:[main:51845352b7ed84415acfb0d09872f3c0b49fafd2;features/upgrade-esp-web-tools:1c31610ad7a60c8003d2060fabe8652234439241;feature/sendspin-duplex-configs:bb035d1b483d041cc2f23b33166ae4db423c3739;features/sendspin-esphome-configs:2f2b56e83df1f14863fb2d78d30bf9fe25dc4462]|RELEASE:[none|none]
-sonocotta/esparagus-snapclient: BRANCHES:[main:886cf3061ddabd1a9ad4fec25be50937d5057f15;features/merge-edge-into-main:aa06bfdd9b93bf3905745a68dc7bac482b60e882;features/update-upstream-2026-12:5ffc9030348eabeb7506a3f877caae1ef29d4efb;features/merge:131cf4afa54e93db1c7d6e04a00f99a2d86d8694]|RELEASE:[none|none]
+sonocotta/esparagus-snapclient: BRANCHES:[main:bf62c266f008de17e42c2743fabe2008bbe7c602;features/merge-edge-into-main:aa06bfdd9b93bf3905745a68dc7bac482b60e882;features/update-upstream-2026-12:5ffc9030348eabeb7506a3f877caae1ef29d4efb;features/merge:131cf4afa54e93db1c7d6e04a00f99a2d86d8694]|RELEASE:[none|none]
 sonocotta/esparagus-snapclient-fork: BRANCHES:[features/s3-support:600d8a6e68bb399d02c890117ea954a4c7eee0dd;master:e0d5a8e99c21df0970c1a526e63c16c1be6056b8;master-backup:a825a7025fcb0ab5273e4ea18ee3a39e469fcb60]|RELEASE:[none|none]
 sonocotta/esphome-husb238a: BRANCHES:[main:1794ee1581dd797cc427e1137e3c998417166467;fix/pd-state-and-reporting:4dd94dd0d6f9fb88be534ff132cf2d9798656bbf]|RELEASE:[none|none]
 sonocotta/esphome-ma12070p: BRANCHES:[main:8dcf406ff20813c17f42ed59bbcd79fa69434ab1]|RELEASE:[none|none]
