@@ -1,4 +1,4 @@
-commit-tracking: 2027-01-01 06:57
+commit-tracking: 2027-01-01 06:58
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -2596,7 +2596,7 @@ thelastoutpostworkshop/ESP32-S3_3_16_ST7701_movie_player: BRANCHES:[main:d7d4841
 thelastoutpostworkshop/ESP32LCDRound240x240Eyes: BRANCHES:[main:0d987ac201cca626899565d2369dba2ce5fee24d]|RELEASE:[none|none]
 thelastoutpostworkshop/ESP32ManyRoundScreenTest: BRANCHES:[main:0dbb3db9049517a8d5885d00cab5acb3bee149c0]|RELEASE:[none|none]
 thelastoutpostworkshop/ESP32PartitionBuilder: BRANCHES:[main:b58efdf22d56417312123c95fb576ecff2949c33;gh-pages:fa576b7479647b0b79836ff16b7f029b10e9f4bd]|RELEASE:[v1.2.10|b58efdf22d56417312123c95fb576ecff2949c33]
-thelastoutpostworkshop/ESPConnect: BRANCHES:[main:76306d7c00aa0f8e6052d9eed932df7f8d050af7;espstub-s3:ee30e9e3bc08e1dda7b51c01ecbfcefdda183a62;gh-pages:358d67a87cba14569dd1a37ff2a8ee90ad5ccdac]|RELEASE:[v1.1.26|c4a4621b1e6b86fd2f787d0ccf30a1e56a740a5d]
+thelastoutpostworkshop/ESPConnect: BRANCHES:[espstub-s3:2460cb15275ab042a6c52b044bc8ae598ff1869b;main:76306d7c00aa0f8e6052d9eed932df7f8d050af7;gh-pages:358d67a87cba14569dd1a37ff2a8ee90ad5ccdac]|RELEASE:[v1.1.26|c4a4621b1e6b86fd2f787d0ccf30a1e56a740a5d]
 thelastoutpostworkshop/ESPImageFirmware: BRANCHES:[main:8dbb890d18335d899ea2daa8f7bd675406925484]|RELEASE:[v1.1.45|8dbb890d18335d899ea2daa8f7bd675406925484]
 thelastoutpostworkshop/ESPImageServer: BRANCHES:[main:f7cc24688899823f0864d943c456faa2bbcc76c0]|RELEASE:[v1.1.15|f3068190d35809691fa75113eaffee2fe19af783]
 thelastoutpostworkshop/ESPVault: BRANCHES:[main:01a7da1176454859f5ce31f06dc272b093c00c95]|RELEASE:[v1.0.36|01a7da1176454859f5ce31f06dc272b093c00c95]
@@ -2635,7 +2635,7 @@ thelastoutpostworkshop/microcontroller_devkit: BRANCHES:[main:212887c94af1867023
 thelastoutpostworkshop/mp3_busy_pin: BRANCHES:[main:379a25254d941664f0cdd135e7f7d3f56420d53f]|RELEASE:[none|none]
 thelastoutpostworkshop/optical_illusions: BRANCHES:[main:fdc02545b4e659b0a4d44f7ebdc9b8c34b237f3f]|RELEASE:[none|none]
 thelastoutpostworkshop/screenFrame: BRANCHES:[main:85b8434c6d9617953cdc7897956f56e852c55fe6]|RELEASE:[none|none]
-thelastoutpostworkshop/stillframe: BRANCHES:[main:c228a5869dea1adf773910819d920dde3cfe4754]|RELEASE:[none|none]
+thelastoutpostworkshop/stillframe: BRANCHES:[main:38bd6eacf2f30e90e2e7466e9439556305a7aae5]|RELEASE:[none|none]
 thelastoutpostworkshop/support: BRANCHES:[]|RELEASE:[none|none]
 thelastoutpostworkshop/tft_eSPI_configuration: BRANCHES:[main:5c12c97fe3b1dfe983c8834c069719165c8fae1f]|RELEASE:[none|none]
 thelastoutpostworkshop/thelastoutpostworkshop.github.io: BRANCHES:[main:b8b49965ec10f66de857200597cd612be1fd4ed6]|RELEASE:[none|none]
