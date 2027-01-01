@@ -1,4 +1,4 @@
-commit-tracking: 2027-01-01 07:17
+commit-tracking: 2027-01-01 07:19
 0-Mqix/airplay-esp32: BRANCHES:[main:1d45a1dd706abb1d8539748922c22af1ed0f43c3]|RELEASE:[none|none]
 0n3-70uch/Sonoff-Tasmota: BRANCHES:[development:d6f1036d3b68ae571878854d9d6167968958af60;master:ace120cd9c372ee73804704f66dc98858b10a175]|RELEASE:[none|none]
 1orz/project-cpe: BRANCHES:[dependabot/npm_and_yarn/frontend/vite-7.3.7:9826ccc94a0a5450f64a870523144d578e10db02;dependabot/npm_and_yarn/frontend/source-map-js-1.2.2:649edc313e6aa458aa8b166796a582dafc47786a;dependabot/cargo/backend/quinn-proto-0.11.16:555010dc79cdbaf5b7b5ad12e9a6eccd9eb63d03;main:9402522cfabe7f4e08c72a1f7ce556a6137190c0]|RELEASE:[none|none]
@@ -1362,8 +1362,8 @@ dailook/immortalwrt-24.10: BRANCHES:[24.10.7:901d4f948305c2dfa50520de2b3ee24256f
 dailook/immortalwrt-25.12: BRANCHES:[openwrt-25.12:8801380bef723c416a802c27d1d7fd09a87167bf]|RELEASE:[none|none]
 dailook/immortalwrt-mt798x: BRANCHES:[openwrt-21.02:3a35815705448b4dd8e56507ee6009d0a7dd4af6]|RELEASE:[none|none]
 dailook/immortalwrt-mt798x-6.6: BRANCHES:[sync-237-6.6:c377f2a9263b499a6656a290481e19a9824629ea;mt798x-mt799x-6.6-mtwifi:60d2c1ed1fad0dcdabfecb6137a721b109aaa89c;2410:d39cdc44de0a906b6eed4472bdd273dbd5a26f24;openwrt-24.10-6.6:a320a353413d2040c510f244aaca0cffbaf9a695;24.10.6:4d3d25baa06dc5a24703fcfda57aa340ae3eaed0;24.10-5.4-high_kernel:4b75bfd812343ef88549bee5ffa440988b242dc1;openwrt-23.05:ec388f343491085cdf32da506da071cf022fb7d7]|RELEASE:[none|none]
-dailook/immortalwrt-mt798x-rebase: BRANCHES:[25.12:907179cbd514dc1eb4e23b9f31908fe651c57e62;openwrt-25.12:8ad73ba681cad9344e94cd4ca2093d681fe28471;25.12-dev-wifi7:c98177b34b330217b1a32b2cb693e44e93dd0a35;rework-24.10:29a6cc9d4a1e7e3c3c6c2aad03996d7dfa346936;rework-21.02:4f07b582334bc7dcbf8e396087c949b155ce4582]|RELEASE:[none|none]
-dailook/lede: BRANCHES:[master:acbe5e7b35e476e5efc4e3d4a4783e69b16e9cbc]|RELEASE:[none|none]
+dailook/immortalwrt-mt798x-rebase: BRANCHES:[25.12-dev-wifi7:5acee1941bc8518b119bc12f7b3212df31b2b770;25.12:907179cbd514dc1eb4e23b9f31908fe651c57e62;openwrt-25.12:8ad73ba681cad9344e94cd4ca2093d681fe28471;rework-24.10:29a6cc9d4a1e7e3c3c6c2aad03996d7dfa346936;rework-21.02:4f07b582334bc7dcbf8e396087c949b155ce4582]|RELEASE:[none|none]
+dailook/lede: BRANCHES:[master:3d7ee876ca0f13a86391697e8da567141f2be6c1]|RELEASE:[none|none]
 dailook/luci-app-adguardhome: BRANCHES:[main:36108202f326f65ab6f5a85d15adcba6538f8e8b]|RELEASE:[none|none]
 dailook/luci-app-airoha-npu: BRANCHES:[main:561263eb624912cd427f3f4a09f3994a76f2ec6a]|RELEASE:[none|none]
 dailook/luci-app-easytier: BRANCHES:[main:bfaeeac084b3e48a5e6c5bb72b711f631e70cc0a]|RELEASE:[none|none]
@@ -1376,9 +1376,9 @@ dailook/luci-app-netwizard: BRANCHES:[main:7867a28e711269889ca1c999a0ce844c3adb4
 dailook/luci-app-tailscale: BRANCHES:[main:534eb3f3acba24dac4e6fee9fa33049b004ef121]|RELEASE:[none|none]
 dailook/luci-app-turboacc: BRANCHES:[luci:530092c532839efb96e9f328d34dbf3adff4b557]|RELEASE:[none|none]
 dailook/meta-tools: BRANCHES:[master:f6fb9a070207c8307a0a792bb3654d711ff6458d]|RELEASE:[none|none]
-dailook/mt3600be-fanctrl: BRANCHES:[main:ba5d57d4e3bccb8c3f38aa8aa1913b0d61593414]|RELEASE:[none|none]
+dailook/mt3600be-fanctrl: BRANCHES:[main:76b84d8aac23a59d9c6a66c475ebba8e29794577]|RELEASE:[none|none]
 dailook/nxshell: BRANCHES:[main:1760e78097a8a6c367e06b3f180f5d504e3cef57]|RELEASE:[none|none]
-dailook/openwrt: BRANCHES:[main:1a0bec5ae6a5494cb678d5aa90a9f7e89bcb1670]|RELEASE:[none|none]
+dailook/openwrt: BRANCHES:[main:dc90bac4ce4525d56c87a16a49ea81c9a59a40aa]|RELEASE:[none|none]
 dailook/openwrt-21.02-for-mt7987: BRANCHES:[main:fdc6cef29a9ad26fd8512d0f4e442168b5bd3e1f]|RELEASE:[none|none]
 dailook/openwrt-pon-drivers: BRANCHES:[main:47ad31349807099cf84c8ca9fb1a3f10120ef9ee]|RELEASE:[none|none]
 dailook/openwrt-pon-userspace: BRANCHES:[main:a903fcc80f4b89f9b9e59a02d3ba1fc5550819a5]|RELEASE:[none|none]
